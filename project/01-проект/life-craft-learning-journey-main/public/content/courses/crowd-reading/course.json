@@ -1,0 +1,217 @@
+{
+  "slug": "crowd-reading",
+  "description": "Курс о том, как понимать скрытые законы коллективного поведения в различных пространствах. Вы узнаете, по каким принципам формируется настроение зрительного зала, уличной массы или длинной очереди, и научитесь считывать неочевидные сигналы больших групп людей.",
+  "audience": [
+    "Любознательные наблюдатели, интересующиеся психологией человеческого поведения в повседневной жизни",
+    "Организаторы мероприятий, режиссеры и кураторы, работающие с аудиторией",
+    "Специалисты по коммуникациям, урбанисты и архитекторы пространств",
+    "Все, кто хочет чувствовать себя увереннее в толпе и понимать ее негласные правила"
+  ],
+  "outcomes": [
+    "Понимание истинной природы толпы с опорой на современные научные данные",
+    "Умение анализировать и прогнозировать смену настроений в массовых скоплениях людей",
+    "Навык считывания эмоционального фона и невидимой структуры очередей",
+    "Знание механизмов синхронизации аудитории в замкнутых пространствах (театрах, стадионах)",
+    "Способность отличать мифы о массовой панике от реальных рисков"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия коллективного разума",
+      "summary": "Вы узнаете, как менялся научный взгляд на толпу, почему люди объединяются в массы и как физическое пространство диктует правила нашего поведения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "От индивида к массе: психология слияния",
+          "text": "Разбираем, что наука знает о толпе, и почему классические теории Лебона сегодня считаются устаревшими.",
+          "chapters": [
+            {
+              "slug": "ot-lebona-do-identichnosti",
+              "title": "Миф о безумной толпе: от Лебона до Райчера",
+              "minutes": 8
+            },
+            {
+              "slug": "emocionalnoe-zarazhenie",
+              "title": "Механизмы эмоционального заражения",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Пространство и плотность",
+          "text": "Изучаем влияние физической среды на формирование коллективных чувств и социального напряжения.",
+          "chapters": [
+            {
+              "slug": "arhitektura-tolpy",
+              "title": "Невидимые границы: проксемика в толпе",
+              "minutes": 8
+            },
+            {
+              "slug": "ritm-i-dvizhenie",
+              "title": "Коллективный ритм",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Замкнутые пространства: очередь и зал",
+      "summary": "Вы поймете, как устроена скрытая социальная структура очередей и как формируется коллективное восприятие в театрах и на стадионах.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Психология очереди",
+          "text": "Исследуем очередь как микромодель общества со своими жесткими правилами справедливости.",
+          "chapters": [
+            {
+              "slug": "anatomia-ozhidania",
+              "title": "Почему мы ненавидим ждать: наука об очередях",
+              "minutes": 8
+            },
+            {
+              "slug": "bunt-v-ocheredi",
+              "title": "Социальный контроль и нарушители",
+              "minutes": 8
+            },
+            {
+              "slug": "ozhidanie-v-tolpe",
+              "title": "Толпа, которая умеет ждать",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Настроение зрительного зала",
+          "text": "Раскрываем секреты того, как разрозненные зрители становятся единым дышащим организмом.",
+          "chapters": [
+            {
+              "slug": "sinhronizacia-zriteley",
+              "title": "Магия зала: синхронизация сердец",
+              "minutes": 7
+            },
+            {
+              "slug": "anatomia-aplodismentov",
+              "title": "Анатомия аплодисментов и оваций",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Открытые пространства: улица, бунт, паника",
+      "summary": "Вы научитесь читать потоки людей на улицах, понимать динамику уличных фестивалей и знать правду о массовой панике и протестах.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Хореография улицы",
+          "text": "Повседневная толпа: как люди самоорганизуются на тротуарах и формируют городские потоки.",
+          "chapters": [
+            {
+              "slug": "peshehodnie-potoki",
+              "title": "Городской поток: негласные правила тротуара",
+              "minutes": 7
+            },
+            {
+              "slug": "prazdnichnaya-tolpa",
+              "title": "Фестивальная толпа и размытие границ",
+              "minutes": 8
+            },
+            {
+              "slug": "mif-o-panike",
+              "title": "Когда толпе страшно: миф о массовой панике",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Критические состояния",
+          "text": "Разрушаем мифы о панике и изучаем реальную динамику протестных акций и чрезвычайных ситуаций.",
+          "chapters": [
+            {
+              "slug": "energia-protesta",
+              "title": "Эскалация и протест",
+              "minutes": 6
+            },
+            {
+              "slug": "svideteli-i-uchastniki",
+              "title": "Свидетели и участники: логика наблюдающей группы",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Элиас Канетти. Масса и власть (1960)",
+    "Гюстав Лебон. Психология народов и масс (1895) — как исторический памятник зарождения идеи",
+    "Эдвард Холл. Скрытое измерение (1966)",
+    "Фильм «Толпа» (The Crowd, реж. Кинг Видор, 1928) — классическое кинематографическое осмысление человека в массе",
+    "Статья: Stephen Reicher. The Psychology of Crowd Dynamics (2001)"
+  ],
+  "sources": [
+    "Reicher, S. (2001). The psychology of crowd dynamics. In Blackwell handbook of social psychology: Group processes.",
+    "Drury, J., & Reicher, S. (2020). Crowds and collective behavior. Oxford University Press.",
+    "Larson, R. C. (1987). Perspectives on queues: Social justice and the psychology of queueing. Operations Research.",
+    "Quarantelli, E. L. (2001). The sociology of panic. International encyclopedia of the social & behavioral sciences.",
+    "Milgram, S., Liberty, H. J., Toledo, R., & Wackenhut, J. (1986). Response to intrusion into waiting lines. Journal of Personality and Social Psychology.",
+    "Garnier, S., et al. (2013). The physical and social determinants of crowd flows. PNAS.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Гюстав Лебон. Психология народов и масс",
+    "Stephen Reicher. The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model",
+    "John Drury, Stephen Reicher. Collective action and psychological change: The emergence of new social identities",
+    "Филипп Зимбардо. Эффект Люцифера. Почему хорошие люди превращаются в злодеев",
+    "Hatfield, E., Cacioppo, J. T., & Rapson, R. L. (1994). Emotional Contagion. Cambridge University Press.",
+    "Rizzolatti, G., & Sinigaglia, C. (2008). Mirrors in the Brain: How Our Minds Share Actions, Emotions, and Experience. Oxford University Press.",
+    "de Waal, F. (2009). The Age of Empathy: Nature's Lessons for a Kinder Society. Harmony Books.",
+    "Barsade, S. G. (2002). The Ripple Effect: Emotional Contagion and Its Influence on Group Behavior. Administrative Science Quarterly.",
+    "Edward T. Hall. The Hidden Dimension (1966)",
+    "Erving Goffman. Behavior in Public Places: Notes on the Social Organization of Gatherings (1963)",
+    "William H. Whyte. The Social Life of Small Urban Spaces (1980)",
+    "Sorokowska, A., et al. Preferred Interpersonal Distances: A Global Comparison. Journal of Cross-Cultural Psychology (2017)",
+    "Canetti, E. (1962). Crowds and Power.",
+    "Strogatz, S. (2003). Sync: The Emerging Science of Spontaneous Order.",
+    "McNeill, W. H. (1995). Keeping Together in Time: Dance and Drill in Human History.",
+    "Wiltermuth, S. S., & Heath, C. (2009). Synchrony and Cooperation. Psychological Science, 20(1), 1-5.",
+    "David Maister. The Psychology of Waiting Lines (1985)",
+    "Richard C. Larson. Perspectives on Queues: Social Justice and the Psychology of Queueing (1987)",
+    "Stanley Milgram et al. Response to intrusion into waiting lines (Journal of Personality and Social Psychology, 1986)",
+    "Donald A. Norman. The Design of Everyday Things (2013)",
+    "Mann, L. (1969). Queue Culture: The Waiting Line as a Social System. American Journal of Sociology.",
+    "Maister, D. H. (1985). The Psychology of Waiting Lines.",
+    "Moran, J. (2007). Queuing for Beginners: The Story of Daily Life from Breakfast to Bedtime. Profile Books.",
+    "Provine, R. R. (2000). Laughter: A Scientific Investigation. Viking.",
+    "Devlin, J., et al. (2017). The physiological impact of live theatre. University College London (UCL) & Vue Entertainment study.",
+    "Goffman, E. (1963). Behavior in Public Places: Notes on the Social Organization of Gatherings. The Free Press.",
+    "Durkheim, E. (1912). The Elementary Forms of the Religious Life. George Allen & Unwin.",
+    "Mann, R. P., Faria, J., Sumpter, D. J., & Krause, J. (2013). The dynamics of audience applause. Journal of the Royal Society Interface.",
+    "Granovetter, M. (1978). Threshold Models of Collective Behavior. American Journal of Sociology.",
+    "Néda, Z., Ravasz, E., Brechet, Y., Vicsek, T., & Barabási, A. L. (2000). The sound of many hands clapping. Nature.",
+    "Noelle-Neumann, E. (1974). The Spiral of Silence: A Theory of Public Opinion. Journal of Communication.",
+    "Dirk Helbing, \"Traffic and related self-driven many-particle systems\"",
+    "Robert Levine, \"A Geography of Time: The Temporal Misadventures of a Social Psychologist\"",
+    "Geoffrey West, \"Scale: The Universal Laws of Growth, Innovation, Sustainability, and the Pace of Life in Organisms, Cities, Economies, and Companies\"",
+    "Канетти Э. Масса и власть.",
+    "Бахтин М. М. Творчество Франсуа Рабле и народная культура средневековья и Ренессанса.",
+    "Fruin, J. J. (1971). Pedestrian Planning and Design.",
+    "Silverberg, J. L., et al. (2013). Collective Motion of Humans in Mosh and Circle Pits at Heavy Metal Concerts. Physical Review Letters.",
+    "Quarantelli, E. L. \"The Sociology of Panic\" (Encyclopedia of Disaster Relief).",
+    "Drury, J., Cocking, C., & Reicher, S. \"The nature of collective resilience: Survivor reactions to the 2005 London bombings\" (International Journal of Mass Emergencies and Disasters).",
+    "Still, G. K. \"Introduction to Crowd Science\" (CRC Press).",
+    "Reicher, S. \"The Psychology of Crowd Dynamics\" (Blackwell Handbook of Social Psychology).",
+    "Stott, C. (2009). Crowd Psychology & Public Order Policing: An Overview of Scientific Theory and Evidence.",
+    "Drury, J., & Reicher, S. (2000). Collective action and psychological change: The emergence of new social identities. British Journal of Social Psychology.",
+    "Buchanan, M. (2001). Ubiquity: Why Catastrophes Happen. Three Rivers Press."
+  ]
+}

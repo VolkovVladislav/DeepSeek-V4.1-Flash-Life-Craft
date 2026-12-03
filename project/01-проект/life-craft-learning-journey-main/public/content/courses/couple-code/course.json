@@ -1,0 +1,243 @@
+{
+  "slug": "couple-code",
+  "description": "Курс исследует скрытую сторону романтических отношений через призму невербальной коммуникации, опираясь на строгие научные данные. Вы узнаете, как на самом деле формируется уникальный язык тела в паре, научитесь отделять доказанные факты от мифов поп-психологии и поймете, почему язык телодвижений нельзя читать как словарь.",
+  "audience": [
+    "Люди, интересующиеся научной психологией и этологией человека",
+    "Те, кто хочет лучше понимать динамику развития отношений в парах",
+    "Специалисты смежных профессий, желающие углубить знания о невербалике",
+    "Все, кто устал от примитивных советов из глянцевых журналов и ищет достоверную информацию"
+  ],
+  "outcomes": [
+    "Умение отличать научные факты о невербальном поведении от популярных мифов",
+    "Понимание концепции «базовой линии поведения» и важности контекста",
+    "Знание о том, как пространство, взгляд, прикосновения и голос отражают скрытые эмоции",
+    "Способность анализировать невербальные кластеры, не впадая в ошибку подтверждения",
+    "Понимание ограничений поведенческого анализа и причин научных споров в этой области"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Фундамент невербалики: от мифов к науке",
+      "summary": "Вы узнаете, как зарождалась наука о языке тела, научитесь выявлять псевдонаучные мифы и поймете, как партнеры используют физическое пространство и ритм движений для настройки друг на друга.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Деконструкция поп-психологии",
+          "text": "Разбор главных заблуждений о языке тела и формирование строгого научного подхода к анализу поведения.",
+          "chapters": [
+            {
+              "slug": "pop-psychology-myths",
+              "title": "Глава 1. Почему словари жестов лгут",
+              "minutes": 8
+            },
+            {
+              "slug": "the-scientific-approach",
+              "title": "Глава 2. Как наука читает людей",
+              "minutes": 8
+            },
+            {
+              "slug": "spatial-dynamics",
+              "title": "Глава 3. Проксемика: невидимые границы пары",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Пространство и синхронизация",
+          "text": "Исследование того, как партнеры делят физическое пространство и бессознательно подстраиваются под ритм друг друга.",
+          "chapters": [
+            {
+              "slug": "interactional-synchrony",
+              "title": "Глава 4. Танец нейронов: постуральный резонанс",
+              "minutes": 8
+            },
+            {
+              "slug": "vstrecha-stiley",
+              "title": "Встреча двух стилей",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо и взгляд: зеркало, но не душа",
+      "summary": "Глубокое погружение в визуальный контакт, скрытую динамику власти во взглядах и науку о микровыражениях лица в моменты конфликтов и привязанности.",
+      "hours": "4–5 часов",
+      "modules": [
+        {
+          "title": "Модуль 3. Динамика взгляда",
+          "text": "Как визуальный контакт формирует привязанность, распределяет роли в паре и управляет гормональным фоном.",
+          "chapters": [
+            {
+              "slug": "the-science-of-gaze",
+              "title": "Глава 5. Нейробиология зрительного контакта",
+              "minutes": 7
+            },
+            {
+              "slug": "visual-dominance-ratio",
+              "title": "Глава 6. Визуальное доминирование в паре",
+              "minutes": 9
+            },
+            {
+              "slug": "microexpressions-in-couples",
+              "title": "Глава 7. Анатомия лица: теория Пола Экмана",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Микровыражения и утечка эмоций",
+          "text": "Разбор системы кодирования лицевых движений и того, как секундные эмоции предсказывают кризис в отношениях.",
+          "chapters": [
+            {
+              "slug": "the-four-horsemen-nonverbals",
+              "title": "Глава 8. Всадники Апокалипсиса без слов",
+              "minutes": 7
+            },
+            {
+              "slug": "yazyk-pary",
+              "title": "Собственный язык пары",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Прикосновения, голос и целостный контекст",
+      "summary": "Изучение акустических свойств голоса, нейрохимии тактильного контакта и сборка всех знаний в единую систему наблюдения с учетом ее научных пределов.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Наука о прикосновениях",
+          "text": "Тактильный канал в паре: от эволюции до публичных проявлений.",
+          "chapters": [
+            {
+              "slug": "the-power-of-touch",
+              "title": "Глава 9. Гаптика: химия телесного контакта",
+              "minutes": 8
+            },
+            {
+              "slug": "public-displays-of-affection",
+              "title": "Глава 10. Демонстрация чувств на публике",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Голос и синтез данных",
+          "text": "Как звучит близость и почему целое больше суммы деталей.",
+          "chapters": [
+            {
+              "slug": "paralanguage-and-tone",
+              "title": "Глава 11. Паралингвистика: когда важен только звук",
+              "minutes": 7
+            },
+            {
+              "slug": "holistic-analysis",
+              "title": "Глава 12. Синтез: сборка уникального кода",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 7. Близость во времени",
+          "text": "Взгляд, молчание и ревность — то, что видно только на длинной дистанции.",
+          "chapters": [
+            {
+              "slug": "chto-iskazhaet-chtenie",
+              "title": "Что искажает чтение партнёра",
+              "minutes": 4
+            },
+            {
+              "slug": "revnost-ranshe-slov",
+              "title": "Ревность, которую видно раньше слов",
+              "minutes": 4
+            },
+            {
+              "slug": "vzglyad-i-molchanie",
+              "title": "Взгляд, который длится дольше",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Заключение",
+      "summary": "",
+      "hours": "3–4 часа",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Джон Готтман, Нэн Сильвер. «Семь принципов счастливого брака, или Эмоциональный интеллект в любви» (1999)",
+    "Пол Экман. «Психология лжи. Обмани меня, если сможешь» (2001)",
+    "Эдвард Т. Холл. «Молчаливый язык» (1959)",
+    "Кори Флойд. «Теория обмена привязанностью» (2006, статьи и публикации)",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями» (2017)",
+    "Джо Наварро. «Я вижу, о чем вы думаете» (2008)"
+  ],
+  "sources": [
+    "Gottman, J. M., & Levenson, R. W. (1992). Marital processes predictive of later dissolution: Behavior, physiology, and health. Journal of Personality and Social Psychology.",
+    "Ekman, P., & Friesen, W. V. (1978). Facial Action Coding System: A Technique for the Measurement of Facial Movement. Consulting Psychologists Press.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Floyd, K. (2006). Communicating Affection: Interpersonal Behavior and Social Context. Cambridge University Press.",
+    "Barrett, L. F. (2017). The theory of constructed emotion: an active inference account of interoception and categorization. Social Cognitive and Affective Neuroscience.",
+    "Mehrabian, A. (1971). Silent Messages. Wadsworth.",
+    "Birdwhistell, R. L. (1970). Kinesics and Context: Essays on Body Motion Communication. University of Pennsylvania Press.",
+    "Wiseman, R., Watt, C., Ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The eyes don't have it: lie detection and Neuro-Linguistic Programming. PLoS One.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Matsumoto, D., Hwang, H. C., & Frank, M. G. (2016). APA Handbook of Nonverbal Communication. American Psychological Association.",
+    "Birdwhistell, R. L. Kinesics and Context: Essays on Body Motion Communication.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. Nonverbal Communication in Human Interaction.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. S. Nonverbal Communication: Science and Applications.",
+    "Navarro, J., & Karlins, M. What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People.",
+    "Edward T. Hall. The Hidden Dimension. Anchor Books, 1990.",
+    "Adam Kendon. Spacing and Orientation in Co-present Interaction. In: Development of Multimodal Interfaces: Active Listening and Synchrony, Springer, 2010.",
+    "Agnieszka Sorokowska et al. Preferred Interpersonal Distances: A Global Comparison. Journal of Cross-Cultural Psychology, 2017.",
+    "Irwin Altman. The Environment and Social Behavior: Privacy, Personal Space, Territory, Crowding. Brooks/Cole Publishing, 1975.",
+    "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: the perception-behavior link and social interaction. Journal of personality and social psychology.",
+    "Hickok, G. (2014). The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton & Company.",
+    "Wall-Scheffler, C. M., & Bohn, J. (2013). Energetic cost of walking together: why humans slow down for their romantic partners. PLoS ONE.",
+    "Feldman, R. (2012). Oxytocin and social affiliation in humans. Hormones and Behavior.",
+    "Argyle, M., & Dean, J. (1965). Eye-contact, distance and affiliation. Sociometry, 28(3), 289-304.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Doherty-Sneddon, G., et al. (2002). Face-to-face interference: Gaze aversion and cognitive load. British Journal of Psychology, 93(1), 1-13.",
+    "Dovidio, J. F., & Ellyson, R. V. (1982). Decoding visual dominance: Attributions of power based on relative percentages of looking while speaking and looking while listening. Social Psychology Quarterly.",
+    "Kendon, A. (1967). Some functions of gaze-direction in social interaction. Acta Psychologica.",
+    "Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. (1998). Averting the gaze disengages the environment and facilitates remembering. Memory & Cognition.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. (2013). Nonverbal Communication in Human Interaction. Cengage Learning.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain.",
+    "Gottman, J. M., & Silver, N. (2015). The Seven Principles for Making Marriage Work.",
+    "Gottman, J. M., & Silver, N. (1999). The Seven Principles for Making Marriage Work.",
+    "Heyman, R. E. (2001). Observation of couple conflicts: Clinical assessment applications, stubborn truths, and shaky foundations.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life.",
+    "Coan, J. A., Schaefer, H. S., & Davidson, R. J. (2006). Lending a hand: Social regulation of the neural response to threat. Psychological Science.",
+    "Field, T. (2014). Touch. MIT Press.",
+    "Buss, D. M. (2016). The Evolution of Desire: Strategies of Human Mating. Basic Books.",
+    "Seidman, G. (2013). Self-presentation and ideal self in online profiles. Computers in Human Behavior.",
+    "Emery, L. F., Muise, A., Dix, E. L., & Le, B. (2014). Can You Tell That I'm in a Relationship? Attachment and Relationship Visibility on Facebook. Personality and Social Psychology Bulletin.",
+    "Matsumoto, D., & Juang, L. (2016). Culture and Psychology. Cengage Learning.",
+    "Fisher, H. (2004). Why We Love: The Nature and Chemistry of Romantic Love. Henry Holt and Co.",
+    "Gottman, J. M., & Levenson, R. W. (2000). The timing of divorce: Predicting when a couple will divorce over a 14-year period. Journal of Marriage and Family.",
+    "Hughes, S. M., Farley, S. D., & Rhodes, B. C. (2010). Vocal and physiological changes in response to the physical attractiveness of conversational partners. Journal of Nonverbal Behavior.",
+    "Teigen, K. H. (2008). Is a sigh \"just a sigh\"? Sighs as emotional signals and responses to a difficult task. Scandinavian Journal of Psychology.",
+    "Scherer, K. R. (2003). Vocal communication of emotion: A review of research paradigms. Speech Communication.",
+    "Джо Наварро, Марвин Карлинс. «Я вижу о чем вы думаете»",
+    "Пол Экман. «Психология эмоций. Я знаю, что ты чувствуешь»",
+    "Джон Готтман. «Семь принципов счастливого брака, или Эмоциональный интеллект в любви»",
+    "Роберт Сапольски. «Биология добра и зла. Как наука объясняет наши поступки»"
+  ]
+}

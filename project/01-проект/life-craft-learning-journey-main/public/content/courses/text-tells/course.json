@@ -1,0 +1,215 @@
+{
+  "slug": "text-tells",
+  "description": "Мы общаемся в мессенджерах каждый день, но редко задумываемся, сколько информации скрыто между строк. Этот курс превратит вас в цифрового детектива: опираясь на современную лингвистику и психологию, вы научитесь анализировать пунктуацию, скорость ответа, выбор эмодзи и длину сообщений. Вы разберетесь, как текстовые привычки выдают характер, эмоции и истинные намерения собеседника.",
+  "audience": [
+    "Тем, кто хочет лучше понимать истинные мотивы собеседников в цифровой переписке.",
+    "Людям, интересующимся современной психологией, профайлингом и цифровой лингвистикой.",
+    "Специалистам по коммуникациям, HR-менеджерам и переговорщикам.",
+    "Всем, кто замечал, что точка в конце сообщения или долгий ответ меняют тональность диалога."
+  ],
+  "outcomes": [
+    "Понимать, почему точка в конце сообщения воспринимается как агрессия, а опечатки сближают.",
+    "Отличать настоящие эмоции от вежливой социальной маски по неочевидному использованию эмодзи.",
+    "Анализировать паузы, время ответа и скорость набора текста как индикаторы волнения или контроля.",
+    "Видеть связь между стилем переписки, возрастом, статусом и личностными чертами (Большая пятерка).",
+    "Осознавать ограничения цифрового профайлинга и избегать паранойи и поспешных выводов."
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия цифрового текста",
+      "summary": "Вы узнаете, как знаки препинания заменили нам интонацию голоса, почему опечатки вызывают симпатию, и как скорость набора текста и время ответа выдают скрытое напряжение собеседника.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Пунктуация как интонация",
+          "text": "Разбираем скрытый смысл точек, многоточий и капитализации, опираясь на современную лингвистику.",
+          "chapters": [
+            {
+              "slug": "tochka-agressii-i-mnogotochie",
+              "title": "Точка агрессии и многоточие тревоги",
+              "minutes": 7
+            },
+            {
+              "slug": "opechatki-i-arhitektura-abzacev",
+              "title": "Опечатки, регистр и архитектура абзацев",
+              "minutes": 7
+            },
+            {
+              "slug": "tajming-i-skorost-otveta",
+              "title": "Тайминг и скорость ответа",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Время и ритм общения",
+          "text": "Изучаем влияние пауз, задержек и индикаторов прочтения на динамику власти в диалоге.",
+          "chapters": [
+            {
+              "slug": "pauzy-kak-detektor-lzhi",
+              "title": "Паузы как детектор лжи",
+              "minutes": 7
+            },
+            {
+              "slug": "reakcii-i-vybor",
+              "title": "Реакции без слов: что значит значок",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Эмоциональный слой: Смайлы, статус и характер",
+      "summary": "Вы поймете, почему наш мозг воспринимает смайлы как реальные лица, как эмодзи меняют свой смысл в зависимости от контекста, и что стиль письма говорит о личности по модели «Большой пятерки».",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Психология эмодзи",
+          "text": "Исследуем, как пиктограммы заменяют нам жесты и почему они часто становятся инструментом лицемерия.",
+          "chapters": [
+            {
+              "slug": "evolyuciya-cifrovyh-emocij",
+              "title": "От скобочек к пиктограммам: нейробиология смайла",
+              "minutes": 9
+            },
+            {
+              "slug": "skrytye-smysly-v-emodzi",
+              "title": "Скрытые смыслы и лицемерие в эмодзи",
+              "minutes": 7
+            },
+            {
+              "slug": "pervoe-vpechatlenie-perepiski",
+              "title": "Переписка целиком: первое впечатление",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Профайлинг: Характер сквозь текст",
+          "text": "Разбираем, как психологические особенности, возраст и статус формируют индивидуальный цифровой почерк.",
+          "chapters": [
+            {
+              "slug": "bolshaya-pyaterka-v-perepiske",
+              "title": "«Большая пятерка» и стиль переписки",
+              "minutes": 7
+            },
+            {
+              "slug": "vozrast-status-i-cifrovye-dialekty",
+              "title": "Возраст, статус и цифровые диалекты",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Темная сторона и пределы анализа",
+      "summary": "Вы научитесь выявлять токсичные паттерны (гостинг, нарциссизм) в чатах, но при этом поймете, почему нельзя превращать анализ переписки в паранойю.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Манипуляции и токсичность",
+          "text": "Распознаем признаки манипулятивного поведения, гостинга и черт «темной триады» в сообщениях.",
+          "chapters": [
+            {
+              "slug": "gosting-i-orbiting",
+              "title": "Цифровой гостинг и орбитинг",
+              "minutes": 7
+            },
+            {
+              "slug": "temnaya-triada-v-perepiske",
+              "title": "«Темная триада» в сообщениях",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Анализ без паранойи",
+          "text": "Учимся использовать цифровой профайлинг экологично, учитывая контекст и нейроотличия.",
+          "chapters": [
+            {
+              "slug": "lovushki-cifrovogo-profajlinga",
+              "title": "Ловушки цифрового профайлинга",
+              "minutes": 7
+            },
+            {
+              "slug": "ekologichnaya-cifrovaya-kommunikaciya",
+              "title": "Экологичная цифровая коммуникация",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Гретхен Маккалох. Because Internet: Understanding the New Rules of Language (2019)",
+    "Эрика Дхаван. Digital Body Language: How to Build Trust and Connection, No Matter the Distance (2021)",
+    "Джеймс Пеннебейкер. The Secret Life of Pronouns: What Our Words Say About Us (2011)",
+    "Клайв Томпсон. Smarter Than You Think: How Technology is Changing Our Minds for the Better (2013)"
+  ],
+  "sources": [
+    "Celin Klin et al. Texting insincerely: The role of the period in text messaging. Computers in Human Behavior, 2016.",
+    "Gretchen McCulloch. Because Internet: Understanding the New Rules of Language. Riverhead Books, 2019.",
+    "Erica Dhawan. Digital Body Language. St. Martin's Press, 2021.",
+    "Tom Meservy et al. Deception detection in text-based computer-mediated communication. ACM Transactions on Management Information Systems, 2013.",
+    "Owen Churches et al. Emoticons in mind: An event-related potential study. Social Neuroscience, 2014.",
+    "James W. Pennebaker. The Secret Life of Pronouns. Bloomsbury Press, 2011.",
+    "McCulloch, Gretchen. Because Internet: Understanding the New Rules of Language. Riverhead Books, 2019.",
+    "Klin, Celia, et al. \"Texting insincerely: The role of the period in text messaging.\" Computers in Human Behavior, vol. 55, 2016.",
+    "Crystal, David. Txtng: The Gr8 Db8. Oxford University Press, 2008.",
+    "Маккалох Гретхен. Интернет как язык. Как Сеть меняет то, как мы общаемся.",
+    "Baron Naomi S. Words Onscreen: The Fate of Reading in a Digital World.",
+    "Tinker Miles A. Legibility of Print (исследования по айтрекингу и чтению).",
+    "Труды Института психолингвистики Общества Макса Планка (MPI for Psycholinguistics, исследования когнитивной нагрузки при чтении).",
+    "Hall, E. T. (1959). The Silent Language. Doubleday.",
+    "Walther, J. B., & Tidwell, L. C. (1995). Nonverbal cues in computer-mediated communication, and the effect of chronemics on relational communication. Journal of Organizational Computing.",
+    "Williams, K. D. (2007). Ostracism. Annual Review of Psychology.",
+    "Levine, A., & Heller, R. (2010). Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love. TarcherPerigee.",
+    "Drouin, M., & Landgraff, C. (2012). Texting, sexting, and attachment in college students' romantic relationships. Computers in Human Behavior.",
+    "Meservy, T. O., Jensen, M. L., Kruse, J., Burgoon, J. K., & Nunamaker, J. F. (2013). Deception detection in text-based computer-mediated communication. ACM Transactions on Management Information Systems (TMIS).",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Hancock, J. T. (2007). Digital deception: Why, when and how people lie online. In Oxford Handbook of Internet Psychology. Oxford University Press.",
+    "Экман, П. (2010). Психология лжи. Обмани меня, если сможешь. Питер.",
+    "Evans, V. The Emoji Code: The Linguistics Behind Smiley Faces and Scaredy Cats. Picador, 2017.",
+    "Churches, O., et al. Emoticons in mind: An event-related potential study. Social Neuroscience, 2014.",
+    "Miller, H., et al. \"Blissfully happy\" or \"ready to fight\": Varying Interpretations of Emoji. GroupLens Research, University of Minnesota, 2016.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States. Journal of Personality and Social Psychology, 1998.",
+    "McCulloch, G. (2019). Because Internet: Understanding the New Rules of Language. Riverhead Books.",
+    "Glikson, E., Cheshin, A., & van Kleef, G. A. (2018). The dark side of a smiley: Effects of smiling emoticons on virtual first impressions. Social Psychological and Personality Science.",
+    "Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.",
+    "Danesi, M. (2016). The Semiotics of Emoji: The Rise of Visual Language in the Age of the Internet. Bloomsbury Academic.",
+    "James W. Pennebaker, \"The Secret Life of Pronouns: What Our Words Say About Us\"",
+    "Tal Yarkoni, \"Personality in 100,000 Words: A large-scale analysis of personality and word use among bloggers\" (Journal of Research in Personality)",
+    "Christian Rudder, \"Dataclysm: Who We Are (When We Think No One's Looking)\"",
+    "Schwartz, H. A., et al. (2013). Personality, Gender, and Age in the Language of Social Media: The Open-Vocabulary Approach. PLOS ONE.",
+    "Danescu-Niculescu-Mizil, C., et al. (2012). Echoes of power: Language effects and power differences in social interaction. Proceedings of the 21st International Conference on World Wide Web.",
+    "Tannen, D. (2013). You're the Only One I Can Tell: Inside the Language of Women's Friendships. Ballantine Books.",
+    "Turkle, S. (2015). Reclaiming Conversation: The Power of Talk in a Digital Age. Penguin Press.",
+    "Freedman, G., Powell, D. N., Le, B., & Williams, K. D. (2018). Ghosting and destiny: Implicit theories of relationships predict beliefs about ghosting. Journal of Social and Personal Relationships.",
+    "Ansari, A., & Klinenberg, E. (2015). Modern Romance. Penguin Press.",
+    "Eisenberger, N. I., Lieberman, M. D., & Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. Science.",
+    "Paulhus, D. L., & Williams, K. M. (2002). The Dark Triad of personality: Narcissism, Machiavellianism, and psychopathy. Journal of Research in Personality.",
+    "Holtzman, N. S. (2011). Facing a psychopath: Detecting the dark triad from emotionally-neutral faces, partially pooled from speech patterns. Journal of Research in Personality.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press.",
+    "Hancock, J. T., Woodworth, M. T., & Porter, S. (2011). Hungry like the wolf: A word-pattern analysis of the language of psychopaths. Legal and Criminological Psychology.",
+    "Daniel Kahneman. Thinking, Fast and Slow.",
+    "Erica Dhawan. Digital Body Language: How to Build Trust and Connection, No Matter the Distance.",
+    "Russell A. Barkley. Executive Functions: What They Are, How They Work, and Why They Evolved.",
+    "Dhawan E. Digital Body Language: How to Build Trust and Connection, No Matter the Distance. St. Martin's Press, 2021.",
+    "Pennebaker J.W. The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press, 2011.",
+    "Ross L. The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process. Advances in Experimental Social Psychology, 1977.",
+    "Ireland M.E., Pennebaker J.W. Language style matching in writing: synchrony in essays, correspondence, and poetry. Journal of Personality and Social Psychology, 2010."
+  ]
+}

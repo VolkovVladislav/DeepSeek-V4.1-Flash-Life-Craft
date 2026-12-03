@@ -1,0 +1,212 @@
+{
+  "slug": "stress-signals",
+  "description": "Курс исследует, как физическое и психологическое напряжение проявляется в нашем теле, мимике и речи. Мы разберем научные основы невербальной коммуникации, отделим доказанные факты от популярных мифов и научимся замечать скрытые сигналы дискомфорта у окружающих, избегая поспешных выводов.",
+  "audience": [
+    "Люди, интересующиеся психологией и невербальной коммуникацией",
+    "Руководители, HR-специалисты и переговорщики",
+    "Все, кто хочет лучше понимать эмоциональное состояние близких и коллег"
+  ],
+  "outcomes": [
+    "Понимание эволюционных и физиологических механизмов стрессовых реакций",
+    "Умение распознавать маркеры напряжения в мимике, позе и голосе",
+    "Способность отличать реальные сигналы стресса от индивидуальных привычек",
+    "Знание ограничений «чтения людей» и понимание феномена «ошибки Отелло»"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Физиология и лицо: как тело выдает тревогу",
+      "summary": "Вы узнаете, как эволюция сформировала наши реакции на опасность, почему вегетативную нервную систему невозможно полностью контролировать, и разберетесь в научных спорах вокруг микровыражений лица.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Анатомия тревоги",
+          "text": "Разбираем биологический фундамент стресса: от древних реакций выживания до неконтролируемых физиологических проявлений.",
+          "chapters": [
+            {
+              "slug": "evolution-of-stress",
+              "title": "Эволюция стресса: почему тело нас выдает",
+              "minutes": 7
+            },
+            {
+              "slug": "autonomic-storm",
+              "title": "Вегетативная буря: пульс, пот и дыхание",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Лицо как зеркало напряжения",
+          "text": "Изучаем, как стресс отражается на нашем лице, и погружаемся в главные научные дебаты о природе человеческой мимики.",
+          "chapters": [
+            {
+              "slug": "microexpressions-debate",
+              "title": "Микровыражения: правда или миф?",
+              "minutes": 9
+            },
+            {
+              "slug": "eyes-and-jaws",
+              "title": "Глаза и челюсти: скрытые маркеры",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Язык тела и пространственные сигналы",
+      "summary": "Вы поймете, как стресс меняет нашу позу, заставляет совершать успокаивающие жесты и трансформирует характеристики нашего голоса и речи.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Поза и движения",
+          "text": "Анализируем макромоторику: от внезапного оцепенения до суетливых движений, направленных на самоуспокоение.",
+          "chapters": [
+            {
+              "slug": "freeze-and-fidget",
+              "title": "Замирание и суета: две крайности стресса",
+              "minutes": 7
+            },
+            {
+              "slug": "barriers-and-adaptors",
+              "title": "Барьеры и адаптеры: как мы успокаиваем себя",
+              "minutes": 8
+            },
+            {
+              "slug": "fonovaya-trevoga",
+              "title": "Тревога без повода: стресс как фон",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Голос и речь",
+          "text": "Исследуем акустические и лингвистические изменения: как стресс заставляет голос дрожать, а слова — путаться.",
+          "chapters": [
+            {
+              "slug": "vocal-markers",
+              "title": "Вокальные маркеры: когда голос дрожит",
+              "minutes": 7
+            },
+            {
+              "slug": "linguistics-of-stress",
+              "title": "Лингвистика стресса: как меняются слова",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Контекст, ошибки и хроническое напряжение",
+      "summary": "Вы научитесь избегать главных ловушек интерпретации, поймете влияние культуры на проявление эмоций и узнаете, как выглядят тихие сигналы выгорания и хронического стресса.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Ловушки интерпретации",
+          "text": "Разбираем, почему наша интуиция часто ошибается при чтении других людей и как не стать жертвой собственных предубеждений.",
+          "chapters": [
+            {
+              "slug": "othello-error",
+              "title": "Ошибка Отелло и эффект ореола",
+              "minutes": 8
+            },
+            {
+              "slug": "cultural-differences",
+              "title": "Культурные различия в проявлении стресса",
+              "minutes": 7
+            },
+            {
+              "slug": "burnout-signals",
+              "title": "Выгорание и депрессия: тихие сигналы",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Хроническое напряжение",
+          "text": "Переходим от острых реакций к долгосрочным: как заметить, что человек находится в состоянии длительного истощения.",
+          "chapters": [
+            {
+              "slug": "empathy-without-burnout",
+              "title": "Эмпатия без выгорания: как реагировать на чужой стресс",
+              "minutes": 7
+            },
+            {
+              "slug": "nevozmozhno-ubyzhat",
+              "title": "Стресс, от которого не убежать",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Роберт Сапольски. «Почему у зебр не бывает инфаркта. Психология стресса» (2004)",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции» (2017)",
+    "Десмонд Моррис. «Библия языка телодвижений» (1977 / 2002)",
+    "Пол Экман. «Психология эмоций. Я знаю, что ты чувствуешь» (2003)",
+    "Джеймс Пеннебейкер. «Тайная жизнь местоимений» (2011)"
+  ],
+  "sources": [
+    "Sapolsky, R. M. Why Zebras Don't Get Ulcers. Holt Paperbacks, 2004.",
+    "Barrett, L. F. How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt, 2017.",
+    "Ekman, P. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books, 2003.",
+    "Porges, S. W. The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company, 2011.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Pennebaker, J. W. The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press, 2011.",
+    "Сапольски Р. Почему у зебр не бывает язвы. Психология стресса. — СПб.: Питер, 2017.",
+    "Наварро Дж., Карлинс М. Я вижу, о чём вы думаете. Как читать человека словно книгу. — М.: Попурри, 2011.",
+    "Экман П. Психология эмоций. Я знаю, что ты чувствуешь. — СПб.: Питер, 2010.",
+    "Porges, S. W. (2011). The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company.",
+    "Cannon, W. B. (1915). Bodily Changes in Pain, Hunger, Fear and Rage. D. Appleton and Company.",
+    "Sapolsky, R. M. (2004). Why Zebras Don't Get Ulcers: The Acclaimed Guide to Stress, Stress-Related Diseases, and Coping. Holt Paperbacks.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Lykken, D. T. (1998). A Tremor in the Blood: Uses and Abuses of the Lie Detector. Perseus Books.",
+    "National Research Council. (2003). The Polygraph and Lie Detection. National Academies Press.",
+    "Пол Экман. Психология эмоций. Я знаю, что ты чувствуешь (Emotions Revealed)",
+    "Лиза Фельдман Барретт. Как рождаются эмоции (How Emotions Are Made)",
+    "Hillel Aviezer, Yaacov Trope, Alexander Todorov. Body Cues, Not Facial Expressions, Discriminate Between Intense Positive and Negative Emotions (Science, Vol. 338, 2012)",
+    "Пол Экман, Уоллес Фризен. Узнай лжеца по выражению лица (Unmasking the Face)",
+    "Navarro J., Karlins M. What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. — William Morrow Paperbacks, 2008.",
+    "Моррис Д. Голая обезьяна / Пер. с англ. — М.: Эксмо, 2009.",
+    "Сапольски Р. Почему у зебр не бывает инфаркта. Психология стресса / Пер. с англ. — СПб.: Питер, 2018.",
+    "Левин П. Пробуждение тигра. Исцеление травмы / Пер. с англ. — М.: АСТ, 2021.",
+    "Экман Пол. Психология лжи. Обмани меня, если сможешь. — Питер, 2010.",
+    "Наварро Джо. Я вижу, о чём вы думаете. — Попурри, 2009.",
+    "Моррис Десмонд. Наблюдая за человеком. — КоЛибри, 2020.",
+    "Пиз Аллан, Пиз Барбара. Новый язык телодвижений. — Эксмо, 2006. (С учётом критического отношения к отдельным выводам авторов в современной науке).",
+    "Scherer, K. R. (2003). Vocal communication of emotion: A review of research paradigms. Speech Communication.",
+    "Hollien, H. (1990). The Acoustics of Crime: The New Science of Forensic Phonetics. Plenum Press.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Gobl, C., & Ní Chasaide, A. (2003). The role of voice quality in communicating emotion, mood and attitude. Speech Communication.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press.",
+    "Van der Kolk, B. (2014). The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma. Viking.",
+    "Just, M. A., & Carpenter, P. A. (1992). A capacity theory of comprehension: Individual differences in working memory. Psychological Review, 99(1), 122–149.",
+    "Biber, D., et al. (1999). Longman Grammar of Spoken and Written English. Pearson Education.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States. Journal of Personality and Social Psychology.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Ekman, P. (1972). Universals and cultural differences in facial expressions of emotion. Nebraska Symposium on Motivation.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Matsumoto, D., & Hwang, H. C. (2016). Reading facial expressions of emotion. American Psychological Association.",
+    "Kleinman, A. (1986). Social Origins of Distress and Disease: Depression, Neurasthenia, and Pain in Modern China. Yale University Press.",
+    "Макьюэн Б. «Конец стресса, каким мы его знаем» (Bruce McEwen, The End of Stress As We Know It)",
+    "Сапольски Р. «Психология стресса» (Why Zebras Don't Get Ulcers)",
+    "Соломон Э. «Демон полуденный. Анатомия депрессии» (The Noonday Demon: An Atlas of Depression)",
+    "Michalak, J., et al. (2009). \"Embodiment of Sadness and Depression—Gait Patterns Associated With Dysphoric and Depressed Features\". Psychosomatic Medicine.",
+    "Hatfield, E., Cacioppo, J. T., & Rapson, R. L. Emotional Contagion. Cambridge University Press.",
+    "Singer, T., & Klimecki, O. M. Empathy and compassion. Current Biology.",
+    "de Waal, F. The Age of Empathy: Nature's Lessons for a Kinder Society. Harmony Books."
+  ]
+}

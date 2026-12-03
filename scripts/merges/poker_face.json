@@ -1,0 +1,7 @@
+{
+  "onset-asymmetry": ["duration-tells"],
+  "blank-face-tells": ["left-right-asymmetry"],
+  "leakage-hierarchy": ["legs-and-feet"],
+  "preparation-scripts": ["sleep-and-state"],
+  "why-people-mask": ["talking-to-masked"]
+}

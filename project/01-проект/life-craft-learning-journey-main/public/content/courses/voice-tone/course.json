@@ -1,0 +1,257 @@
+{
+  "slug": "voice-tone",
+  "description": "Курс «Голос между строк» погружает в науку о паралингвистике, исследуя, как темп, тембр и интонация выдают наши истинные эмоции, скрытые мотивы и физиологическое состояние. Опираясь на современные исследования в области акустической психологии и нейробиологии, мы разберем, почему голос невозможно полностью контролировать и как научиться «слышать» больше, чем просто слова. Вы узнаете о пределах профилирования по голосу и о том, где заканчивается наука и начинаются опасные мифы поп-психологии.",
+  "audience": [
+    "Люди, интересующиеся психологией невербального общения и желающие глубже понимать скрытые мотивы собеседников.",
+    "Специалисты, чья работа напрямую связана с переговорами, HR, управлением, психотерапией и коммуникациями.",
+    "Все, кто хочет развить эмпатию, улучшить навыки активного слушания и научиться критически оценивать популярные мифы о «чтении людей»."
+  ],
+  "outcomes": [
+    "Понимание физиологических и нейробиологических механизмов, отвечающих за формирование акустических характеристик голоса.",
+    "Умение различать научно обоснованные факты о связи голоса и эмоций от псевдонаучных мифов и техник «быстрого чтения лиц и голосов».",
+    "Знание того, как реальный стресс, когнитивная нагрузка при обмане, уверенность и усталость отражаются на темпе, паузах и микротреморах.",
+    "Осознание серьезных ограничений акустического профилирования и понимание опасности поспешных выводов о человеке вне контекста."
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Биомеханика и эволюция: как рождается звук",
+      "summary": "На первой неделе мы разберем физиологические основы голоса, связь акустического аппарата с нервной системой и эволюционные причины того, почему интонации стали важнейшим инструментом выживания и социальной адаптации.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Анатомия искренности: физиология голоса",
+          "text": "Изучение того, как нейронные импульсы превращаются в звук и почему вегетативная нервная система не позволяет нам полностью контролировать интонации.",
+          "chapters": [
+            {
+              "slug": "anatomy-of-sound-generation",
+              "title": "От нейрона до резонанса: скрытый механизм речи",
+              "minutes": 8
+            },
+            {
+              "slug": "evolutionary-purpose-of-prosody",
+              "title": "Древнее слов: зачем эволюции понадобилась паралингвистика",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Тембр как акустический отпечаток личности",
+          "text": "Анализ факторов, формирующих уникальную окраску голоса: от генетики и строения черепа до гормонального фона и возраста.",
+          "chapters": [
+            {
+              "slug": "timbre-and-anatomical-identity",
+              "title": "Архитектура тембра: почему мы звучим неповторимо",
+              "minutes": 7
+            },
+            {
+              "slug": "hormones-and-vocal-pitch",
+              "title": "Химия звука: гормоны, высота и сексуальный диморфизм",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Акустика эмоций и социальные сигналы",
+      "summary": "Вторая неделя посвящена тому, как конкретные эмоции и социальные состояния (стресс, уверенность, истощение) меняют физические параметры звуковой волны.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Как звучат чувства: акустические профили эмоций",
+          "text": "Разбор исследований Клауса Шерера и других ученых о том, какие частоты и ритмы соответствуют страху, гневу, радости и грусти.",
+          "chapters": [
+            {
+              "slug": "acoustic-profiles-of-basic-emotions",
+              "title": "Спектрограмма гнева и радости: измерение невидимого",
+              "minutes": 8
+            },
+            {
+              "slug": "stress-and-microtremors",
+              "title": "Голос под давлением: стресс, тревога и микротреморы",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Социальная иерархия и скрытые состояния",
+          "text": "Изучение акустических маркеров социального статуса, доминирования, а также неочевидных состояний вроде клинической депрессии.",
+          "chapters": [
+            {
+              "slug": "sound-of-power-and-dominance",
+              "title": "Звучание власти: темп, паузы и маркеры доминирования",
+              "minutes": 7
+            },
+            {
+              "slug": "fatigue-depression-and-voice",
+              "title": "Голос истощения: акустические маркеры депрессии и выгорания",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Иллюзия контроля и детекция лжи",
+      "summary": "Третья неделя разрушает популярные мифы о возможности безошибочно распознавать ложь по голосу и объясняет, как когнитивная нагрузка влияет на нашу речь.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Пределы актерского мастерства",
+          "text": "Анализ того, насколько человек способен сознательно управлять своим голосом и почему мы не слышим себя так, как нас слышат другие.",
+          "chapters": [
+            {
+              "slug": "limits-of-vocal-control",
+              "title": "Слепое пятно восприятия: почему мы не знаем свой голос",
+              "minutes": 7
+            },
+            {
+              "slug": "cognitive-load-and-speech-patterns",
+              "title": "Тяжесть мысли: как когнитивная нагрузка ломает ритм",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Голос и обман: наука против мифов",
+          "text": "Критический разбор технологий и теорий, обещающих выявить ложь по голосу, и реальные научные данные о поведении лжецов.",
+          "chapters": [
+            {
+              "slug": "voice-stress-analysis-myths",
+              "title": "Миф о голосовом детекторе лжи: анализ VSA",
+              "minutes": 8
+            },
+            {
+              "slug": "deception-and-acoustic-cues",
+              "title": "Как на самом деле звучит ложь: исследования Олдерта Фрая",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Контекст, технологии и этика профилирования",
+      "summary": "На заклюкающей неделе мы рассмотрим, как искусственный интеллект пытается анализировать наши голоса, обсудим проблему культурных различий и затронем этику «чтения людей».",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Машинный слух и ошибки алгоритмов",
+          "text": "Исследование современных попыток научить ИИ распознавать эмоции и болезни по голосу, а также системных ошибок этих технологий.",
+          "chapters": [
+            {
+              "slug": "ai-voice-emotion-recognition",
+              "title": "Алгоритмы слушают: ИИ и распознавание эмоций",
+              "minutes": 7
+            },
+            {
+              "slug": "cultural-differences-in-prosody",
+              "title": "Трудности перевода: культура и акустические иллюзии",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Границы интерпретации",
+          "text": "Подведение итогов курса: почему голос следует воспринимать как инструмент эмпатии, а не как рентгеновский аппарат для чужих душ.",
+          "chapters": [
+            {
+              "slug": "the-danger-of-confirmation-bias",
+              "title": "Ловушка Шерлока: предвзятость подтверждения в профилировании",
+              "minutes": 7
+            },
+            {
+              "slug": "ethics-of-acoustic-profiling",
+              "title": "Этика слушания: голос как зеркало, а не рентген",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Книга «Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage» — Paul Ekman, 2001",
+    "Книга «Detecting Lies and Deceit: Pitfalls and Opportunities» — Aldert Vrij, 2008",
+    "Статья «Vocal communication of emotion: A review of research paradigms» — Klaus R. Scherer, 2003",
+    "Книга «The Science of the Singing Voice» — Johan Sundberg, 1987",
+    "Статья «Acoustic markers of depression» — Mundt et al., 2012"
+  ],
+  "sources": [
+    "Scherer, K. R. Vocal communication of emotion: A review of research paradigms. Speech Communication, 2003.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Ekman, P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Titze, I. R. Principles of Voice Production. Prentice Hall, 1994.",
+    "Pell, M. D., et al. Recognizing emotion in a foreign language. Journal of Nonverbal Behavior, 2009.",
+    "Hollien, H. The Acoustics of Crime: The New Science of Forensic Phonetics. Plenum Press, 1990.",
+    "Titze, I. R. (1994). Principles of Voice Production. Prentice Hall.",
+    "Scherer, K. R. (2003). Vocal communication of emotion: A review of research paradigms. Speech Communication.",
+    "Porges, S. W. (2011). The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Dunbar, R. I. M. (1996). Grooming, Gossip, and the Evolution of Language. Harvard University Press.",
+    "Cheney, D. L., & Seyfarth, R. M. (1990). How Monkeys See the World: Inside the Mind of Another Species. University of Chicago Press.",
+    "Fernald, A. (1989). Intonation and communicative intent in mothers' speech to infants: Is the melody the message? Child Development.",
+    "LeDoux, J. (1996). The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon & Schuster.",
+    "Titze, I. R. (2000). Principles of Voice Production. National Center for Voice and Speech.",
+    "Hollien, H. (2002). Forensic Voice Identification. Academic Press.",
+    "National Research Council. (2003). Voice Communication Between Humans and Machines. National Academies Press.",
+    "Sataloff, R. T. (2005). Professional Voice: The Science and Art of Clinical Care. Plural Publishing.",
+    "Puts, D. A. (2010). Beauty and the beast: mechanisms of sexual selection in humans. Evolution and Human Behavior.",
+    "Pipitone, R. N., & Gallup, G. G. (2008). Women's voice attractiveness varies across the menstrual cycle. Evolution and Human Behavior.",
+    "Klofstad, C. A., Anderson, R. C., & Peters, S. (2012). Sounds like a winner: voice pitch influences perception of leadership capacity. Proceedings of the Royal Society B: Biological Sciences.",
+    "Juslin, P. N., & Laukka, P. (2003). Communication of emotions in vocal expression and music performance: Different channels, same code? Psychological Bulletin.",
+    "Sauter, D. A., Eisner, F., Ekman, P., & Scott, S. K. (2010). Cross-cultural recognition of basic emotions through nonverbal emotional vocalizations. Proceedings of the National Academy of Sciences.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Scherer, K. R. (1986). Vocal affect expression: A review and a model for future research. Psychological Bulletin.",
+    "Marmar, C. R., et al. (2019). Speech-based markers for posttraumatic stress disorder in US veterans. Depression and Anxiety.",
+    "Giddens, A. W., et al. (2013). Vocal indices of stress: A review. Journal of Voice.",
+    "Lippold, O. C. J. (1971). Physiological tremor. Scientific American.",
+    "Giles, H., & Ogay, T. (2007). Communication Accommodation Theory. In B. B. Whaley & W. Samter (Eds.), Explaining communication: Contemporary theories and exemplars.",
+    "Gregory, S. W., & Webster, S. (1996). A nonverbal signal in voices of interview partners effectively predicts communication accommodation and social status perceptions. Journal of Personality and Social Psychology.",
+    "Ko, S. J., Sadler, M. S., & Galinsky, A. D. (2015). The sound of power: Conveying and detecting hierarchical rank through voice. Psychological Science.",
+    "Klofstad, C. A., Anderson, R. C., & Peters, S. R. (2012). Sounds like a winner: voice pitch influences perception of leadership capacity in both men and women. Proceedings of the Royal Society B: Biological Sciences.",
+    "Mundt, J. C., et al. (2012). Voice acoustic measures of depression severity and treatment response collected via interactive voice response (IVR) technology. Journal of Neurolinguistics.",
+    "Cummins, N., et al. (2015). A review of depression and suicide risk assessment using speech analysis. Speech Communication.",
+    "Low, L.-S., et al. (2011). Influence of clinical depression on clinical properties of speech. IEEE Transactions on Biomedical Engineering.",
+    "Scott, S. K., Lavan, N., Chen, S., & McGettigan, C. (2014). The social life of laughter. Trends in Cognitive Sciences.",
+    "Bryant, G. A., & Aktipis, C. A. (2014). The animal nature of spontaneous human laughter. Evolution and Human Behavior.",
+    "Levelt, W. J. M. (1989). Speaking: From Intention to Articulation. MIT Press.",
+    "Clark, H. H., & Tree, J. E. F. (2002). Using uh and um in spontaneous speaking. Cognition.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Cutler, A. (2012). Native Listening: Language Experience and the Recognition of Spoken Words. MIT Press.",
+    "Eriksson, A., & Lacerda, F. (2007). Charlatanry in forensic speech science: A problem to be taken seriously. International Journal of Speech, Language and the Law.",
+    "Hollien, H. (1990). The Acoustics of Crime: The New Science of Forensic Phonetics. Plenum Press.",
+    "Ekman, P. (1985). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "National Research Council. (2003). The Polygraph and Lie Detection. The National Academies Press.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Vrij, A., Granhag, P. A., & Porter, S. (2010). Pitfalls and opportunities in nonverbal and verbal lie detection. Psychological Science in the Public Interest.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Vrij, A., Fisher, R. P., & Blank, H. (2017). A cognitive approach to lie detection: A meta-analysis. Psychological Bulletin.",
+    "Little, M. A., et al. (2009). Suitability of dysphonia measurements for telemonitoring of Parkinson's disease. IEEE Transactions on Biomedical Engineering.",
+    "Picard, R. W. (1997). Affective Computing. MIT Press.",
+    "Crawford, K. (2021). Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence. Yale University Press.",
+    "Schuller, B. W. (2018). Speech Emotion Recognition: Two Decades in a Nutshell, Benchmarks, and Ongoing Trends. Communications of the ACM.",
+    "Elfenbein, H. A., & Ambady, N. (2002). On the universality and cultural specificity of emotion recognition: A meta-analysis. Psychological Bulletin.",
+    "Scherer, K. R., Banse, R., & Wallbott, H. G. (2001). Emotion inferences from vocal expression correlate across languages and cultures. Journal of Cross-Cultural Psychology.",
+    "Pell, M. D., Monetta, L., Paulmann, S., & Kotz, S. A. (2009). Recognizing emotion in a foreign language. Journal of Nonverbal Behavior.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Канеман Д. Думай медленно... решай быстро.",
+    "Экман П. Психология лжи. Обмани меня, если сможешь.",
+    "Барретт Л. Ф. Как рождаются эмоции.",
+    "Торндайк Э. Постоянная ошибка в психологических оценках.",
+    "Joseph Turow. The Voice Catchers: How Marketers Listen In to Exploit Your Feelings, Your Privacy, and Your Wallet (Yale University Press).",
+    "Shoshana Zuboff. The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power (PublicAffairs).",
+    "Paul Ekman. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage (W. W. Norton & Company).",
+    "Klaus R. Scherer. Vocal Emotion Expression: A Review and Model for Future Research. Psychological Bulletin."
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "slug": "emotional-iq",
+  "description": "Этот курс развенчивает популярные мифы о «чтении людей по лицам» и погружает в современную науку об эмоциях. Вы узнаете, как мозг конструирует чувства, почему контекст важнее мимики и как научиться по-настоящему понимать себя и окружающих, опираясь на нейробиологию, а не на псевдонаучные шаблоны.",
+  "audience": [
+    "Любознательные люди, желающие понять истинную природу человеческого поведения и реакций",
+    "Те, кто хочет улучшить навыки эмпатии и коммуникации, опираясь на достоверные научные данные",
+    "Специалисты, работающие с людьми, уставшие от стереотипных тренингов по «языку тела»",
+    "Люди, стремящиеся разобраться в собственных чувствах и повысить уровень эмоциональной гранулярности"
+  ],
+  "outcomes": [
+    "Понимание эволюции взглядов на эмоции: от классической теории базовых эмоций до современной теории конструирования",
+    "Осознание ограничений и опасностей попыток «читать людей» исключительно по мимике и жестам",
+    "Знание о роли интероцепции (сигналов тела) и культурного контекста в формировании эмоционального опыта",
+    "Понимание нейробиологических механизмов эмпатии и причин, по которым сопереживание требует когнитивных усилий"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Природа эмоций: от биологии к конструированию реальности",
+      "summary": "На первой неделе вы узнаете историю изучения эмоций, разберетесь в споре между сторонниками базовых эмоций и современной нейробиологией, а также поймете, как мозг предсказывает чувства.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Классический взгляд и его ограничения",
+          "text": "Как наука XX века убедила нас в универсальности эмоций и почему эти выводы сейчас подвергаются жесткой критике.",
+          "chapters": [
+            {
+              "slug": "ot-darvina-do-ekmana",
+              "title": "От Дарвина до Экмана: теория базовых эмоций",
+              "minutes": 8
+            },
+            {
+              "slug": "mify-pop-kultury-obmani-menya",
+              "title": "Заблуждения поп-культуры: почему сериал «Обмани меня» не работает",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Новая парадигма: как мозг создает чувства",
+          "text": "Переход от реактивной модели эмоций к предиктивной: революционная теория конструирования Лизы Фельдман Барретт.",
+          "chapters": [
+            {
+              "slug": "revoluciya-lizy-feldman-barrett",
+              "title": "Революция Лизы Фельдман Барретт: конструирование эмоций",
+              "minutes": 8
+            },
+            {
+              "slug": "interocepciya-i-telo",
+              "title": "Интероцепция: почему урчание в животе превращается в тревогу",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо, тело и контекст: как мы выражаем себя",
+      "summary": "На второй неделе мы исследуем парадоксы человеческой мимики, разберем популярные мифы о «языке тела» и докажем решающую роль контекста в восприятии эмоций.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Анатомия выражения",
+          "text": "Что на самом деле транслирует наше лицо и почему мимика часто противоречит внутреннему состоянию.",
+          "chapters": [
+            {
+              "slug": "ulibka-dyushena-i-slezi",
+              "title": "Улыбка Дюшена и слезы радости: парадоксы мимики",
+              "minutes": 7
+            },
+            {
+              "slug": "mify-yazyka-tela",
+              "title": "Язык тела: почему скрещенные руки — это просто скрещенные руки",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Власть контекста",
+          "text": "Почему без знания ситуации любая эмоция превращается в набор бессмысленных мышечных сокращений.",
+          "chapters": [
+            {
+              "slug": "effekt-kuleshova-i-vospriyatie",
+              "title": "Эффект Кулешова: как ситуация меняет эмоцию",
+              "minutes": 6
+            },
+            {
+              "slug": "socialniy-kontekst-i-auditoriya",
+              "title": "Аудитория: почему в одиночестве мы плачем иначе",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Чужие чувства: эмпатия и культурный код",
+      "summary": "На третьей неделе вы изучите нейробиологию сопереживания, критику теории зеркальных нейронов и узнаете, как разные культуры программируют наши эмоции.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Нейробиология сопереживания",
+          "text": "Как наш мозг пытается понять других людей и почему эмпатия иногда приносит боль.",
+          "chapters": [
+            {
+              "slug": "zerkalnie-neirony-mif-i-pravda",
+              "title": "Зеркальные нейроны: научный прорыв или переоцененная гипотеза?",
+              "minutes": 8
+            },
+            {
+              "slug": "empaticheskoe-vigoranie",
+              "title": "Эмпатическое выгорание и цена сочувствия",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Культурный код эмоций",
+          "text": "Как язык, общество и география формируют правила того, что и когда мы должны чувствовать.",
+          "chapters": [
+            {
+              "slug": "trudnosti-perevoda-nevidimie-emocii",
+              "title": "Трудности перевода: эмоции, которых нет в вашем языке",
+              "minutes": 8
+            },
+            {
+              "slug": "pravila-proyavleniya-chuvstv",
+              "title": "Восток и Запад: как культура диктует правила",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Понимание себя: внутренний эмоциональный ландшафт",
+      "summary": "На финальной неделе мы перенесем фокус на самопознание. Вы узнаете о концепции эмоциональной гранулярности и о том, почему эмоции необходимы для рациональных решений.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Эмоциональная гранулярность",
+          "text": "Почему богатство словаря напрямую связано с вашим психологическим благополучием и здоровьем.",
+          "chapters": [
+            {
+              "slug": "slovar-chuvstv-zachem-nuzhna-granulyarnost",
+              "title": "Словарь чувств: зачем различать 50 оттенков грусти",
+              "minutes": 7
+            },
+            {
+              "slug": "pereosmislenie-emociy",
+              "title": "Архитектура саморегуляции: мы чувствуем то, что можем назвать",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Эмоции и разум",
+          "text": "Разрушение древнего мифа о том, что разум и чувства находятся в вечной войне.",
+          "chapters": [
+            {
+              "slug": "oshibka-dekarta-damasio",
+              "title": "Ошибка Декарта: почему без эмоций невозможен выбор",
+              "minutes": 8
+            },
+            {
+              "slug": "racionalnoe-protiv-emocionalnogo",
+              "title": "Конец ложной дихотомии: целостный мозг",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Лиза Фельдман Барретт. Как рождаются эмоции (How Emotions Are Made), 2017",
+    "Антонио Дамасио. Ошибка Декарта: эмоции, разум и человеческий мозг (Descartes' Error), 1994",
+    "Франс де Вааль. Эпоха эмпатии. Уроки природы для счастливого общества (The Age of Empathy), 2009",
+    "Дачер Келтнер. Рожденные быть добрыми (Born to Be Good), 2009"
+  ],
+  "sources": [
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Ekman, P. (1992). An argument for basic emotions. Cognition and Emotion, 6(3-4).",
+    "Jack, R. E., Garrod, O. G., Yu, H., Caldara, R., & Schyns, P. G. (2012). Facial expressions of emotion are not culturally universal. Proceedings of the National Academy of Sciences.",
+    "Damasio, A. R. (1994). Descartes' error: Emotion, reason, and the human brain. Putnam.",
+    "Hickok, G. (2014). The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton & Company.",
+    "Kashdan, T. B., Barrett, L. F., & McKnight, P. E. (2015). Unpacking Emotion Differentiation. Current Directions in Psychological Science.",
+    "Darwin, C. (1872). The Expression of the Emotions in Man and Animals. John Murray.",
+    "Ekman, P., & Friesen, W. V. (1971). Constants across cultures in the face and emotion. Journal of Personality and Social Psychology, 17(2), 124–129.",
+    "Russell, J. A. (1994). Is there universal recognition of emotion from facial expression? A review of the cross-cultural studies. Psychological Bulletin, 115(1), 102–141.",
+    "Gendron, M., Roberson, D., van der Vyver, J. M., & Barrett, L. F. (2014). Perceptions of emotion from facial expressions are not culturally universal: Evidence from a remote culture. Emotion, 14(2), 251–262.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Vrij, A., Hartwig, M., & Granhag, P. A. (2019). Reading Lies: Nonverbal Communication and Deception. Annual Review of Psychology.",
+    "Porter, S., & ten Brinke, L. (2008). Reading between the lies: Identifying concealed and falsified emotions in universal facial expressions. Psychological Science.",
+    "United States Government Accountability Office (GAO). (2013). Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities.",
+    "Lindquist, K. A., Wager, T. D., Kober, H., Bliss-Moreau, E., & Barrett, L. F. (2012). The brain basis of emotion: a meta-analytic review. Behavioral and Brain Sciences.",
+    "Russell, J. A. (2003). Core affect and the psychological construction of emotion. Psychological Review.",
+    "Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience.",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями».",
+    "Dutton, D. G., & Aron, A. P. (1974). Some evidence for heightened sexual attraction under conditions of high anxiety. Journal of Personality and Social Psychology.",
+    "Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences.",
+    "Duchenne de Boulogne, G.-B. (1990). The Mechanism of Human Facial Expression (R. A. Cuthbertson, Trans.). Cambridge University Press.",
+    "Keltner, D. (2009). Born to Be Good: The Science of a Meaningful Life. W. W. Norton & Company.",
+    "Aragón, O. R., Clark, M. S., Dyer, R. L., & Bargh, J. A. (2015). Dimorphous Expressions of Positive Emotion: Displays of Both Care and Aggression in Response to Cute Stimuli. Psychological Science.",
+    "Krys, K. et al. (2016). Be Careful Where You Smile: Culture Shapes Judgments of Intelligence and Honesty of Smiling Individuals. Journal of Nonverbal Behavior.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Mehrabian, A. (1971). Silent Messages. Wadsworth.",
+    "Ranehill, E., et al. (2015). Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women. Psychological Science.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Burgoon, J. K., Guerrero, L. K., & Floyd, K. (2016). Nonverbal Communication. Routledge.",
+    "Aviezer, H., Trope, Y., & Todorov, A. (2012). Body cues, not facial expressions, discriminate between intense positive and negative emotions. Science, 338(6111), 1225-1229.",
+    "Russell, J. A. (1997). Reading emotions from and into faces: Resurrecting a dimensional-contextual perspective. The psychology of facial expression, 295-320.",
+    "Elfenbein, H. A., & Ambady, N. (2002). On the universality and cultural specificity of emotion recognition: a meta-analysis. Psychological bulletin, 128(2), 203.",
+    "Fridlund, A. J. (1994). Human facial expression: An evolutionary view. Academic Press.",
+    "Kraut, R. E., & Johnston, R. E. (1979). Social and emotional messages of smiling: An ethological approach. Journal of Personality and Social Psychology.",
+    "Rimé, B. (2009). Emotion elicits the social sharing of emotion: Theory and empirical review. Emotion Review.",
+    "Hochschild, A. R. (1983). The managed heart: Commercialization of human feeling. University of California Press.",
+    "Fernández-Dols, J. M., & Ruiz-Belda, M. A. (1995). Are smiles a sign of happiness? Gold medal winners at the Olympic Games. Journal of Personality and Social Psychology.",
+    "Rizzolatti G., Sinigaglia C. Mirrors in the Brain: How Our Minds Share Actions and Emotions. — Oxford University Press, 2008.",
+    "Hickok G. The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. — W. W. Norton & Company, 2014.",
+    "Frith U., Frith C. D. Development and neurophysiology of mentalizing // Philosophical Transactions of the Royal Society B: Biological Sciences, 2003.",
+    "Singer, T., & Klimecki, O. M. (2014). Empathy and compassion. Current Biology, 24(18), R875-R878.",
+    "Bloom, P. (2016). Against Empathy: The Case for Rational Compassion. Ecco.",
+    "Halifax, J. (2018). Standing at the Edge: Finding Freedom Where Fear and Courage Meet. Flatiron Books.",
+    "Klimecki, O. M., Leiberg, S., Lamm, C., & Singer, T. (2012). Functional neural plasticity and associated changes in positive affect after compassion training. Cerebral Cortex, 23(7), 1552-1561.",
+    "Pavlenko, A. (2014). The Bilingual Mind: And What it Tells Us about Language and Thought. Cambridge University Press.",
+    "Rosaldo, R. (1989). Culture and Truth: The Remaking of Social Analysis. Beacon Press.",
+    "Doi, T. (1973). The Anatomy of Dependence. Kodansha International.",
+    "Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences, 33(2-3), 61-83.",
+    "Jack, R. E., Blais, C., Scheepers, C., Schyns, P. G., & Caldara, R. (2009). Cultural confusions show that facial expressions are not universal. Current Biology, 19(18), 1543-1548.",
+    "Ekman, P. (1972). Universals and cultural differences in facial expressions of emotion. Nebraska Symposium on Motivation, 19, 207-283.",
+    "Feldman Barrett, L. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Lieberman, M. D., et al. \"Putting Feelings Into Words: Affect Labeling Disrupts Amygdala Activity in Response to Affective Stimuli\". Psychological Science.",
+    "Kashdan, T. B., et al. \"Emotion differentiation as resilience against excessive alcohol use: An ecological momentary assessment in underage social drinkers\". Psychological Science.",
+    "Марк Брэкетт. «Разрешение на чувства. Как открыть в себе эмоции, чтобы их пережить».",
+    "Gross, J. J. (2015). Emotion Regulation: Current Status and Future Prospects. Psychological Inquiry, 26(1), 1-26.",
+    "Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. Journal of Experimental Psychology: General, 143(3), 1144–1158.",
+    "Gross, J. J., & Levenson, R. W. (1997). Hiding feelings: The acute effects of inhibiting negative and positive emotion. Journal of Abnormal Psychology, 106(1), 95–103.",
+    "Дамасио А. Ошибка Декарта: эмоции, разум и человеческий мозг.",
+    "Канеман Д. Думай медленно... решай быстро.",
+    "Сапольски Р. Биология добра и зла. Как наука объясняет наши поступки.",
+    "Платон. Федр.",
+    "Barrett, L. F. (2020). Seven and a Half Lessons About the Brain. Houghton Mifflin Harcourt.",
+    "Striedter, G. F. (2005). Principles of Brain Evolution. Sinauer Associates.",
+    "Pessoa, L. (2013). The Cognitive-Emotional Brain: From Interactions to Integration. MIT Press.",
+    "McGaugh, J. L. (2003). Memory and Emotion: The Making of Lasting Memories. Columbia University Press."
+  ]
+}

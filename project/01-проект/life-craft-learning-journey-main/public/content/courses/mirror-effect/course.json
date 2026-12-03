@@ -1,0 +1,257 @@
+{
+  "slug": "mirror-effect",
+  "description": "Курс исследует феномен бессознательного копирования чужих поз, жестов и речи, известный в науке как «эффект хамелеона». Вы узнаете о нейробиологических и эволюционных корнях этого механизма, разберете научные споры о зеркальных нейронах и поймете, почему попытки искусственно манипулировать языком тела обречены на провал.",
+  "audience": [
+    "Люди, интересующиеся психологией общения и поведенческой наукой",
+    "Те, кто хочет понимать реальные механизмы социальной синхронизации без эзотерики и поп-психологии",
+    "Специалисты, чья работа связана с переговорами, коммуникациями и построением доверительных отношений"
+  ],
+  "outcomes": [
+    "Понимание истинных причин невольного подражания людям, которые нам нравятся",
+    "Способность отличать научно доказанные факты о языке тела от мифов поп-психологии",
+    "Осознание нейробиологических механизмов эмпатии и границ работы зеркальных нейронов",
+    "Понимание того, почему искусственное отзеркаливание вызывает отторжение и как работает социальный клей"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Открытие и анатомия «Эффекта хамелеона»",
+      "summary": "На первой неделе вы узнаете историю изучения невольного подражания, разберете классические эксперименты и поймете, из каких именно элементов состоит поведенческая синхронизация.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Первые наблюдения и научные доказательства",
+          "text": "Разбор того, как наука перешла от изучения гипноза к строгим лабораторным доказательствам повседневного подражания.",
+          "chapters": [
+            {
+              "slug": "ot-gipnoza-k-povsednevnosti",
+              "title": "От гипноза к повседневности: как наука заметила подражание",
+              "minutes": 7
+            },
+            {
+              "slug": "eksperiment-chartrand-i-barga",
+              "title": "Эксперимент Чартранд и Барга: рождение термина «эффект хамелеона»",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Механика процесса: что именно мы копируем",
+          "text": "Детальный взгляд на компоненты отзеркаливания: от движений тела до акцента и выбора слов.",
+          "chapters": [
+            {
+              "slug": "pozy-zhesty-i-mimika",
+              "title": "Позы, жесты и мимика: анатомия синхронизации",
+              "minutes": 7
+            },
+            {
+              "slug": "lingvisticheskoe-otzerkalivanie",
+              "title": "Лингвистическое отзеркаливание: акценты, слова и ритм речи",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Биология и эволюция: зачем нам нужно зеркалить",
+      "summary": "Вы погрузитесь в нейробиологию эмпатии, разберете жаркие споры о зеркальных нейронах и узнаете эволюционный смысл поведенческой синхронизации.",
+      "hours": "3–5 часов",
+      "modules": [
+        {
+          "title": "Модуль 3. Нейробиологические основы",
+          "text": "Исследование работы мозга: от открытия зеркальных нейронов до современных сомнений в их всемогуществе.",
+          "chapters": [
+            {
+              "slug": "zerkalnye-nejrony-mif-ili-realnost",
+              "title": "Зеркальные нейроны: величайшее открытие или научный миф?",
+              "minutes": 9
+            },
+            {
+              "slug": "empatiya-na-urovne-mozga",
+              "title": "Эмпатия на уровне мозга: как подражание связано с сочувствием",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Эволюционная выгода",
+          "text": "Как невольное сходство помогало нашим предкам выживать и формировать сплоченные племена.",
+          "chapters": [
+            {
+              "slug": "socialnyj-klej",
+              "title": "Социальный клей: как синхронизация помогала выживать",
+              "minutes": 6
+            },
+            {
+              "slug": "effekt-svoego",
+              "title": "Эффект «своего»: почему мы не копируем тех, кто нам не нравится",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Социальные и романтические последствия",
+      "summary": "На этой неделе мы рассмотрим, как эффект хамелеона проявляется в дружбе, любви и работе, и почему он так влияет на доверие между людьми.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Отзеркаливание в общении и работе",
+          "text": "Анализ влияния бессознательного копирования на профессиональный успех и формирование симпатии.",
+          "chapters": [
+            {
+              "slug": "paradoks-simpatii",
+              "title": "Парадокс симпатии: мы копируем, потому что любим, или любим, потому что копируем?",
+              "minutes": 6
+            },
+            {
+              "slug": "finansovaya-vygoda",
+              "title": "Финансовая и профессиональная выгода невольного сходства",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Романтическая синхронизация",
+          "text": "Как невербальная подстройка работает на свиданиях и чем грозит полное растворение в партнере.",
+          "chapters": [
+            {
+              "slug": "tanec-svidaniya",
+              "title": "Танец свидания: невербальные сигналы взаимного притяжения",
+              "minutes": 7
+            },
+            {
+              "slug": "opasnost-gipersinhronizacii",
+              "title": "Опасность гиперсинхронизации: потеря себя в слиянии с партнером",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Темная сторона и разоблачение мифов",
+      "summary": "В заключительной части курса мы разберем мифы об «чтении людей» и объясним, почему попытки искусственно копировать поведение других работают против вас.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Ограничения и заблуждения",
+          "text": "Критический взгляд на популярные книги по языку тела и разбор нарушений в работе социального радара.",
+          "chapters": [
+            {
+              "slug": "razoblachenie-yazyka-tela",
+              "title": "Разоблачение языка тела: почему нельзя «читать людей как книгу»",
+              "minutes": 8
+            },
+            {
+              "slug": "sboi-v-otzerkalivanii",
+              "title": "Аутизм, социальная тревожность и сбои в отзеркаливании",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Осознанное манипулирование",
+          "text": "Почему техники НЛП и пикапа по искусственному копированию жестов вызывают эффект «зловещей долины».",
+          "chapters": [
+            {
+              "slug": "iskusstvennoe-otzerkalivanie",
+              "title": "Искусственное отзеркаливание: работает ли оно на практике?",
+              "minutes": 7
+            },
+            {
+              "slug": "granicy-iskrennosti",
+              "title": "Границы искренности: как отличить естественное подражание от фальши",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Франс де Вааль. «Эпоха эмпатии. Уроки природы для счастливого общества» (2009)",
+    "Грегори Хикок. «Миф о зеркальных нейронах. Реальная нейробиология общения и познания» (2014)",
+    "Джакомо Риццолатти, Коррадо Синигалья. «Зеркала в мозге. О механизмах совместного действия и сопереживания» (2006)",
+    "Пол Экман. «Психология эмоций. Я знаю, что ты чувствуешь» (2003)"
+  ],
+  "sources": [
+    "Chartrand, T. L., & Bargh, J. A. The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology, 1999.",
+    "van Baaren, R. B., Holland, R. W., Kawakami, K., & van Knippenberg, A. Mimicry and prosocial behavior. Psychological Science, 2004.",
+    "Hickok, G. The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton & Company, 2014.",
+    "Maddux, W. W., Mullen, E., & Galinsky, A. D. Chameleons bake bigger pies and take bigger pieces: Strategic behavioral mimicry facilitates negotiation outcomes. Journal of Experimental Social Psychology, 2008.",
+    "Bourgeois, P., & Hess, U. The impact of social context on mimicry. Biological Psychology, 2008.",
+    "Prochazkova, E., Kret, M. E., et al. Physiological synchrony is associated with attraction in a blind date setting. Nature Human Behaviour, 2022.",
+    "James, W. (1890). The Principles of Psychology. Henry Holt and Company.",
+    "Tarde, G. (1890). The Laws of Imitation. (Translated by Elsie Clews Parsons, 1903).",
+    "Provine, R. R. (2005). Yawning. American Scientist, 93(6), 532-539.",
+    "Dijksterhuis, A., & Bargh, J. A. (2001). The perception-behavior expressway: Automatic effects of social perception on social behavior. Advances in Experimental Social Psychology, 33, 1-40.",
+    "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology.",
+    "Bargh, J. A. (2017). Before You Know It: The Unconscious Reasons We Do What We Do. Touchstone.",
+    "Aronson, E., Wilson, T. D., & Akert, R. M. (2018). Social Psychology (10th ed.). Pearson.",
+    "Dimberg, U., Thunberg, M., & Elmehed, K. (2000). Unconscious facial reactions to emotional facial expressions. Psychological Science.",
+    "Niedenthal, P. M. (2007). Embodying emotion. Science.",
+    "Neal, D. T., & Chartrand, T. L. (2011). Embodied emotion perception: amplifying and dampening facial feedback transacts emotion perception accuracy. Social Psychological and Personality Science.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Giles, H. (1973). Accent mobility: A model and some data. Anthropological Linguistics.",
+    "Bock, J. K. (1986). Syntactic persistence in language production. Cognitive Psychology.",
+    "Ireland, M. E., & Pennebaker, J. W. (1010). Language style matching in writing: synchrony in essays, correspondence, and poetry. Journal of Personality and Social Psychology.",
+    "Pickering, M. J., & Garrod, S. (2004). Toward a mechanistic psychology of dialogue. Behavioral and Brain Sciences.",
+    "Gregory, S. W., & Webster, S. (1996). A nonverbal signal in voices of interview partners effectively predicts communication accommodation and social status perceptions. Journal of Personality and Social Psychology.",
+    "Rizzolatti, G., & Craighero, L. (2004). The mirror-neuron system. Annual Review of Neuroscience.",
+    "Hickok, G. (2014). The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton & Company.",
+    "Ramachandran, V. S. (2011). The Tell-Tale Brain: A Neuroscientist's Quest for What Makes Us Human. W. W. Norton & Company.",
+    "Keysers, C. (2011). The Empathic Brain: How the Discovery of Mirror Neurons Changes Our Understanding of Human Nature. Social Brain Press.",
+    "Singer, T., Seymour, B., O'Doherty, J., Kaube, H., Dolan, R. J., & Frith, C. D. (2004). Empathy for pain involves the affective but not sensory components of pain. Science, 303(5661), 1157-1162.",
+    "Niedenthal, P. M. (2007). Embodying emotion. Science, 316(5827), 1002-1005.",
+    "Blair, R. J. R. (2005). Responding to the emotions of others: dissociating forms of empathy through the study of typical and psychiatric populations. Consciousness and cognition, 14(4), 698-718.",
+    "Валль, Ф. де. Эпоха эмпатии. Чувства, которые делают нас людьми.",
+    "Томаселло, М. Истоки человеческого общения.",
+    "McNeill, W. H. Keeping Together in Time: Dance and Drill in Human History.",
+    "Wiltermuth, S. S., & Heath, C. Synchrony and cooperation. Psychological Science.",
+    "Bourgeois, P., & Hess, U. (2008). The impact of social context on mimicry. Biological Psychology, 77(3), 343-352.",
+    "Harris, L. T., & Fiske, S. T. (2006). Dehumanizing the lowest of the low: neuroimaging responses to extreme out-groups. Psychological Science, 17(10), 847-853.",
+    "Singer, T., Seymour, B., O'Doherty, J. P., Stephan, K. E., Dolan, R. J., & Frith, C. D. (2006). Empathic neural responses are modulated by the perceived fairness of others. Nature, 439(7075), 466-469.",
+    "Chartrand, T. L., & Lakin, J. L. (2013). The antecedents and consequences of human behavioral mimicry. Annual Review of Psychology, 64, 285-308.",
+    "Goleman, D. (2006). Social Intelligence: The New Science of Human Relationships. Bantam Books.",
+    "Iacoboni, M. (2009). Mirroring People: The New Science of How We Connect with Others. Picador.",
+    "Van Baaren, R. B., Holland, R. W., Steenaert, B., & van Knippenberg, A. (2003). Mimicry for money: Behavioral consequences of imitation. Journal of Experimental Social Psychology.",
+    "Maddux, W. W., Mullen, E., & Galinsky, A. D. (2008). Chameleons bake bigger pies and take bigger pieces: Strategic behavioral mimicry facilitates negotiation outcomes. Journal of Experimental Social Psychology.",
+    "Prochazkova, E., et al. (2022). Physiological synchrony is associated with attraction in a blind date setting. Nature Human Behaviour.",
+    "Kret, M. E., et al. (2014). Pupil mimicry correlates with trust in in-group partners with dilating pupils. Psychological Science.",
+    "Pentland, A. (2008). Honest Signals: How They Shape Our World. MIT Press.",
+    "Finkel, E. J., et al. (2007). Speed-dating as an invaluable tool for studying romantic attraction: A methodological primer. Personal Relationships.",
+    "Hatfield, E., Cacioppo, J. T., & Rapson, R. L. (1994). Emotional contagion. Cambridge University Press.",
+    "Perel, E. (2006). Mating in Captivity: Reconciling the Erotic and the Domestic. HarperCollins.",
+    "Bowen, M. (1978). Family Therapy in Clinical Practice. Jason Aronson.",
+    "Walker, P. (2013). Complex PTSD: From Surviving to Thriving. Azure Coyote.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Russell, J. A. (1994). Is there universal recognition of emotion from facial expression? A review of the cross-cultural studies. Psychological Bulletin, 115(1), 102-141.",
+    "Mehrabian, A. (1981). Silent Messages: Implicit Communication of Emotions and Attitudes. Wadsworth.",
+    "Milton, D. E. (2012). On the ontological status of autism: the ‘double empathy problem’. Disability & Society.",
+    "Hamilton, A. F. C. (2013). Reflecting on the mirror neuron system in autism: A systematic review of current theories. Developmental Cognitive Neuroscience.",
+    "Fuchs, T. (2013). Depression, Intercorporeality, and the Perception of Others. Journal of Consciousness Studies.",
+    "Lai, M.-C., et al. (2017). Quantifying and exploring camouflaging in men and women with autism. Autism.",
+    "Richard Wiseman. \"59 Seconds: Think a Little, Change a Lot\"",
+    "Chris Voss, Tahl Raz. \"Never Split the Difference: Negotiating As If Your Life Depended On It\"",
+    "Tanya L. Chartrand, Jessica L. Lakin. \"The Antecedents and Consequences of Human Behavioral Mimicry\" (Annual Review of Psychology, 2013)",
+    "Marianne LaFrance, Marvin A. Brodsky. \"The Function of In-Interaction Body Posture\" (Journal of Nonverbal Behavior)",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Ambady, N., & Rosenthal, R. (1992). Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis. Psychological Bulletin.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. S. (2013). Nonverbal Communication: Science and Applications. SAGE Publications.",
+    "Mori, M., MacDorman, K. F., & Kageki, N. (2012). The Uncanny Valley [From the Field]. IEEE Robotics & Automation Magazine."
+  ]
+}

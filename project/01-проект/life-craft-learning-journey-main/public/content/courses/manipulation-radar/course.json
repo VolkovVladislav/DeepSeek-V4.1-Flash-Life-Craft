@@ -1,0 +1,258 @@
+{
+  "slug": "manipulation-radar",
+  "description": "Курс развенчивает популярные мифы о «чтении людей» и предлагает научно обоснованный взгляд на природу психологического давления, газлайтинга и искусственно созданной спешки. Опираясь на когнитивную психологию, поведенческую экономику и нейробиологию, мы разберём, как наш мозг попадает в ловушки манипуляторов и почему универсальных маркеров лжи не существует.",
+  "audience": [
+    "Люди, желающие научиться вовремя распознавать токсичное поведение и давление в личных или рабочих отношениях",
+    "Скептики, уставшие от поп-психологии, НЛП и антинаучных советов по «чтению мыслей по жестам»",
+    "Специалисты, которым важно понимать когнитивные механизмы принятия решений в стрессовых ситуациях"
+  ],
+  "outcomes": [
+    "Распознавать признаки реального газлайтинга и отличать его от обычных конфликтов интересов",
+    "Понимать, как мозг реагирует на ложную срочность, и уметь блокировать импульсивные решения",
+    "Ориентироваться в современных научных дебатах о микровыражениях, детекции лжи и границах человеческого восприятия",
+    "Использовать концепцию «эпистемической бдительности» для защиты от информационных и эмоциональных манипуляций"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия давления: как мы попадаем в чужие сценарии",
+      "summary": "На этой неделе мы разберём эволюционные и когнитивные причины нашей податливости чужому влиянию, а также изучим ограничения классических психологических экспериментов.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Природа влияния и её эксплуатация",
+          "text": "Разбираем, где заканчивается убеждение и начинается манипуляция, опираясь на труды Роберта Чалдини и Даниэля Канемана.",
+          "chapters": [
+            {
+              "slug": "from-persuasion-to-coercion",
+              "title": "Глава 1. От убеждения к принуждению: где проходит граница",
+              "minutes": 8
+            },
+            {
+              "slug": "cognitive-biases-as-targets",
+              "title": "Глава 2. Когнитивные искажения как входная дверь для манипуляций",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Давление авторитета и конформизм",
+          "text": "Анализируем, как группа и авторитеты подавляют волю индивида, и почему старые эксперименты сейчас пересматриваются.",
+          "chapters": [
+            {
+              "slug": "power-of-authority-and-replications",
+              "title": "Глава 3. Сила чужого мнения: от Милграма до современных открытий",
+              "minutes": 8
+            },
+            {
+              "slug": "emotional-blackmail",
+              "title": "Глава 4. Эмоциональный шантаж и треугольник Карпмана",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Газлайтинг: технология разрушения реальности",
+      "summary": "Вы узнаете, что такое газлайтинг на самом деле, как он подрывает память и доверие к себе, и почему этот термин так часто используют неправильно.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Механика и этапы газлайтинга",
+          "text": "Изучаем происхождение термина, клинические определения и то, как мозг реагирует на постоянное отрицание фактов.",
+          "chapters": [
+            {
+              "slug": "origins-and-epistemic-injustice",
+              "title": "Глава 5. Происхождение явления и эпистемическая несправедливость",
+              "minutes": 7
+            },
+            {
+              "slug": "stages-of-gaslighting",
+              "title": "Глава 6. Три стадии погружения в сомнения",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Институциональный газлайтинг и злоупотребление термином",
+          "text": "Рассматриваем системные формы газлайтинга на работе и в обществе, а также очищаем термин от поп-психологической шелухи.",
+          "chapters": [
+            {
+              "slug": "workplace-and-systemic-gaslighting",
+              "title": "Глава 7. Газлайтинг на рабочем месте и в корпоративной среде",
+              "minutes": 7
+            },
+            {
+              "slug": "myths-and-term-abuse",
+              "title": "Глава 8. Размытие понятия: почему не каждый спор — это газлайтинг",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Ложная срочность: как манипулируют нашим временем",
+      "summary": "Разбираем нейробиологию стресса и иллюзию дефицита. Вы поймёте, почему мы принимаем худшие решения, когда нас торопят.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Иллюзия дефицита и нейробиология спешки",
+          "text": "Как страх упустить выгоду (FOMO) и гормоны стресса отключают аналитическое мышление.",
+          "chapters": [
+            {
+              "slug": "illusion-of-scarcity",
+              "title": "Глава 9. Ловушка «Только здесь и сейчас»",
+              "minutes": 7
+            },
+            {
+              "slug": "neurobiology-of-stress",
+              "title": "Глава 10. Нейробиология стресса: почему паника отключает логику",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Информационные манипуляции и тёмные паттерны",
+          "text": "Изучаем цифровые и экономические уловки, которые заставляют нас действовать быстро и нерационально.",
+          "chapters": [
+            {
+              "slug": "dark-patterns-and-digital-urgency",
+              "title": "Глава 11. Тёмные паттерны: цифровой интерфейс как манипулятор",
+              "minutes": 8
+            },
+            {
+              "slug": "information-asymmetry",
+              "title": "Глава 12. Асимметрия информации и сокрытие данных",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Границы распознавания: от мифов к интеллектуальной самообороне",
+      "summary": "Развеиваем мифы о чтении по лицам и детекторах лжи. Формируем реалистичный подход к защите своих психологических границ.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Крах иллюзии «чтения людей»",
+          "text": "Научный разбор того, почему нельзя вычислить лжеца по глазам, позе или микровыражениям.",
+          "chapters": [
+            {
+              "slug": "microexpression-fallacy",
+              "title": "Глава 13. Ошибка микровыражений: почему Пол Экман был не совсем прав",
+              "minutes": 8
+            },
+            {
+              "slug": "illusion-of-transparency",
+              "title": "Глава 14. Иллюзия прозрачности и провал полиграфов",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Стратегии интеллектуальной самообороны",
+          "text": "Заключительный модуль о том, как использовать паузы, критическое мышление и эпистемическую бдительность на практике.",
+          "chapters": [
+            {
+              "slug": "epistemic-vigilance",
+              "title": "Глава 15. Эпистемическая бдительность и калибровка доверия",
+              "minutes": 7
+            },
+            {
+              "slug": "the-right-to-pause",
+              "title": "Глава 16. Право на паузу: главный инструмент дезактивации манипуляций",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Роберт Чалдини. «Психология влияния», 2001",
+    "Даниэль Канеман. «Думай медленно... решай быстро», 2011",
+    "Робин Стерн. «Скрытые манипуляции для управления твоей жизнью. STOP газлайтинг», 2018",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции», 2017",
+    "Миранда Фрикер. «Эпистемическая несправедливость: власть и этика познания», 2007"
+  ],
+  "sources": [
+    "Kahneman, D. Thinking, Fast and Slow. Farrar, Straus and Giroux, 2011.",
+    "Cialdini, R. B. Influence: Science and Practice. Allyn and Bacon, 2001.",
+    "Stern, R. The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life. Harmony, 2007.",
+    "Barrett, L. F. How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt, 2017.",
+    "Perry, G. Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments. The New Press, 2013.",
+    "Sperber, D., et al. Epistemic Vigilance. Mind & Language, 25(4), 359-393, 2010.",
+    "Fricker, M. Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press, 2007.",
+    "Brignull, H. Dark Patterns: Deception vs. Honesty in UI Design. A List Apart, 2011.",
+    "Levine, T. R. (2014). Duped: Truth-Default Theory and the Social Science of Lying and Deception. University of Alabama Press.",
+    "Cialdini, R. B. (2021). Influence, New and Expanded: The Psychology of Persuasion. Harper Business.",
+    "Paulhus, D. L., & Williams, K. M. (2002). The Dark Triad of personality: Narcissism, Machiavellianism, and psychopathy. Journal of Research in Personality.",
+    "Daniel Kahneman, \"Thinking, Fast and Slow\"",
+    "Keith E. Stanovich, \"What Intelligence Tests Miss: The Psychology of Rational Thought\"",
+    "Hugo Mercier, Dan Sperber, \"The Enigma of Reason\"",
+    "Milgram, S. (1974). Obedience to Authority: An Experimental View. Harper & Row.",
+    "Perry, G. (2013). Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments. The New Press.",
+    "Haslam, S. A., & Reicher, S. D. (2012). Contesting the \"Nature\" of Conformity: What Milgram and Zimbardo's Studies Really Show. PLoS Biology.",
+    "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied.",
+    "Darley, J. M., & Latané, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology.",
+    "Форвард С., Фрейзер Д. Эмоциональный шантаж. Не поддавайтесь манипуляциям.",
+    "Karpman S. Fairy Tales and Script Drama Analysis. Transactional Analysis Bulletin, 1968.",
+    "Берн Э. Игры, в которые играют люди. Психология человеческих взаимоотношений.",
+    "Fricker, M. (2007). Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press.",
+    "Loftus, E. F. (2005). Planting misinformation in the human mind: A 30-year investigation of the malleability of memory. Learning & Memory.",
+    "Stern, R. (2007). The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life. Harmony Books.",
+    "Hamilton, P. (1938). Gas Light (Play script). Constable & Co.",
+    "Festinger, L. (1957). A Theory of Cognitive Dissonance. Stanford University Press.",
+    "Abramson, K. (2014). Turning up the Lights on Gaslighting. Philosophical Perspectives, 28(1), 1-30.",
+    "Sweet, P. L. (2019). The Sociology of Gaslighting. American Sociological Review, 84(5), 851-875.",
+    "Freyd, J. J. (2013). Blind to Betrayal: Why We Fool Ourselves We Aren't Being Fooled. John Wiley & Sons.",
+    "Bateson, G. (1972). Steps to an Ecology of Mind. Chandler Publishing Company.",
+    "Leymann, H. (1996). The Content and Development of Mobbing at Work. European Journal of Work and Organizational Psychology.",
+    "Babiak, P., & Hare, R. D. (2006). Snakes in Suits: When Psychopaths Go to Work. HarperBusiness.",
+    "Edmondson, A. C. (2018). The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth. John Wiley & Sons.",
+    "Стерн Р. Скрытые манипуляции для управления твоей жизнью (The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life).",
+    "Ross, L., & Ward, A. (1996). Naive realism in everyday life: Implications for social conflict and misunderstanding.",
+    "Haslam, N. (2016). Concept Creep: Psychology's Expanding Concepts of Harm and Pathology. Psychological Inquiry.",
+    "Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. Journal of Personality and Social Psychology.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving Decisions about Health, Wealth, and Happiness. Yale University Press.",
+    "Mullainathan, S., & Shafir, E. (2013). Scarcity: Why Having Too Little Means So Much. Times Books.",
+    "Goleman, D. (1995). Emotional Intelligence: Why It Can Matter More Than IQ. Bantam Books.",
+    "LeDoux, J. (1996). The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon & Schuster.",
+    "Sapolsky, R. M. (2017). Behave: The Biology of Humans at Our Best and Worst. Penguin Press.",
+    "Damasio, A. R. (1994). Descartes' Error: Emotion, Reason, and the Human Brain. Putnam.",
+    "Brignull, H. (2023). Deceptive Patterns: Exposing the Tricks Tech Companies Use to Control You.",
+    "Mathur, A., et al. (2019). Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites. Proceedings of the ACM on Human-Computer Interaction.",
+    "Federal Trade Commission (FTC). (2022). Bringing Dark Patterns to Light. FTC Staff Report.",
+    "Akerlof, G. A. (1970). The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism. The Quarterly Journal of Economics.",
+    "Shenk, D. (1997). Data Smog: Surviving the Information Glut. HarperCollins.",
+    "McDonald, A. M., & Cranor, L. F. (2008). The Cost of Reading Privacy Policies. I/S: A Journal of Law and Policy for the Information Society.",
+    "Singer, M. T. (1995). Cults in Our Midst. Jossey-Bass.",
+    "Лиза Фельдман Барретт. Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями.",
+    "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. Psychological Science in the Public Interest.",
+    "Олдерт Фрай. Детекция лжи и обмана.",
+    "Maria Gendron, Debi Roberson, Jacinta M. Vythilingam, Lisa Feldman Barrett (2014). Perceptions of Emotion from Facial Expressions are Not Culturally Universal: Evidence from a Remote Culture. Emotion.",
+    "National Research Council. (2003). The Polygraph and Lie Detection. Washington, DC: The National Academies Press.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The illusion of transparency: biased assessments of others' ability to read one's emotional states. Journal of Personality and Social Psychology.",
+    "Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Sperber, D., Clément, F., Heintz, C., Mascaro, O., Mercier, H., Origgi, G., & Wilson, D. (2010). Epistemic Vigilance. Mind & Language, 25(4), 359-393.",
+    "Mercier, H. (2020). Not Born Yesterday: The Science of Who We Trust and What We Believe. Princeton University Press.",
+    "Smith, M. J. (1975). When I Say No, I Feel Guilty. Bantam Books.",
+    "Sagan, C. (1995). The Demon-Haunted World: Science as a Candle in the Dark. Random House.",
+    "Канеман Д. Думай медленно... решай быстро. — АСТ, 2014.",
+    "Смит М. Дж. Тренинг уверенности в себе. — Речь, 2001.",
+    "Чалдини Р. Психология влияния. — Питер, 2013."
+  ]
+}

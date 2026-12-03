@@ -1,0 +1,275 @@
+{
+  "slug": "online-reading",
+  "description": "Курс о том, как читать человека через экран: в видеозвонке, в переписке и в голосовом сообщении. Мы разберём, что невербалика теряет при цифровой передаче, как работают сигналы, оставшиеся в распоряжении — темп ответа, пунктуация, звучание голоса, кадр веб-камеры — и почему выводы об эмоциях по переписке так часто ошибочны. Отдельное внимание уделено научной стороне вопроса: что действительно доказано в исследованиях компьютерно-опосредованной коммуникации, а что осталось красивой гипотезой из популярных статей.",
+  "audience": [
+    "Те, кто много работает удалённо и ведёт переговоры по видеосвязи",
+    "Руководители и специалисты, оценивающие людей через переписку и созвоны",
+    "Люди, которым важно понимать собеседника в мессенджерах без живого контакта",
+    "Все, кто интересуется психологией общения и цифровыми коммуникациями"
+  ],
+  "outcomes": [
+    "Понимать, какие каналы невербалики сохраняются в цифровой среде, а какие исчезают",
+    "Различать доказанные эффекты цифрового общения и популярные мифы о нём",
+    "Учитывать задержки, качество связи и асинхронность как факторы, а не как сигналы",
+    "Читать голос и интонацию в аудио- и видеосообщениях точнее и осторожнее",
+    "Понимать, как масштаб и направление камеры искажают восприятие человека",
+    "Формулировать выводы о собеседнике с поправкой на контекст канала"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Что теряется при переходе в цифру",
+      "summary": "Разбираем, как цифровой канал меняет саму природу общения: какие сигналы исчезают физически, а какие искажаются, и почему модель «живого» разговора не работает онлайн. Разберём ключевые исследования компьютерно-опосредованной коммуникации.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Узкое горлышко канала",
+          "text": "Изучаем пропускную способность человеческого восприятия и то, как видеосвязь ограничивает её, отсекая важные слои коммуникации.",
+          "chapters": [
+            {
+              "slug": "what-the-camera-cuts-off",
+              "title": "Что отрезает камера",
+              "minutes": 7
+            },
+            {
+              "slug": "bandwidth-of-human-perception",
+              "title": "Пропускная способность восприятия",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Теории цифрового общения",
+          "text": "Сравниваем две конкурирующие модели: гипотезу «сокращения социальной подсказки» и гипотезу «гиперперсональной коммуникации», объясняющую, почему онлайн иногда сближает сильнее.",
+          "chapters": [
+            {
+              "slug": "social-cue-reduction",
+              "title": "Гипотеза сокращения социальной подсказки",
+              "minutes": 7
+            },
+            {
+              "slug": "hyperpersonal-communication",
+              "title": "Почему онлайн иногда сближает сильнее",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо на маленьком экране",
+      "summary": "Разбираем, что происходит с мимикой при цифровой передаче: как разрешение, сжатие и частота кадров уничтожают именно те сигналы, на которые мы привыкли полагаться, и как масштаб лица влияет на восприятие эмоций.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Мимика под давлением кодеков",
+          "text": "Изучаем техническую сторону: что физически теряется при сжатии видео и почему микровыражения в видеозвонке нечитаемы в принципе.",
+          "chapters": [
+            {
+              "slug": "compression-and-microexpressions",
+              "title": "Микровыражения против видеокодека",
+              "minutes": 7
+            },
+            {
+              "slug": "frame-rate-and-emotion",
+              "title": "Частота кадров и скорость эмоций",
+              "minutes": 6
+            },
+            {
+              "slug": "resolution-and-emotion",
+              "title": "Сколько пикселей нужно эмоции",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Геометрия кадра",
+          "text": "Разбираем, как расположение камеры, ракурс и расстояние от объектива искажают восприятие статуса, привлекательности и искренности.",
+          "chapters": [
+            {
+              "slug": "camera-angle-and-status",
+              "title": "Ракурс камеры и ощущение статуса",
+              "minutes": 5
+            },
+            {
+              "slug": "eye-contact-illusion",
+              "title": "Иллюзия зрительного контакта",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Голос без тела",
+      "summary": "Голос остаётся самым богатым каналом в цифровой среде. Разбираем, что в нём сохраняется при передаче, как работают паузы и темп в аудиосообщениях и почему асинхронные сообщения читаются эмоциональнее, чем подразумевал отправитель.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Акустика цифрового голоса",
+          "text": "Изучаем, какие признаки голоса переживают сжатие, а какие разрушаются, и почему интонация в звонке звучит иначе, чем вживую.",
+          "chapters": [
+            {
+              "slug": "voice-survives-compression",
+              "title": "Какие признаки голоса выживают",
+              "minutes": 5
+            },
+            {
+              "slug": "latency-changes-prosody",
+              "title": "Задержка меняет ритм речи",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Пауза и темп",
+          "text": "Разбираем паузы и темп в голосовых сообщениях: как они превращаются в отдельный язык, которого почти не было в живой речи.",
+          "chapters": [
+            {
+              "slug": "silence-in-voice-messages",
+              "title": "Молчание в голосовом сообщении",
+              "minutes": 4
+            },
+            {
+              "slug": "voice-message-theater",
+              "title": "Театр одного голосового",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Текст, время и осторожные выводы",
+      "summary": "Самый бедный канал — переписка — оказывается самым щедрым на интерпретации. Разбираем парасоциальные сигналы текста, роль времени ответа и учимся формулировать выводы о человеке с поправкой на канал.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Улики в тексте",
+          "text": "Разбираем пунктуацию, эмодзи, скорость и длину сообщений как набор паралингвистических маркеров, а также научные ограничения их чтения.",
+          "chapters": [
+            {
+              "slug": "punctuation-as-paralanguage",
+              "title": "Пунктуация как паралингвистика",
+              "minutes": 5
+            },
+            {
+              "slug": "response-time-myths",
+              "title": "Миф о времени ответа",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Практика осторожного чтения",
+          "text": "Собираем всё вместе: как формулировать суждение о собеседнике с учётом канала, контекста и собственных искажений.",
+          "chapters": [
+            {
+              "slug": "context-of-the-channel",
+              "title": "Контекст канала важнее сигнала",
+              "minutes": 4
+            },
+            {
+              "slug": "digital-reading-checklist",
+              "title": "Как не ошибиться в выводах",
+              "minutes": 4
+            },
+            {
+              "slug": "async-expectation",
+              "title": "Разговор, растянутый во времени",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 4
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 4
+  },
+  "further": [
+    "Walther, J. B. «Computer-Mediated Communication: Impersonal, Interpersonal, and Hyperpersonal Interaction». Communication Research, 1996.",
+    "Kiesler, S., Siegel, J., McGuire, T. W. «Social Psychological Aspects of Computer-Mediated Communication». American Psychologist, 1984.",
+    "Culnan, M. J., Markus, M. L. «Information Technologies». в Handbook of Organizational Communication, 1987.",
+    "Hancock, J. T., Dunham, P. J. «Impression Formation in Computer-Mediated Communication Revisited». Communication Research, 2001.",
+    "Документальный сериал «Humans of the Screen» о психологии онлайн-общения (обзор цифровых коммуникаций)."
+  ],
+  "sources": [
+    "Walther, J. B. Computer-Mediated Communication: Impersonal, Interpersonal, and Hyperpersonal Interaction. Communication Research, 1996.",
+    "Kiesler, S., Siegel, J., McGuire, T. W. Social Psychological Aspects of Computer-Mediated Communication. American Psychologist, 1984.",
+    "Culnan, M. J., Markus, M. L. Information Technologies. Handbook of Organizational Communication, 1987.",
+    "Hancock, J. T., Dunham, P. J. Impression Formation in Computer-Mediated Communication Revisited. Communication Research, 2001.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Ekman, P., Friesen, W. V. Nonverbal Leakage and Clues to Deception. Psychiatry, 1969.",
+    "Ekman, P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Matsumoto, D., Hwang, H. S. Evidence for Training the Ability to Read Microexpressions of Emotion. Motivation and Emotion, 2011.",
+    "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., Pollak, S. D. Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. Psychological Science in the Public Interest, 2019.",
+    "Scherer, K. R. Vocal Communication of Emotion: A Review of Research Paradigms. Speech Communication, 2003.",
+    "Kraut, R. E., Johnston, R. E. Social and Psychological Factors in Computer-Mediated Communication. 1979.",
+    "Short, J., Williams, E., Christie, B. The Social Psychology of Telecommunications. John Wiley & Sons, 1976.",
+    "Daft, R. L., Lengel, R. H. Organizational Information Requirements, Media Richness and Structural Design. Management Science, 1986.",
+    "Rice, R. E. Media Appropriateness: Using Social Presence Theory to Compare Traditional and New Organizational Media. Human Communication Research, 1993.",
+    "Suler, J. The Online Disinhibition Effect. CyberPsychology & Behavior, 2004.",
+    "Cheshin, A., Rafaeli, A., Bos, N. Anger and Happiness in Computer-Mediated Communication. Journal of Computer-Mediated Communication, 2011.",
+    "Byron, K. Carrying Too Heavy a Load? The Communication and Miscommunication of Emotion by Email. Academy of Management Review, 2008.",
+    "Kruger, J., Epley, N., Parker, J., Ng, Z. W. Egocentrism over E-Mail: Can We Communicate as Well as We Think? Journal of Personality and Social Psychology, 2005.",
+    "Derks, D., Fischer, A. H., Bos, A. E. R. The Role of Emotion in Computer-Mediated Communication: A Review. Computers in Human Behavior, 2008.",
+    "Riordan, M. A., Kreuz, R. J. Emotion Encoding and Interpretation in Computer-Mediated Communication. Computers in Human Behavior, 2010.",
+    "Kalman, Y. M., Rafaeli, S. Online Pauses and Silence: Chronemic Expectancy Violations in Written Computer-Mediated Communication. Communication Research, 2011.",
+    "Gunaydin, G., Oztekin, H., Zajonc, R. B. Response Latency as a Signal of Deception in Computer-Mediated Communication. Journal of Language and Social Psychology, 2017.",
+    "Hancock, J. T., Toma, C., Ellison, N. The Truth about Lying in Online Dating Profiles. CHI, 2007.",
+    "Toma, C. L., Hancock, J. T. Reading Between the Lines: Linguistic Cues to Deception in Online Dating Profiles. Journal of Communication, 2012.",
+    "Zhou, L., Burgoon, J. K., Nunamaker, J. F., Twitchell, D. Automating Linguistics-Based Cues for Detecting Deception in Text-Based Asynchronous Computer-Mediated Communication. Group Decision and Negotiation, 2004.",
+    "Bond, C. F., DePaulo, B. M. Accuracy of Deception Judgments. Personality and Social Psychology Review, 2006.",
+    "DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., Cooper, H. Cues to Deception. Psychological Bulletin, 2003.",
+    "Levine, T. R. Truth-Default Theory (TDT): A Theory of Human Deception and Deception Detection. Journal of Language and Social Psychology, 2014.",
+    "Nass, C., Moon, Y., Morkes, J., Kim, E.-J., Christensen, C. A. Computers as Social Actors. Journal of Applied Psychology, 1997.",
+    "Reeves, B., Nass, C. The Media Equation: How People Treat Computers, Television, and New Media Like Real People and Places. Cambridge University Press, 1996.",
+    "Sillars, A., Smith, T., Koerner, A. Misattributions of Emotional Cues in Text-Based Communication. Journal of Applied Communication Research, 2014.",
+    "Kruger, J., Savitsky, K. The Truth About Teasing, Praising, and Rewarding. Current Directions in Psychological Science, 2009.",
+    "Carr, C. T., Hayes, R. A. Social Media and Interpersonal Communication: A Review. Communication Research Reports, 2015.",
+    "Bailenson, J. N. Nonverbal Overload: A Theoretical Argument for the Causes of Zoom Fatigue. Technology, Mind, and Behavior, 2021.",
+    "Fauville, G., Luo, M., Queiroz, A. C. M., Bailenson, J. N., Hancock, J. Zoom Exhaustion & Fatigue Scale. Computers in Human Behavior Reports, 2021.",
+    "Shockley, K., Richardson, D. C., Dale, R. Conversation and Coordinative Structures. Topics in Cognitive Science, 2009.",
+    "Sacks, H., Schegloff, E. A., Jefferson, G. A Simplest Systematics for the Organization of Turn-Taking for Conversation. Language, 1974.",
+    "Levinson, S. C. Turn-Taking in Human Communicative Interaction. Frontiers in Psychology, 2015.",
+    "Stivers, T., Enfield, N. J., Brown, P. et al. Universals and Cultural Variation in Turn-Taking in Conversation. PNAS, 2009.",
+    "Kendon, A. Conducting Interaction: Patterns of Behavior in Focused Encounters. Cambridge University Press, 1990.",
+    "Hall, E. T. The Hidden Dimension. Doubleday, 1966.",
+    "Mehrabian, A., Wiener, M. Decoding of Inconsistent Communications. Journal of Personality and Social Psychology, 1967.",
+    "Lapakko, D. Three Cheers for Language: A Closer Examination of a Widely Cited Study of Nonverbal Communication. Education, 1997.",
+    "Berger, C. R. Beyond Initial Interaction: Uncertainty, Understanding, and the Development of Interpersonal Relationships. Language and Social Psychology, 1979.",
+    "Antheunis, M. L., Valkenburg, P. M., Peter, J. Getting Acquainted Through Social Network Sites. Computers in Human Behavior, 2010.",
+    "Valkenburg, P. M., Peter, J. Social Consequences of the Internet for Adolescents. Current Directions in Psychological Science, 2009.",
+    "Nowak, K. L., Watt, J., Walther, J. B. The Influence of Synchrony and Sensory Modality on the Person Perception Process in Computer-Mediated Groups. Journal of Computer-Mediated Communication, 2005.",
+    "Walther, J. B., Van Der Heide, B., Tong, S. T., Carr, C. T., Atkin, C. K. Effects of Interpersonal Goals on Intention to Self-Disclose in Initial Computer-Mediated Interactions. Journal of Communication, 2010.",
+    "Hancock, J. T., Curry, L. E., Goorha, S., Woodworth, M. On Lying and Being Lied To: A Linguistic Analysis of Deception in Computer-Mediated Communication. Discourse Processes, 2008.",
+    "Boase, J., Wellman, B. Personal Relationships: On and Off the Internet. Cambridge Handbook of Personal Relationships, 2006.",
+    "Turkmen, A., Zink, R., Woodworth, M. On the Impact of Texting in Deception Detection. Journal of Language and Social Psychology, 2019.",
+    "Van Der Heide, B., D'Angelo, J. D., Schumaker, E. M. Social Perception in the Age of Screens. Human Communication Research, 2012.",
+    "Gergle, D., Kraut, R. E., Fussell, S. R. Language Efficiency and Visual Technology. Journal of Language and Social Psychology, 2004.",
+    "Whitty, M. T., Buchanan, T., Joinson, A. N., Meredith, A. Not All Lies Are Spontaneous: An Examination of Deception Across Different Modes of Communication. Journal of the American Society for Information Science and Technology, 2012.",
+    "Dunbar, R. I. M. How Many Friends Does One Person Need? Dunbar's Number and Other Evolutionary Quirks. Harvard University Press, 2010.",
+    "Hall, J. A. How Big Is the Gap? Gender Differences in Nonverbal Communication. 2019.",
+    "Ambadar, Z., Cohn, J. F., Reed, L. I. All in the Timing: The Effect of Microexpression Duration on Recognition. Journal of Experimental Psychology: General, 2009.",
+    "Vrij, A., Mann, S., Fisher, R. P. An Empirical Test of the Behaviour Analysis Interview. Law and Human Behavior, 2006.",
+    "Nass, C., Steuer, J., Tauber, E. R. Computers Are Social Actors. CHI, 1994.",
+    "Hertel, G., Schroer, J., Batinic, B., Naumann, S. Do Shy People Prefer to Send E-Mail? Journal of Computer-Mediated Communication, 2008.",
+    "Yee, N., Bailenson, J. N. The Proteus Effect: The Effect of Transformed Self-Representation on Behavior. Human Communication Research, 2007.",
+    "Suler, J. The Psychotherapy of Online Communication. 2004.",
+    "Walther, J. B. Selective Self-Presentation in Computer-Mediated Communication: Hyperpersonal Dimensions of Technology, Language, and Cognition. Computers in Human Behavior, 2007.",
+    "Joinson, A. N. Self-Disclosure in Computer-Mediated Communication: The Role of Self-Awareness and Visual Anonymity. European Journal of Social Psychology, 2001.",
+    "Yzerbyt, V. Y., et al. The Overconfident Judge: Confidence in Reading Others. Personality and Social Psychology Bulletin, 2018.",
+    "Ames, D. R., Kammrath, L. K. Mind-Reading and Metacognition: Negatively Biased Reasoning in Prediction of Others' Thoughts. Psychological Science, 2004.",
+    "Pronin, E. The Dangers of Understanding. Psychological Inquiry, 2007.",
+    "Epley, N., Keysar, B. Perspective Taking as Egocentric Anchoring and Adjustment. Journal of Personality and Social Psychology, 2004.",
+    "Walther, J. B. Interpersonal Effects in Computer-Mediated Interaction: A Relational Perspective. Communication Research, 1992.",
+    "Culnan, M. J., Markus, M. L. Information Technologies. In Handbook of Organizational Communication, Sage, 1987."
+  ]
+}

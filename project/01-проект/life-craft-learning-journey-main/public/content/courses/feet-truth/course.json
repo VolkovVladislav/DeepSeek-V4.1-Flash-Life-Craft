@@ -1,0 +1,218 @@
+{
+  "slug": "feet-truth",
+  "description": "Мы привыкли следить за мимикой и жестами рук, пытаясь разгадать намерения собеседника. Но наука о невербальном поведении утверждает, что самая честная часть нашего тела — это ноги, которые мы контролируем меньше всего. Этот курс расскажет, как направление стоп, положение ног и дистанция выдают наши истинные желания, скрытые симпатии или стремление уйти, опираясь на эволюционную психологию и современные научные данные.",
+  "audience": [
+    "Люди, интересующиеся психологией общения и невербальным поведением",
+    "Специалисты по переговорам, HR-менеджеры и руководители",
+    "Все, кто хочет лучше понимать истинные эмоции и намерения окружающих без слов",
+    "Люди, уставшие от поп-психологических мифов и ищущие научно обоснованный подход к кинесике"
+  ],
+  "outcomes": [
+    "Понимать эволюционные и нейробиологические причины того, почему нижняя часть тела наиболее искренна в реакциях",
+    "Считывать базовые сигналы стоп и ног: от векторов внимания до признаков стресса и желания прервать контакт",
+    "Анализировать невербальное поведение в комплексе, избегая ловушки «одного жеста»",
+    "Отличать научно подтвержденные факты о языке тела от выдумок и упрощений популярной психологии",
+    "Применять знания для создания комфортной атмосферы в общении, проявляя эмпатию к скрытым сигналам собеседника"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и физиология невербальных сигналов",
+      "summary": "На первой неделе мы разберем биологические причины того, почему нижняя часть тела выдает наши истинные эмоции. Вы узнаете о роли лимбической системы, реакции «бей или беги» и о том, как когнитивная перегрузка лишает нас контроля над стопами.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Почему ноги не умеют лгать?",
+          "text": "Исследуем устройство мозга и эволюционные механизмы, которые сделали ноги главным детектором наших подлинных намерений.",
+          "chapters": [
+            {
+              "slug": "ot-savanny-do-ofisa-evolutsiya-reaktsiy",
+              "title": "Глава 1. От саванны до офиса: эволюция реакции «бей или беги»",
+              "minutes": 8
+            },
+            {
+              "slug": "mozg-i-kontrol-pochemu-zabyvaem-pro-nogi",
+              "title": "Глава 2. Мозг и контроль: почему мы забываем про нижнюю часть тела",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Анатомия скрытых намерений",
+          "text": "Переходим от теории мозга к конкретным проявлениям: как базовые эволюционные реакции выглядят в современном мире.",
+          "chapters": [
+            {
+              "slug": "bazovye-reaktsii-zamiranie-begstvo-borba",
+              "title": "Глава 3. Базовые реакции: замирание, бегство, борьба",
+              "minutes": 7
+            },
+            {
+              "slug": "gravitatsiya-i-radost-antigravitatsionnye-dvizheniya",
+              "title": "Глава 4. Гравитация и радость: антигравитационные движения",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Алфавит стоп и ног: чтение сигналов",
+      "summary": "На этой неделе мы разберем конкретные позы, направления и движения ног. Вы научитесь определять скрытые векторы внимания, анализировать территориальное поведение и понимать истинные причины суетливости.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Направление и дистанция",
+          "text": "Изучаем, как стопы работают словно компас, указывая на то, что для человека сейчас наиболее важно.",
+          "chapters": [
+            {
+              "slug": "kuda-ukazyvayut-stopy-vektor-vnimaniya",
+              "title": "Глава 5. Куда указывают стопы: вектор внимания",
+              "minutes": 8
+            },
+            {
+              "slug": "territorialnye-markery-stoyka-i-shirina-shaga",
+              "title": "Глава 6. Территориальные маркеры: стойка и ширина шага",
+              "minutes": 7
+            },
+            {
+              "slug": "zamok-iz-nog-zakrytye-pozy-ili-udobstvo",
+              "title": "Глава 7. Замок из ног: закрытые позы или просто удобство?",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Скрещивания, блокировки и микромоторика",
+          "text": "Разрушаем популярные мифы о «закрытых позах» и разбираемся, что на самом деле скрывается за скрещенными ногами и суетливостью.",
+          "chapters": [
+            {
+              "slug": "suetlivye-nogi-stress-skuka-ili-zdorove",
+              "title": "Глава 8. Суетливые ноги: стресс, скука или синдром беспокойных ног?",
+              "minutes": 8
+            },
+            {
+              "slug": "rassoglasovanie-stopy",
+              "title": "Когда стопа спорит со всей позой",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Наука против поп-психологии: границы метода",
+      "summary": "Заключительная неделя посвящена научному скептицизму. Мы узнаем, почему нельзя читать людей как открытую книгу, разберем споры ученых, влияние культурного контекста и научимся этично применять знания о языке тела.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Контекст имеет значение",
+          "text": "Учимся не делать поспешных выводов и видеть картину целиком, учитывая внешнюю среду и культуру.",
+          "chapters": [
+            {
+              "slug": "lovushka-odnogo-zhesta-pochemu-nelzya-chitat-kak-knigu",
+              "title": "Глава 9. Ловушка одного жеста: почему нельзя читать людей как книгу",
+              "minutes": 8
+            },
+            {
+              "slug": "pohodka-kak-podpis",
+              "title": "Походка как подпись: что говорит шаг",
+              "minutes": 4
+            },
+            {
+              "slug": "kulturnye-razlichiya-v-povedenii-nog",
+              "title": "Глава 10. Культурные различия в поведении ног",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Критика и научный статус кинесики",
+          "text": "Разбираем актуальные научные споры, кризис воспроизводимости в психологии и этику наблюдения.",
+          "chapters": [
+            {
+              "slug": "problema-vosproizvodimosti-i-kritika",
+              "title": "Глава 11. Проблема воспроизводимости и критика популярных гуру",
+              "minutes": 7
+            },
+            {
+              "slug": "etichnoe-nablyudenie-kak-ispolzovat-znaniya",
+              "title": "Глава 12. Этичное наблюдение: как использовать знания и не стать параноиком",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Заключение",
+      "summary": "Подведение итогов курса, объединение полученных знаний и финальные мысли о сложности человеческого поведения.",
+      "hours": "1 час",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Наварро Дж. «Я вижу, о чем вы думаете» (What Every BODY is Saying), 2008",
+    "Моррис Д. «Наблюдая за человеком» (Manwatching: A Field Guide to Human Behavior), 1977",
+    "Экман П. «Психология лжи. Обмани меня, если сможешь» (Telling Lies), 1985 — для понимания границ микровыражений лица",
+    "Мэтсумото Д. «Невербальное общение. Наука и практика» (Nonverbal Communication: Science and Applications), 2012"
+  ],
+  "sources": [
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. William Morrow Paperbacks.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. (2013). Nonverbal Communication in Human Interaction (8th ed.). Cengage Learning.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. S. (2012). Nonverbal Communication: Science and Applications. SAGE Publications.",
+    "Givens, D. B. (2005). Love Signals: A Practical Field Guide to the Body Language of Courtship. St. Martin's Press.",
+    "Ekman, P. (1992). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Mehrabian, A. (1971). Silent Messages. Wadsworth.",
+    "Russell, J. A. (1994). Is there universal recognition of emotion from facial expression? A review of the cross-cultural studies. Psychological Bulletin.",
+    "Джо Наварро, Марвин Карлинс «Громче слов. Как понять невербальные сигналы»",
+    "Пол Экман «Психология лжи. Обмани меня, если сможешь»",
+    "Джозеф Леду «Эмоциональный мозг. Таинственные основы эмоциональной жизни»",
+    "Пол Маклин «Тройственный мозг в эволюции: роль в палеоцеребральных функциях»",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Джо Наварро, Марвин Карлинс «Я вижу о чем вы думаете»",
+    "Чарльз Дарвин «О выражении эмоций у человека и животных»",
+    "Десмонд Моррис «Наблюдая за человеком»",
+    "Пол Экман «Психология лжи»",
+    "Дэвид Гивенс «Язык жестов»",
+    "Дарвин Ч. Выражение эмоций у человека и животных.",
+    "Наварро Дж., Карлинс М. Громче слов. Как понять, о чем думают люди.",
+    "Roether, C. L., Omlor, L., Christensen, A., & Giese, M. A. Critical features for the perception of emotion from gait. Journal of Vision.",
+    "Pease A., Pease B. The Definitive Book of Body Language.",
+    "Carlson N. R. Physiology of Behavior.",
+    "Наварро Дж. Я вижу, о чём вы думаете. Как читать человека словно книгу. — М.: Попурри, 2009.",
+    "Пиз А., Пиз Б. Новый язык телодвижений. Расширенная версия. — М.: Эксмо, 2006.",
+    "Моррис Д. Наблюдая за человеком. — М.: КоЛибри, 2021.",
+    "Экман П. Психология лжи. Обмани меня, если сможешь. — СПб.: Питер, 2010.",
+    "Navarro, J. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Morris, D. (1977). Manwatching: A Field Guide to Human Behavior. Harry N. Abrams.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam Books.",
+    "Наварро Джо. Я вижу о чем вы думаете (What Every BODY is Saying).",
+    "Моррис Десмонд. Наблюдая за человеком (Peoplewatching: The Desmond Morris Guide to Body Language).",
+    "Экман Пол. Психология лжи (Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage).",
+    "Пиз Аллан. Новый язык телодвижений (The Definitive Book of Body Language).",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "National Institute of Neurological Disorders and Stroke (NINDS). Restless Legs Syndrome Fact Sheet.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Hall, E. T. (1966). The Hidden Dimension. Anchor Books.",
+    "Ekman, P., & Friesen, W. V. (1969). The Repertoire of Nonverbal Behavior: Categories, Origins, Usage, and Coding. Semiotica.",
+    "Matsumoto, D. (2006). Culture and Nonverbal Behavior. Handbook of Nonverbal Communication.",
+    "Fridlund, A. J. (1994). Human Facial Expression: An Evolutionary View. Academic Press.",
+    "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349(6251).",
+    "Экман Пол. Психология лжи. Обмани меня, если сможешь.",
+    "Наварро Джо, Карлинс Марвин. Я вижу о чем вы думаете.",
+    "Фрай Олдерт. Детекция лжи и обмана.",
+    "Холл Эдвард. Как понять иностранца без слов.",
+    "Пиз Аллан, Пиз Барбара. Новый язык телодвижений. Расширенная версия."
+  ]
+}

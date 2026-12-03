@@ -1,0 +1,658 @@
+[
+  {
+    "course": "body-distance",
+    "file": "/illustrations/body-distance-0.webp",
+    "caption": "Восприятие пространства вокруг тела связано с возможностями действия. Граница на рисунке условная и подвижная.",
+    "status": "generated"
+  },
+  {
+    "course": "body-distance",
+    "file": "/illustrations/body-distance-1.webp",
+    "caption": "Организация пространства может влиять на впечатление об иерархии, но не определяет статус человека однозначно.",
+    "status": "generated"
+  },
+  {
+    "course": "eyes-talk",
+    "file": "/illustrations/eyes-talk-0.webp",
+    "caption": "Направление взгляда может помогать следить за вниманием собеседника, но само по себе не раскрывает его намерения.",
+    "status": "generated"
+  },
+  {
+    "course": "eyes-talk",
+    "file": "/illustrations/eyes-talk-1.webp",
+    "caption": "Движения глаз чередуются с фиксациями. Линия на рисунке — условный пример, а не запись измерения.",
+    "status": "generated"
+  },
+  {
+    "course": "feet-truth",
+    "file": "/illustrations/feet-truth-0.webp",
+    "caption": "Неожиданное событие может сопровождаться телесной реакцией; она зависит от человека и ситуации.",
+    "status": "generated"
+  },
+  {
+    "course": "feet-truth",
+    "status": "generated",
+    "file": "/illustrations/feet-truth-1.webp",
+    "caption": "Направление стоп зависит в том числе от позы, рассадки и предметов вокруг. Оно не раскрывает намерения однозначно."
+  },
+  {
+    "course": "first-7-seconds",
+    "status": "generated",
+    "file": "/illustrations/first-7-seconds-1.webp",
+    "caption": "Первое впечатление складывается по неполной информации и может меняться при дальнейшем знакомстве."
+  },
+  {
+    "course": "first-7-seconds",
+    "status": "generated",
+    "file": "/illustrations/first-7-seconds-0.webp",
+    "caption": "Эффект ореола: заметное качество может влиять на общую оценку человека и отвлекать от других сведений."
+  },
+  {
+    "course": "hands-tell",
+    "status": "generated",
+    "file": "/illustrations/hands-tell-0.webp",
+    "caption": "Соединённые кончики пальцев — один из жестов в разговоре. Его значение зависит от ситуации, а не определяется формой рук."
+  },
+  {
+    "course": "hands-tell",
+    "status": "generated",
+    "file": "/illustrations/hands-tell-1.webp",
+    "caption": "Чашка, телефон и сумка становятся частью общения. По предмету в руках нельзя однозначно судить о защитной реакции."
+  },
+  {
+    "course": "lie-detector",
+    "status": "generated",
+    "file": "/illustrations/lie-detector-0.webp",
+    "caption": "Сложный рассказ может требовать внимания и усилий независимо от того, правдив ли он. Рисунок — условная метафора."
+  },
+  {
+    "course": "lie-detector",
+    "status": "generated",
+    "file": "/illustrations/lie-detector-1.webp",
+    "caption": "Полиграф записывает физиологические показатели. Эти записи сами по себе не устанавливают факт обмана."
+  },
+  {
+    "course": "micro-expressions",
+    "status": "generated",
+    "file": "/illustrations/micro-expressions-0.webp",
+    "caption": "Мышцы щёк и области вокруг глаз участвуют в улыбке. Морщинки у глаз сами по себе не доказывают искренность."
+  },
+  {
+    "course": "micro-expressions",
+    "status": "generated",
+    "file": "/illustrations/micro-expressions-1.webp",
+    "caption": "Обстоятельства помогают понять выражение лица, но не позволяют безошибочно определить, что человек чувствует."
+  },
+  {
+    "course": "pause-power",
+    "status": "generated",
+    "file": "/illustrations/pause-power-0.webp",
+    "caption": "Пауза может сопровождать обдумывание, поиск слов или эмоциональную реакцию. Одной задержки ответа недостаточно для вывода о причине."
+  },
+  {
+    "course": "pause-power",
+    "status": "generated",
+    "file": "/illustrations/pause-power-1.webp",
+    "caption": "Молчание может переживаться как барьер в общении, но его причины бывают разными. Стена на рисунке — метафора, а не диагноз отношений."
+  },
+  {
+    "course": "read-people",
+    "file": "/illustrations/read-people-limbic.webp",
+    "caption": "Эмоциональные реакции связаны с работой взаимодействующих систем мозга и тела. Условная иллюстрация.",
+    "status": "generated"
+  },
+  {
+    "course": "read-people",
+    "file": "/illustrations/read-people-proxemics.webp",
+    "caption": "Личная дистанция зависит от отношений, обстановки и индивидуальных предпочтений. Круги показаны условно.",
+    "status": "generated"
+  },
+  {
+    "course": "read-people",
+    "file": "/illustrations/read-people-emotions.webp",
+    "caption": "Шесть выражений, иллюстрирующих классическую модель базовых эмоций. По одному выражению нельзя однозначно определить переживание.",
+    "status": "generated"
+  },
+  {
+    "course": "read-people",
+    "file": "/illustrations/read-people-polygraph.webp",
+    "caption": "Полиграф регистрирует физиологические реакции, но не измеряет ложь напрямую.",
+    "status": "generated"
+  },
+  {
+    "course": "read-people",
+    "file": "/illustrations/read-people-puzzle.webp",
+    "caption": "Слова, движения и обстоятельства разговора важно рассматривать вместе, допуская разные объяснения.",
+    "status": "generated"
+  },
+  {
+    "course": "voice-tone",
+    "status": "generated",
+    "file": "/illustrations/voice-tone-0.webp",
+    "caption": "Спектрограмма помогает рассматривать особенности звука, но не является однозначным отпечатком эмоции. Изображение условное."
+  },
+  {
+    "course": "voice-tone",
+    "status": "generated",
+    "file": "/illustrations/voice-tone-1.webp",
+    "caption": "Собственный голос мы слышим благодаря воздушной и костной проводимости. Пути на рисунке показаны условно, это не точная анатомическая схема."
+  },
+  {
+    "course": "micro-expressions",
+    "chapter": "evolution-of-the-face",
+    "file": "/illustrations/micro-expressions-anatomy.webp",
+    "caption": "Мимика возникает благодаря работе мышц лица. Рисунок условный и не заменяет анатомическую схему.",
+    "status": "generated"
+  },
+  {
+    "course": "micro-expressions",
+    "chapter": "digital-era-and-masks",
+    "file": "/illustrations/micro-expressions-video.webp",
+    "caption": "Ракурс камеры, освещение и качество связи меняют то, что видно на экране, и ограничивают интерпретацию мимики.",
+    "status": "generated"
+  },
+  {
+    "course": "eyes-talk",
+    "chapter": "eye-contact-turn-taking",
+    "file": "/illustrations/eyes-talk-turn-taking.webp",
+    "caption": "Взгляд участвует в смене ролей говорящего и слушателя, но единого ритма для всех разговоров нет.",
+    "status": "generated"
+  },
+  {
+    "course": "eyes-talk",
+    "chapter": "eye-tracking-reality",
+    "file": "/illustrations/eyes-talk-eye-tracking.webp",
+    "caption": "Айтрекинг помогает измерять направление взгляда. Он не позволяет напрямую узнать мысли или желания человека.",
+    "status": "generated"
+  },
+  {
+    "course": "pause-power",
+    "chapter": "na-konchike-yazyka",
+    "file": "/illustrations/pause-power-word-search.webp",
+    "caption": "Задержка ответа может быть связана с поиском знакомого слова. Условная иллюстрация феномена «на кончике языка».",
+    "status": "generated"
+  },
+  {
+    "course": "pause-power",
+    "chapter": "pravo-na-molchanie",
+    "file": "/illustrations/pause-power-personal-pause.webp",
+    "caption": "Пауза может быть способом собраться с мыслями и обозначить границы. Её смысл лучше уточнять, а не угадывать.",
+    "status": "generated"
+  },
+  {
+    "course": "hands-tell",
+    "chapter": "zhesty-illustratory-kak-ruki-pomogayut-dumat",
+    "file": "/illustrations/hands-tell-illustrators.webp",
+    "caption": "Жесты-иллюстраторы сопровождают объяснение и могут помогать передать форму, движение или пространственные отношения.",
+    "status": "generated"
+  },
+  {
+    "course": "hands-tell",
+    "chapter": "kontekst-i-bazovaya-liniya",
+    "file": "/illustrations/hands-tell-context.webp",
+    "caption": "Скрещённые руки могут объясняться холодом, удобством или привычкой. Один жест не определяет отношение собеседника.",
+    "status": "generated"
+  },
+  {
+    "course": "lie-detector",
+    "chapter": "coin-toss-accuracy",
+    "file": "/illustrations/lie-detector-uncertainty.webp",
+    "caption": "Суждение о правдивости по поведению остаётся неопределённым. Монета — метафора ограниченной точности, а не точная статистическая диаграмма.",
+    "status": "generated"
+  },
+  {
+    "course": "lie-detector",
+    "chapter": "neurodivergence-and-bias",
+    "file": "/illustrations/lie-detector-neurodiversity.webp",
+    "caption": "Люди по-разному смотрят, двигаются и переживают разговор. Несоответствие привычному стилю общения не доказывает обман.",
+    "status": "generated"
+  },
+  {
+    "course": "body-distance",
+    "chapter": "arhitektura-i-povedenie",
+    "file": "/illustrations/body-distance-architecture.webp",
+    "caption": "Планировка, расстояние между местами и возможность выбрать удобное положение влияют на условия общения, но не гарантируют доверие.",
+    "status": "generated"
+  },
+  {
+    "course": "body-distance",
+    "chapter": "tsifrovaya-proksemika",
+    "file": "/illustrations/body-distance-digital-boundaries.webp",
+    "caption": "Личные границы существуют и в цифровом общении: доступность в сети не означает обязанность отвечать немедленно.",
+    "status": "generated"
+  },
+  {
+    "course": "feet-truth",
+    "chapter": "zamok-iz-nog-zakrytye-pozy-ili-udobstvo",
+    "file": "/illustrations/feet-truth-comfortable-posture.webp",
+    "caption": "Скрещённые ноги могут быть просто удобной позой. По положению ног нельзя однозначно определить отношение человека.",
+    "status": "generated"
+  },
+  {
+    "course": "feet-truth",
+    "chapter": "etichnoe-nablyudenie-kak-ispolzovat-znaniya",
+    "file": "/illustrations/feet-truth-ethical-observation.webp",
+    "caption": "Бережное наблюдение учитывает обстановку и слова собеседника, а не превращает обычные движения в скрытые признания.",
+    "status": "generated"
+  },
+  {
+    "course": "first-7-seconds",
+    "chapter": "implicit-bias",
+    "file": "/illustrations/first-7-seconds-bias.webp",
+    "caption": "Предыдущий опыт и ожидания могут окрашивать первое впечатление. Метафорическая линза не обозначает способ мгновенно избавиться от предубеждений.",
+    "status": "generated"
+  },
+  {
+    "course": "first-7-seconds",
+    "chapter": "apologies-and-vulnerability",
+    "file": "/illustrations/first-7-seconds-apology.webp",
+    "caption": "Признание ошибки может помочь пересмотреть первое впечатление, но восстановление доверия зависит от контекста и последующих поступков.",
+    "status": "generated"
+  },
+  {
+    "course": "voice-tone",
+    "chapter": "anatomy-of-sound-generation",
+    "file": "/illustrations/voice-tone-sound-production.webp",
+    "caption": "Дыхание, колебания голосовых складок и резонанс участвуют в образовании голоса. Пути на рисунке показаны условно.",
+    "status": "generated"
+  },
+  {
+    "course": "voice-tone",
+    "chapter": "ethics-of-acoustic-profiling",
+    "file": "/illustrations/voice-tone-ethical-listening.webp",
+    "caption": "Звучание голоса важно рассматривать вместе со смыслом речи и обстоятельствами. Оно не даёт права ставить диагнозы или объявлять человека лжецом.",
+    "status": "generated"
+  },
+  {
+    "course": "smile-types",
+    "chapter": "facial-anatomy",
+    "file": "/illustrations/smile-types-facial-muscles.webp",
+    "caption": "В улыбке участвуют мышцы лица, а её вид зависит от индивидуальных особенностей и ситуации. Рисунок не определяет искренность.",
+    "status": "generated"
+  },
+  {
+    "course": "smile-types",
+    "chapter": "emotional-labor-service",
+    "file": "/illustrations/smile-types-emotional-labor.webp",
+    "caption": "Профессиональное требование выражать дружелюбие может требовать эмоциональных усилий. Человеку важно иметь возможность отдохнуть без обязательной улыбки.",
+    "status": "generated"
+  },
+  {
+    "course": "smile-types",
+    "chapter": "polite-social-smile",
+    "file": "/illustrations/smile-types-politeness.webp",
+    "caption": "Улыбка может быть частью вежливого приветствия, а не выражением сильной радости. Её социальная функция не делает её признаком обмана.",
+    "status": "generated"
+  },
+  {
+    "course": "smile-types",
+    "chapter": "fridlund-behavioral-ecology",
+    "file": "/illustrations/smile-types-social-signal.webp",
+    "caption": "В поведенческом подходе улыбка рассматривается в том числе как сигнал в общении. Её значение зависит от собеседников и ситуации.",
+    "status": "generated"
+  },
+  {
+    "course": "mirror-effect",
+    "chapter": "pozy-zhesty-i-mimika",
+    "file": "/illustrations/mirror-effect-shared-posture.webp",
+    "caption": "В разговоре позы и движения могут непроизвольно становиться похожими. Такое сходство само по себе не доказывает симпатию или согласие.",
+    "status": "generated"
+  },
+  {
+    "course": "mirror-effect",
+    "chapter": "socialnyj-klej",
+    "file": "/illustrations/mirror-effect-shared-rhythm.webp",
+    "caption": "Совместная деятельность может сопровождаться согласованием движений. Совпадение ритма не означает одинаковых мыслей или чувств.",
+    "status": "generated"
+  },
+  {
+    "course": "mirror-effect",
+    "chapter": "opasnost-gipersinhronizacii",
+    "file": "/illustrations/mirror-effect-boundaries.webp",
+    "caption": "Близость не требует полного совпадения привычек, интересов и движений. Общение может сочетаться с сохранением личного пространства.",
+    "status": "generated"
+  },
+  {
+    "course": "mirror-effect",
+    "chapter": "sboi-v-otzerkalivanii",
+    "file": "/illustrations/mirror-effect-individual-differences.webp",
+    "caption": "Разные способы смотреть, двигаться и слушать не равны отсутствию интереса или эмпатии. Подражание не является обязательным условием контакта.",
+    "status": "generated"
+  },
+  {
+    "course": "hidden-motives",
+    "chapter": "illyuziya-prozrachnosti",
+    "file": "/illustrations/hidden-motives-transparency.webp",
+    "caption": "Собственные переживания могут казаться очевидными окружающим, хотя у собеседника нет прямого доступа к нашим мыслям. Облака на рисунке — метафора.",
+    "status": "generated"
+  },
+  {
+    "course": "hidden-motives",
+    "chapter": "zhaloba-kak-poisk-blizosti",
+    "file": "/illustrations/hidden-motives-validation.webp",
+    "caption": "Рассказывая о трудностях, человек может искать поддержку, решение или и то и другое. Полезнее уточнить его потребность, чем угадать скрытый мотив.",
+    "status": "generated"
+  },
+  {
+    "course": "hidden-motives",
+    "chapter": "zayavlennie-i-viyavlennie-predpochteniya",
+    "file": "/illustrations/hidden-motives-preferences.webp",
+    "caption": "Реальный выбор зависит от обстоятельств, привычек и доступных вариантов. Расхождение слов и действий не имеет единственного объяснения.",
+    "status": "generated"
+  },
+  {
+    "course": "hidden-motives",
+    "chapter": "britva-henlona",
+    "file": "/illustrations/hidden-motives-coffee.webp",
+    "caption": "Ошибка или случайность — возможные объяснения неприятного поступка наряду с другими. Это повод проверить обстоятельства, а не универсальное оправдание вреда.",
+    "status": "generated"
+  },
+  {
+    "course": "child-signals",
+    "chapter": "chapter-3-pointing-and-shared-attention",
+    "file": "/illustrations/child-signals-pointing.webp",
+    "caption": "Указательный жест помогает ребёнку и взрослому смотреть на одно и то же. Совместное внимание — основа для обмена смыслами, но по одному жесту нельзя судить о развитии.",
+    "status": "generated"
+  },
+  {
+    "course": "child-signals",
+    "chapter": "chapter-7-proxemics-and-dominance",
+    "file": "/illustrations/child-signals-playground.webp",
+    "caption": "Дети по-разному распределяют пространство в игре. Расстояние между ними зависит от ситуации, знакомства и характера и не определяет роли однозначно.",
+    "status": "generated"
+  },
+  {
+    "course": "child-signals",
+    "chapter": "chapter-12-digital-nonverbals",
+    "file": "/illustrations/child-signals-digital.webp",
+    "caption": "Подростки общаются и через сообщения, эмодзи и паузы в переписке. Задержка ответа сама по себе не означает обиду или проблему.",
+    "status": "generated"
+  },
+  {
+    "course": "child-signals",
+    "chapter": "chapter-16-holding-space",
+    "file": "/illustrations/child-signals-holding-space.webp",
+    "caption": "Спокойное присутствие рядом может помочь ребёнку справиться с сильными чувствами. Не обязательно сразу расспрашивать — иногда достаточно быть рядом.",
+    "status": "generated"
+  },
+  {
+    "course": "couple-code",
+    "chapter": "spatial-dynamics",
+    "file": "/illustrations/couple-code-proxemics.webp",
+    "caption": "Расстояние между партнёрами меняется в течение дня. Сидеть порознь не значит отдалиться: важны привычки пары и обстоятельства.",
+    "status": "generated"
+  },
+  {
+    "course": "couple-code",
+    "chapter": "interactional-synchrony",
+    "file": "/illustrations/couple-code-synchrony.webp",
+    "caption": "Пары часто незаметно подстраиваются друг под друга в темпе и позе. Синхронность — один из многих признаков вовлечённости, а не мерило любви.",
+    "status": "generated"
+  },
+  {
+    "course": "couple-code",
+    "chapter": "the-power-of-touch",
+    "file": "/illustrations/couple-code-touch.webp",
+    "caption": "Прикосновение может передавать поддержку, но его значение зависит от согласия, привычек и момента. Важно, как его воспринимает другой.",
+    "status": "generated"
+  },
+  {
+    "course": "couple-code",
+    "chapter": "paralanguage-and-tone",
+    "file": "/illustrations/couple-code-tone.webp",
+    "caption": "Тон, темп и громкость голоса влияют на то, как воспринимаются слова. Одна и та же фраза может звучать как забота или как упрёк.",
+    "status": "generated"
+  },
+  {
+    "course": "crowd-reading",
+    "chapter": "emocionalnoe-zarazhenie",
+    "file": "/illustrations/crowd-reading-contagion.webp",
+    "caption": "Эмоции могут передаваться между людьми в толпе. Но каждый участник сохраняет собственное восприятие и способность принимать решения.",
+    "status": "generated"
+  },
+  {
+    "course": "crowd-reading",
+    "chapter": "anatomia-ozhidania",
+    "file": "/illustrations/crowd-reading-queue.webp",
+    "caption": "Ожидание кажется длиннее, когда непонятно, сколько ещё стоять. Ясные правила очереди помогают людям сохранять спокойствие.",
+    "status": "generated"
+  },
+  {
+    "course": "crowd-reading",
+    "chapter": "sinhronizacia-zriteley",
+    "file": "/illustrations/crowd-reading-audience.webp",
+    "caption": "Зрители в зале могут реагировать почти одновременно. Общее переживание объединяет, но не делает реакции всех людей одинаковыми.",
+    "status": "generated"
+  },
+  {
+    "course": "crowd-reading",
+    "chapter": "peshehodnie-potoki",
+    "file": "/illustrations/crowd-reading-pedestrians.webp",
+    "caption": "Пешеходы на тротуаре сами выстраиваются в потоки, почти не договариваясь. Негласные правила зависят от города и культуры.",
+    "status": "generated"
+  },
+  {
+    "course": "cultural-gestures",
+    "chapter": "evolution-of-emblems",
+    "file": "/illustrations/cultural-gestures-emblems.webp",
+    "caption": "Жесты-эмблемы имеют условное значение, принятое в конкретной культуре. Один и тот же жест в разных странах может означать разное.",
+    "status": "generated"
+  },
+  {
+    "course": "cultural-gestures",
+    "chapter": "the-invisible-bubble",
+    "file": "/illustrations/cultural-gestures-personal-space.webp",
+    "caption": "Комфортная дистанция в разговоре различается между культурами и людьми. Различия внутри одной страны бывают не меньше, чем между странами.",
+    "status": "generated"
+  },
+  {
+    "course": "cultural-gestures",
+    "chapter": "bowing-and-physical-hierarchy",
+    "file": "/illustrations/cultural-gestures-bowing.webp",
+    "caption": "Поклон может выражать приветствие, уважение или благодарность. Его глубина и уместность зависят от ситуации и традиций.",
+    "status": "generated"
+  },
+  {
+    "course": "cultural-gestures",
+    "chapter": "limits-of-profiling",
+    "file": "/illustrations/cultural-gestures-limits.webp",
+    "caption": "Знание культурных норм помогает избегать недоразумений, но не позволяет предсказать поведение конкретного человека.",
+    "status": "generated"
+  },
+  {
+    "course": "emotional-iq",
+    "chapter": "interocepciya-i-telo",
+    "file": "/illustrations/emotional-iq-interoception.webp",
+    "caption": "Телесные ощущения — сердцебиение, напряжение, голод — участвуют в том, как мы понимаем свои чувства. Одно и то же ощущение может быть истолковано по-разному.",
+    "status": "generated"
+  },
+  {
+    "course": "emotional-iq",
+    "chapter": "effekt-kuleshova-i-vospriyatie",
+    "file": "/illustrations/emotional-iq-kuleshov.webp",
+    "caption": "Одно и то же выражение лица воспринимается по-разному в зависимости от окружения. Контекст влияет на то, какую эмоцию мы видим.",
+    "status": "generated"
+  },
+  {
+    "course": "emotional-iq",
+    "chapter": "empaticheskoe-vigoranie",
+    "file": "/illustrations/emotional-iq-empathy-fatigue.webp",
+    "caption": "Постоянное сопереживание чужой боли может истощать. Отдых и поддержка помогают сохранять способность сочувствовать.",
+    "status": "generated"
+  },
+  {
+    "course": "emotional-iq",
+    "chapter": "slovar-chuvstv-zachem-nuzhna-granulyarnost",
+    "file": "/illustrations/emotional-iq-granularity.webp",
+    "caption": "Умение точнее называть чувства помогает лучше понимать себя. Палитра оттенков на рисунке — метафора, а не классификация эмоций.",
+    "status": "generated"
+  },
+  {
+    "course": "interview-reading",
+    "chapter": "the-halo-and-horn-effects",
+    "file": "/illustrations/interview-reading-halo.webp",
+    "caption": "Одна яркая черта кандидата может окрашивать впечатление обо всём остальном. Сияние на рисунке — метафора эффекта ореола.",
+    "status": "generated"
+  },
+  {
+    "course": "interview-reading",
+    "chapter": "the-psychology-of-interview-anxiety",
+    "file": "/illustrations/interview-reading-anxiety.webp",
+    "caption": "Волнение на собеседовании естественно и может мешать показать себя. Тревожность в этот момент мало говорит о том, как человек работает в обычных условиях.",
+    "status": "generated"
+  },
+  {
+    "course": "interview-reading",
+    "chapter": "the-zoom-effect-virtual-interviews",
+    "file": "/illustrations/interview-reading-video.webp",
+    "caption": "На видеособеседовании свет, звук и задержки связи влияют на впечатление. Технические помехи не характеризуют кандидата.",
+    "status": "generated"
+  },
+  {
+    "course": "interview-reading",
+    "chapter": "structured-interviews-and-validity",
+    "file": "/illustrations/interview-reading-structured.webp",
+    "caption": "Структурированное интервью задаёт всем кандидатам одинаковые вопросы и критерии оценки. Это снижает влияние случайных впечатлений.",
+    "status": "generated"
+  },
+  {
+    "course": "manipulation-radar",
+    "chapter": "from-persuasion-to-coercion",
+    "file": "/illustrations/manipulation-radar-pressure.webp",
+    "caption": "Убеждение оставляет человеку свободу выбора, давление пытается её отнять. Граница определяется не одной фразой, а всей ситуацией.",
+    "status": "generated"
+  },
+  {
+    "course": "manipulation-radar",
+    "chapter": "illusion-of-scarcity",
+    "file": "/illustrations/manipulation-radar-scarcity.webp",
+    "caption": "Ощущение, что предложение вот-вот исчезнет, подталкивает к поспешным решениям. Стоит проверить, действительно ли срок так важен.",
+    "status": "generated"
+  },
+  {
+    "course": "manipulation-radar",
+    "chapter": "dark-patterns-and-digital-urgency",
+    "file": "/illustrations/manipulation-radar-dark-patterns.webp",
+    "caption": "Интерфейс может подталкивать к выбору: яркой кнопкой, таймером, скрытой отменой. Замечая такие приёмы, проще решать спокойно.",
+    "status": "generated"
+  },
+  {
+    "course": "manipulation-radar",
+    "chapter": "the-right-to-pause",
+    "file": "/illustrations/manipulation-radar-pause.webp",
+    "caption": "Пауза перед ответом даёт время подумать и посоветоваться. Отложить решение — нормальное право, а не проявление слабости.",
+    "status": "generated"
+  },
+  {
+    "course": "negotiation-faces",
+    "chapter": "baseline-and-context",
+    "file": "/illustrations/negotiation-faces-baseline.webp",
+    "caption": "Чтобы заметить изменения в поведении, важно знать, как человек ведёт себя обычно. Без этой точки отсчёта легко принять привычку за сигнал.",
+    "status": "generated"
+  },
+  {
+    "course": "negotiation-faces",
+    "chapter": "shift-to-relaxation",
+    "file": "/illustrations/negotiation-faces-relaxation.webp",
+    "caption": "Расслабленная поза может сопровождать движение к договорённости. Но она не гарантирует согласия и требует проверки словами.",
+    "status": "generated"
+  },
+  {
+    "course": "negotiation-faces",
+    "chapter": "pronoun-shift-i-to-we",
+    "file": "/illustrations/negotiation-faces-together.webp",
+    "caption": "Когда стороны начинают обсуждать общее решение, меняется и речь, и расположение за столом. Это ориентир, а не надёжный признак.",
+    "status": "generated"
+  },
+  {
+    "course": "negotiation-faces",
+    "chapter": "ego-depletion-and-timing",
+    "file": "/illustrations/negotiation-faces-fatigue.webp",
+    "caption": "Долгие переговоры утомляют, и решения в конце дня могут быть менее взвешенными. Перерыв иногда полезнее, чем ещё один час обсуждения.",
+    "status": "generated"
+  },
+  {
+    "course": "power-poses",
+    "chapter": "evolution-of-upright-posture",
+    "file": "/illustrations/power-poses-upright.webp",
+    "caption": "Прямохождение изменило то, как человек движется и осматривает пространство. Рисунок — условная иллюстрация, а не схема эволюции.",
+    "status": "generated"
+  },
+  {
+    "course": "power-poses",
+    "chapter": "body-language-in-animal-kingdom",
+    "file": "/illustrations/power-poses-animals.webp",
+    "caption": "У животных поза может сигнализировать о готовности играть, уступить или защищаться. Переносить эти значения на людей напрямую нельзя.",
+    "status": "generated"
+  },
+  {
+    "course": "power-poses",
+    "chapter": "replication-crisis",
+    "file": "/illustrations/power-poses-replication.webp",
+    "caption": "Повторные исследования не подтвердили часть первоначальных выводов о «позах силы». Наука проверяет яркие открытия многократно.",
+    "status": "generated"
+  },
+  {
+    "course": "power-poses",
+    "chapter": "the-iposture-epidemic",
+    "file": "/illustrations/power-poses-phone-posture.webp",
+    "caption": "Долгий наклон головы к экрану меняет нагрузку на шею и спину. Помогают перерывы и смена положения, а не одна «правильная» поза.",
+    "status": "generated"
+  },
+  {
+    "course": "stress-signals",
+    "chapter": "autonomic-storm",
+    "file": "/illustrations/stress-signals-autonomic.webp",
+    "caption": "При стрессе может учащаться пульс и дыхание. Те же реакции бывают при радости, физической нагрузке или жаре.",
+    "status": "generated"
+  },
+  {
+    "course": "stress-signals",
+    "chapter": "barriers-and-adaptors",
+    "file": "/illustrations/stress-signals-adaptors.webp",
+    "caption": "Люди часто успокаивают себя мелкими движениями: трогают шею, крутят ручку. Это может быть привычкой и само по себе не указывает на стресс.",
+    "status": "generated"
+  },
+  {
+    "course": "stress-signals",
+    "chapter": "vocal-markers",
+    "file": "/illustrations/stress-signals-voice.webp",
+    "caption": "Волнение может отражаться в голосе — темпе, высоте, паузах. Но у каждого своя манера речи, и изменения нужно сравнивать с обычной.",
+    "status": "generated"
+  },
+  {
+    "course": "stress-signals",
+    "chapter": "empathy-without-burnout",
+    "file": "/illustrations/stress-signals-support.webp",
+    "caption": "Заметив чужое напряжение, можно предложить поддержку, не ставя «диагнозов». Простой вопрос иногда важнее точного анализа.",
+    "status": "generated"
+  },
+  {
+    "course": "text-tells",
+    "chapter": "tajming-i-skorost-otveta",
+    "file": "/illustrations/text-tells-timing.webp",
+    "caption": "Скорость ответа зависит от занятости, настроения и привычек. Долгое молчание в переписке не всегда означает равнодушие.",
+    "status": "generated"
+  },
+  {
+    "course": "text-tells",
+    "chapter": "evolyuciya-cifrovyh-emocij",
+    "file": "/illustrations/text-tells-emoji.webp",
+    "caption": "Смайлы и эмодзи помогают передать интонацию в тексте. Их значение может различаться у людей разного возраста и круга общения.",
+    "status": "generated"
+  },
+  {
+    "course": "text-tells",
+    "chapter": "vozrast-status-i-cifrovye-dialekty",
+    "file": "/illustrations/text-tells-generations.webp",
+    "caption": "У разных поколений складываются свои привычки переписки. Одно и то же сообщение может звучать по-разному для отправителя и получателя.",
+    "status": "generated"
+  },
+  {
+    "course": "text-tells",
+    "chapter": "ekologichnaya-cifrovaya-kommunikaciya",
+    "file": "/illustrations/text-tells-digital-care.webp",
+    "caption": "Бережная переписка учитывает время и ожидания собеседника. Можно договориться, когда удобно отвечать.",
+    "status": "generated"
+  }
+]

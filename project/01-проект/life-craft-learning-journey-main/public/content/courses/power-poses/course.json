@@ -1,0 +1,266 @@
+{
+  "slug": "power-poses",
+  "description": "Этот курс исследует, как геометрия нашего тела влияет на внутреннее состояние и восприятие нас окружающими. Мы разберем эволюционные корни статусных поз, феномен воплощенного познания и громкие научные споры вокруг «сильных поз». Вы узнаете, где заканчиваются научно доказанные факты и начинаются популярные мифы о языке тела.",
+  "audience": [
+    "Люди, интересующиеся психологией и невербальной коммуникацией",
+    "Специалисты, чья работа связана с переговорами и публичными выступлениями",
+    "Любители научно-популярной литературы, желающие разобраться в связи тела и разума",
+    "Все, кто хочет понять, как наука объясняет природу уверенности в себе"
+  ],
+  "outcomes": [
+    "Понимание эволюционных и биологических причин формирования статусных поз",
+    "Умение отличать научно доказанные факты о языке тела от поп-психологических мифов",
+    "Знание сути концепции «воплощенного познания» (embodied cognition)",
+    "Понимание того, как современный образ жизни и технологии влияют на наше самоощущение через осанку",
+    "Способность анализировать социальные ситуации через призму невербальной иерархии"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и биология осанки",
+      "summary": "Вы узнаете, как прямохождение изменило социальную структуру наших предков, и познакомитесь с концепцией воплощенного познания.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "От приматов к человеку",
+          "text": "Исследование эволюционных корней вертикального положения тела и языка доминирования в животном мире.",
+          "chapters": [
+            {
+              "slug": "evolution-of-upright-posture",
+              "title": "Эволюция вертикального положения",
+              "minutes": 8
+            },
+            {
+              "slug": "body-language-in-animal-kingdom",
+              "title": "Язык тела в животном мире",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Воплощенное познание",
+          "text": "Разбор теории о том, как физическое состояние тела напрямую формирует наши мысли и эмоции.",
+          "chapters": [
+            {
+              "slug": "how-body-guides-mind",
+              "title": "Как тело управляет разумом",
+              "minutes": 8
+            },
+            {
+              "slug": "physiology-of-confidence",
+              "title": "Физиология уверенности",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Наука о «сильных позах»",
+      "summary": "Вы погрузитесь в историю одного из самых известных психологических экспериментов XXI века и узнаете, как наука исправляет свои ошибки.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Взлет и падение Power Posing",
+          "text": "История исследования Эми Кадди о «сильных позах», покорившего мир, и последовавшего за ним кризиса воспроизводимости.",
+          "chapters": [
+            {
+              "slug": "the-experiment-that-changed-the-world",
+              "title": "Эксперимент, изменивший мир",
+              "minutes": 7
+            },
+            {
+              "slug": "replication-crisis",
+              "title": "Кризис воспроизводимости",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Что на самом деле работает",
+          "text": "Анализ того, какие эффекты от осанки действительно подтверждаются современными строгими исследованиями.",
+          "chapters": [
+            {
+              "slug": "hormone-illusion-vs-reality",
+              "title": "Иллюзия гормонов и реальность самоощущения",
+              "minutes": 7
+            },
+            {
+              "slug": "postural-feedback-effect",
+              "title": "Эффект постуральной обратной связи",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Социальные сигналы и статус",
+      "summary": "Вы поймете, как общество считывает невербальные маркеры статуса, и почему расслабленность важнее агрессивной демонстрации силы.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Невербальная иерархия",
+          "text": "Разбор анатомии высокого статуса и ловушек подчинения в повседневном общении.",
+          "chapters": [
+            {
+              "slug": "anatomy-of-high-status",
+              "title": "Анатомия высокого статуса",
+              "minutes": 8
+            },
+            {
+              "slug": "the-submission-trap",
+              "title": "Ловушка подчинения",
+              "minutes": 8
+            },
+            {
+              "slug": "dominance-gestures",
+              "title": "Жесты, которые занимают место",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Культурный контекст",
+          "text": "Исследование того, как культурные нормы меняют восприятие осанки, и разоблачение популярных мифов о чтении языка тела.",
+          "chapters": [
+            {
+              "slug": "posture-across-cultures",
+              "title": "Осанка в разных культурах",
+              "minutes": 9
+            },
+            {
+              "slug": "myth-of-reading-people",
+              "title": "Миф о чтении людей как открытой книги",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Осанка в современном мире",
+      "summary": "Вы изучите влияние технологий на наше тело и узнаете, как архитектура среды и одежда формируют нашу уверенность.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Технологии и наше тело",
+          "text": "Анализ эпидемии «iОсанки» и того, как гаджеты меняют нашу физиологию и психологическое состояние.",
+          "chapters": [
+            {
+              "slug": "the-iposture-epidemic",
+              "title": "Эпидемия «iОсанки»",
+              "minutes": 8
+            },
+            {
+              "slug": "posture-and-digital-confidence",
+              "title": "Осанка и цифровая уверенность",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Архитектура уверенности",
+          "text": "Изучение внешних факторов, влияющих на нашу позу, и подведение итогов о реальных границах влияния осанки на жизнь.",
+          "chapters": [
+            {
+              "slug": "enclothed-cognition-and-environment",
+              "title": "Влияние одежды и среды на позу",
+              "minutes": 7
+            },
+            {
+              "slug": "limits-of-postures-influence",
+              "title": "Границы влияния осанки на жизнь",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Франс де Вааль. «Политика у шимпанзе. Власть и секс у приматов» (1982)",
+    "Ирвинг Гофман. «Представление себя другим в повседневной жизни» (1959)",
+    "Эми Кадди. «Присутствие. Как направить свои силы на достижение успеха» (2015) — читать с учетом критики гормональной теории",
+    "Чарльз Дарвин. «О выражении эмоций у человека и животных» (1872)"
+  ],
+  "sources": [
+    "Carney, D. R., Cuddy, A. J., & Yap, A. J. Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance. Psychological Science, 2010.",
+    "Ranehill, E., Dreber, A., Johannesson, M., Leoson, S., Sul, S., & Weber, R. A. Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women. Psychological Science, 2015.",
+    "Cuddy, A. J., Schultz, S. J., & Fosse, N. E. P-curving a more comprehensive body of research on postural feedback reveals clear evidential value for power-posing effects: Reply to Simmons and Simonsohn. Psychological Science, 2018.",
+    "Strack, F., Martin, L. L., & Stepper, S. Inhibiting and facilitating conditions of the human smile: a nonobtrusive test of the facial feedback hypothesis. Journal of Personality and Social Psychology, 1988.",
+    "Wagenmakers, E. J., et al. Registered Replication Report: Strack, Martin, & Stepper (1988). Perspectives on Psychological Science, 2016.",
+    "Peper, E., & Lin, I. M. Increase or decrease depression: How body postures influence your energy level. Biofeedback, 2012.",
+    "Daniel E. Lieberman \"The Story of the Human Body: Evolution, Health, and Disease\"",
+    "Michael Tomasello \"Origins of Human Communication\"",
+    "David Carrier \"The evolution of human running, fighting and posture\"",
+    "Richard Dawkins \"The Ancestor's Tale: A Pilgrimage to the Dawn of Evolution\"",
+    "Де Вааль, Ф. (2016). Политика у шимпанзе. Власть и секс у приматов. Издательский дом ВШЭ.",
+    "Дарвин, Ч. (2001). О выражении эмоций у человека и животных. Питер.",
+    "Эйбл-Эйбесфельдт, И. (1989). Human Ethology. Aldine de Gruyter.",
+    "Моррис, Д. (1998). Голая обезьяна. Амфора.",
+    "James, W. (1884). What is an Emotion? Mind, 9(34), 188-205.",
+    "Shapiro, L. (2019). Embodied Cognition (2nd Edition). Routledge.",
+    "Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the human smile. Journal of Personality and Social Psychology, 54(5), 768-777.",
+    "Wagenmakers, E. J., et al. (2016). Registered Replication Report: Strack, Martin, & Stepper (1988). Perspectives on Psychological Science, 11(6), 917-928.",
+    "Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322(5901), 606-607.",
+    "Bessel van der Kolk. The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma.",
+    "Stephen W. Porges. The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation.",
+    "Peper, E., Lin, I. M., Harvey, R., & Perez, J. (2017). How posture affects memory recall and depressive thoughts. Biofeedback.",
+    "Carney, D. R., Cuddy, A. J. C., & Yap, A. J. (2010). Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance. Psychological Science.",
+    "Cuddy, A. (2015). Presence: Bringing Your Boldest Self to Your Biggest Challenges. Little, Brown Spark.",
+    "Chambers, C. (2017). The Seven Deadly Sins of Psychology: A Manifesto for Reforming the Culture of Scientific Practice. Princeton University Press.",
+    "Ritchie, S. (2020). Science Fictions: How Fraud, Bias, Negligence, and Hype Undermine the Search for Truth. Metropolitan Books.",
+    "Ranehill, E., Dreber, A., Johannesson, M., Leos Leiva, S., Sul, S., & Weber, R. A. (2015). Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women. Psychological Science.",
+    "Carney, D. R. (2016). My position on \"Power Poses\". (Официальное заявление, опубликованное на сайте Калифорнийского университета в Беркли).",
+    "Simmons, J. P., & Simonsohn, U. (2017). Power Posing: P-Curving the Evidence. Psychological Science.",
+    "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science.",
+    "Credé, M. (2019). A lack of material effect of power posing: Results from a comprehensive meta-analysis. Social Psychological and Personality Science.",
+    "Ranehill, E., et al. (2015). Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women. Psychological Science.",
+    "Cesario, J., et al. (2017). Power posing: P-curving the evidence. Comprehensive Results in Social Psychology.",
+    "Sapolsky, R. M. (2017). Behave: The Biology of Humans at Our Best and Worst. Penguin Press.",
+    "Elkjær, E., et al. (2022). Expansive vs. contractive nonverbal behavior and its effects on psychological, somatic, and behavioral outcomes: A meta-analysis. Perspectives on Psychological Science.",
+    "Michalak, J., et al. (2014). Sitting posture makes a difference—embodiment and memory bias in depressed patients. Clinical Psychology & Psychotherapy.",
+    "Wilkes, C., et al. (2017). Upright posture improves affect and fatigue in people with depressive symptoms. Journal of Behavior Therapy and Experimental Psychiatry.",
+    "Stepper, S., & Strack, F. (1993). Proprioceptive determinants of emotional and nonemotional feelings. Journal of Personality and Social Psychology.",
+    "Peper, E., et al. (2018). Do better in math: How your body posture may change stereotype threat response. NeuroRegulation.",
+    "Goffman, E. (1959). The Presentation of Self in Everyday Life. Anchor Books.",
+    "Mehrabian, A. (1969). Significance of posture and position in the communication of attitude and status relationships. Psychological Bulletin.",
+    "Dovidio, J. F., Ellyson, S. L., Keating, C. F., Heltman, K., & Brown, C. E. (1988). The relationship of social power to visual displays of dominance between men and women. Journal of Personality and Social Psychology.",
+    "Henrich, J., & Gil-White, F. J. (2001). The evolution of prestige: Freely conferred deference as a mechanism for enhancing the benefits of cultural transmission. Evolution and Human Behavior.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Joe Navarro, Marvin Karlins. \"What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People\" (2008)",
+    "Frans de Waal. \"Chimpanzee Politics: Power and Sex among Apes\" (1982)",
+    "Naomi I. Eisenberger. \"The pain of social disconnection: examining the shared neural underpinnings of physical and social pain\" (Nature Reviews Neuroscience, 2012)",
+    "Pamela Sadler, Erik Woody. \"Is Who You Are Who You're Talking To? Interpersonal Style and Complementarity in Mixed-Sex Interactions\" (Journal of Personality and Social Psychology, 2003)",
+    "Edward T. Hall. The Hidden Dimension (1966)",
+    "Geert Hofstede. Culture's Consequences: Comparing Values, Behaviors, Institutions and Organizations Across Nations (2001)",
+    "Nancy M. Henley. Body Politics: Power, Sex, and Nonverbal Communication (1977)",
+    "David Matsumoto. Culture and Nonverbal Behavior (2006)",
+    "Albert Mehrabian, \"Silent Messages: Implicit Communication of Emotions and Attitudes\"",
+    "Aldert Vrij, \"Detecting Lies and Deceit: Pitfalls and Opportunities\"",
+    "Hansraj, K. K. (2014). Assessment of stresses in the cervical spine caused by posture and position of the head. Surgical Technology International.",
+    "Bos, M. W., & Cuddy, A. J. (2013). iPosture: The size of electronic consumer devices affects our behavior. Harvard Business School Working Paper.",
+    "Bailenson, J. N. (2021). Nonverbal Overload: A Theoretical Argument for the Causes of Zoom Fatigue. Technology, Mind, and Behavior.",
+    "Dhawan, E. (2021). Digital Body Language: How to Build Trust and Connection, No Matter the Distance. St. Martin's Press.",
+    "Stone, L. (2008). Just Breathe: Building the case for Email Apnea. Huffington Post.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam Books.",
+    "Adam, H., & Galinsky, A. D. (2012). Enclothed cognition. Journal of Experimental Social Psychology.",
+    "Rutchick, A. M., Slepian, M. L., & Ferris, B. D. (2015). The cognitive consequences of formal clothing. Social Psychological and Personality Science.",
+    "Meyers-Levy, J., & Zhu, R. (2007). The influence of ceiling height: The effect of priming on the type of processing that people use. Journal of Consumer Research.",
+    "Hall, E. T. (1966). The Hidden Dimension. Anchor Books.",
+    "Мерабян Альберт. «Тихие сообщения: невербальная коммуникация эмоций и установок» (Silent Messages: Implicit Communication of Emotions and Attitudes).",
+    "Наварро Джо, Карлинс Марвин. «Я вижу, о чём вы думаете».",
+    "Канеман Даниэль. «Думай медленно... решай быстро».",
+    "Мацумото Дэвид. «Невербальное общение: мифы и реальность»."
+  ]
+}

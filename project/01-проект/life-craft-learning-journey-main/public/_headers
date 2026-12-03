@@ -1,0 +1,17 @@
+/*
+  x-content-type-options: nosniff
+  referrer-policy: strict-origin-when-cross-origin
+  permissions-policy: geolocation=(), camera=(), microphone=()
+# X-Frame-Options не задаём: сайт открывается во встроенной панели предпросмотра.
+
+/content/*
+  cache-control: public, max-age=300, stale-while-revalidate=86400
+
+/assets/*
+  cache-control: public, max-age=31536000, immutable
+
+/illustrations/*
+  cache-control: public, max-age=31536000, immutable
+
+/og/*
+  cache-control: public, max-age=31536000, immutable

@@ -1,0 +1,265 @@
+{
+  "slug": "hidden-motives",
+  "description": "Этот курс — глубокое погружение в скрытые механизмы человеческого общения через призму эволюционной психологии, поведенческой экономики и нейробиологии. Мы разберёмся, почему люди редко говорят прямо о своих истинных потребностях, как расшифровывать метасообщения и где заканчивается наука и начинается паранойя поиска скрытых смыслов.",
+  "audience": [
+    "Люди, которые хотят лучше понимать истинные мотивы коллег, близких и друзей",
+    "Специалисты помогающих профессий, стремящиеся видеть глубже социальных масок",
+    "Руководители и переговорщики, которым важно улавливать невысказанные потребности оппонентов",
+    "Все, кто увлекается научной психологией и хочет разобраться в природе человеческого общения без эзотерики и поп-психологии"
+  ],
+  "outcomes": [
+    "Способность распознавать эволюционные и социальные мотивы за бытовыми разговорами",
+    "Понимание теории привязанности и концепции «социального лица» в повседневных диалогах",
+    "Знание актуальных научных споров: от фундаментальной ошибки атрибуции до кризиса воспроизводимости",
+    "Умение отличать реальные скрытые мотивы от собственных когнитивных искажений и додумываний"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция общения и скрытые базовые потребности",
+      "summary": "Вы узнаете, почему эволюция сделала нас мастерами косвенной коммуникации, как мозг маскирует мотивы статуса и выживания, и почему прямой текст часто ощущается как угроза.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Природа скрытых мотивов",
+          "text": "Разбираем эволюционные корни непрямого общения и концепцию адаптивного бессознательного.",
+          "chapters": [
+            {
+              "slug": "evoluciya-i-socialniy-mozg",
+              "title": "Глава 1. Эволюционная психология: зачем скрывать намерения",
+              "minutes": 8
+            },
+            {
+              "slug": "illyuziya-prozrachnosti",
+              "title": "Глава 2. Иллюзия прозрачности и проклятие знания",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Статус, иерархия и безопасность",
+          "text": "Как борьба за доминирование и потребность в контроле маскируются под заботу, советы и рабочие споры.",
+          "chapters": [
+            {
+              "slug": "ierarhiya-i-spory-o-melochah",
+              "title": "Глава 3. Иерархия: почему мы спорим о мелочах",
+              "minutes": 7
+            },
+            {
+              "slug": "zapros-na-bezopasnost-i-kontrol",
+              "title": "Глава 4. Потребность в безопасности: гиперконтроль и тревога",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Эмоциональные дефициты и скрытые послания",
+      "summary": "Вы погрузитесь в теорию привязанности и лингвистическую прагматику, чтобы понять, как страх отвержения и потребность в автономии управляют нашими словами.",
+      "hours": "4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Близость, валидация и привязанность",
+          "text": "Как детский опыт привязанности формирует наши взрослые стратегии поиска внимания и утешения.",
+          "chapters": [
+            {
+              "slug": "teoriya-privyazannosti-v-razgovorah",
+              "title": "Глава 5. Теория привязанности в разговорах взрослых",
+              "minutes": 8
+            },
+            {
+              "slug": "zhaloba-kak-poisk-blizosti",
+              "title": "Глава 6. Жалоба: поиск решений или поиск валидации?",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Границы, автономия и пассивная агрессия",
+          "text": "Разбираем механизмы защиты личного пространства и непрямое выражение гнева.",
+          "chapters": [
+            {
+              "slug": "zashita-avtonomii-i-karpman",
+              "title": "Глава 7. Пассивная агрессия и скрытая защита автономии",
+              "minutes": 8
+            },
+            {
+              "slug": "teoriya-vezhlivosti-i-lica",
+              "title": "Глава 8. Теория вежливости и сохранение «лица»",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Когнитивные искажения и социальные игры",
+      "summary": "Исследуем, как ошибки нашего мышления заставляют нас обманываться в собственных мотивах, и как мы используем других для подтверждения своей правоты.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Иррациональность в действии",
+          "text": "Взгляд поведенческой экономики на то, почему наши заявленные желания расходятся с реальным выбором.",
+          "chapters": [
+            {
+              "slug": "zayavlennie-i-viyavlennie-predpochteniya",
+              "title": "Глава 9. Почему мы говорим одно, а делаем другое",
+              "minutes": 8
+            },
+            {
+              "slug": "socialnoe-dokazatelstvo-i-konformizm",
+              "title": "Глава 10. Поиск алиби: советы и конформизм",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Язык и метасообщения",
+          "text": "Как слова, интонации и паузы транслируют то, что мы пытаемся скрыть.",
+          "chapters": [
+            {
+              "slug": "metasoobsheniya",
+              "title": "Глава 11. Метасообщения: что мы транслируем между строк",
+              "minutes": 8
+            },
+            {
+              "slug": "manipulyacii-bez-magii",
+              "title": "Глава 12. Повседневные манипуляции (без мистики)",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Ограничения анализа и пределы понимания",
+      "summary": "Самая важная неделя для развития критического мышления. Вы узнаете о ловушках «чтения мыслей» и кризисе психологии.",
+      "hours": "3 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Ошибки интерпретации",
+          "text": "Почему наши выводы о других людях часто оказываются абсолютно неверными.",
+          "chapters": [
+            {
+              "slug": "fundamentalnaya-oshibka-atribucii",
+              "title": "Глава 13. Фундаментальная ошибка атрибуции",
+              "minutes": 8
+            },
+            {
+              "slug": "krizis-vosproizvodimosti",
+              "title": "Глава 14. Кризис воспроизводимости в социальной психологии",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Синтез и искусство коммуникации",
+          "text": "Интегрируем полученные знания, учимся слушать контекст и применять принцип презумпции невиновности.",
+          "chapters": [
+            {
+              "slug": "kontekst-imeet-znachenie",
+              "title": "Глава 15. Контекст имеет значение",
+              "minutes": 8
+            },
+            {
+              "slug": "britva-henlona",
+              "title": "Глава 16. Бритва Хэнлона: когда чашка кофе — это просто чашка",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Дэниел Канеман. «Думай медленно... решай быстро» (2011)",
+    "Роберт Триверс. «Обман и самообман. Эволюция человека» (2011)",
+    "Дебора Таннен. «Ты меня не понимаешь! Почему мужчины и женщины не слышат друг друга» (1990)",
+    "Робин Данбар. «Эволюция социальных сетей человека» (2016)",
+    "Стивен Пинкер. «Чистый лист. Природа человека. Кто и почему отказывается признавать ее сегодня» (2002)",
+    "Майкл Томаселло. «Истоки человеческого общения» (2008)"
+  ],
+  "sources": [
+    "Kahneman, D. Thinking, Fast and Slow. Farrar, Straus and Giroux, 2011.",
+    "Trivers, R. The Folly of Fools: The Logic of Deceit and Self-Deception in Human Life. Basic Books, 2011.",
+    "Brown, P., & Levinson, S. C. Politeness: Some Universals in Language Usage. Cambridge University Press, 1987.",
+    "Tomasello, M. Origins of Human Communication. MIT Press, 2008.",
+    "Ross, L. The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process. Advances in Experimental Social Psychology, 1977.",
+    "Gottman, J. M. The Seven Principles for Making Marriage Work. Harmony, 1999.",
+    "Dunbar, R. I. M. Grooming, Gossip, and the Evolution of Language. Harvard University Press, 1996.",
+    "Byrne, R. W., & Whiten, A. (1988). Machiavellian Intelligence: Social Expertise and the Evolution of Intellect in Monkeys, Apes, and Humans.",
+    "Dunbar, R. (1998). Grooming, Gossip, and the Evolution of Language.",
+    "Zahavi, A. (1997). The Handicap Principle: A Missing Piece of Darwin's Puzzle.",
+    "Boehm, C. (1999). Hierarchy in the Forest: The Evolution of Egalitarian Behavior.",
+    "Trivers, R. (2011). The Folly of Fools: The Logic of Deceit and Self-Deception in Human Life.",
+    "Gould, S. J., & Lewontin, R. C. (1979). The Spandrels of San Marco and the Panglossian Paradigm: A Critique of the Adaptationist Programme.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. \"The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States\". Journal of Personality and Social Psychology, 1998.",
+    "Camerer, C., Loewenstein, G., & Weber, M. \"The Curse of Knowledge in Economic Settings: An Experimental Analysis\". Journal of Political Economy, 1989.",
+    "Pinker, S. \"The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century\". Viking, 2014.",
+    "Henrich, J., & Gil-White, F. J. (2001). The evolution of prestige: Freely conferred deference as a mechanism for enhancing the benefits of cultural transmission. Evolution and Human Behavior.",
+    "Parkinson, C. N. (1957). Parkinson's Law, and Other Studies in Administration. Houghton Mifflin.",
+    "De Waal, F. (2007). Chimpanzee Politics: Power and Sex among Apes. JHU Press.",
+    "Sapolsky, R. M. (2017). Behave: The Biology of Humans at Our Best and Worst. Penguin Press.",
+    "Сапольски, Р. (2018). Биология добра и зла. Как наука объясняет наши поступки. Альпина нон-фикшн.",
+    "Фредерикссон, А. (2020). Психиатрия для всех. Как понять себя и других людей. Бомбора.",
+    "Feldman Barrett, L. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Dugas, M. J., & Robichaud, M. (2007). Cognitive-Behavioral Treatment for Generalized Anxiety Disorder: From Science to Practice. Routledge.",
+    "Фрейд, А. (1993). Психология Я и защитные механизмы. Педагогика.",
+    "Боулби Дж. Привязанность (Attachment and Loss, Vol. 1). — М.: Гардарики, 2003.",
+    "Джонсон С. Обними меня крепче. 7 диалогов о любви на всю жизнь. — М.: Манн, Иванов и Фербер, 2014.",
+    "Готтман Дж., Силвер Н. 7 принципов счастливого брака, или Эмоциональный интеллект в любви. — М.: Эксмо, 2014.",
+    "Левин А., Хеллер Р. Подходим друг другу. Как теория привязанности поможет создать гармоничные отношения. — М.: Манн, Иванов и Фербер, 2020.",
+    "Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology.",
+    "Tannen, D. (1990). You Just Don't Understand: Women and Men in Conversation. William Morrow and Company.",
+    "Rogers, C. R. (1961). On Becoming a Person: A Therapist's View of Psychotherapy. Houghton Mifflin.",
+    "Nolen-Hoeksema, S. (2003). Women Who Think Too Much: How to Break Free of Overthinking and Reclaim Your Life. Henry Holt and Co.",
+    "Rose, A. J. (2002). Co-rumination in the friendships of girls and boys. Child Development, 73(6), 1830-1843.",
+    "Linehan, M. M. (1993). Cognitive-Behavioral Treatment of Borderline Personality Disorder (Concept of Validation). Guilford Press.",
+    "Deci, E. L., & Ryan, R. M. (2000). The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of Behavior. Psychological Inquiry.",
+    "Whitson, S., & Long, N. J. (2016). The Angry Smile: The New Psychological Study of Passive-Aggressive Behavior at Home, at School, in Marriages & Close Relationships, in the Workplace & Online. Pro-Ed.",
+    "Bateson, G. (1972). Steps to an Ecology of Mind: Collected Essays in Anthropology, Psychiatry, Evolution, and Epistemology. University of Chicago Press.",
+    "Williams, K. D. (2007). Ostracism. Annual Review of Psychology.",
+    "Goffman, E. (1959). The Presentation of Self in Everyday Life. Anchor Books.",
+    "Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Pinker, S. (2007). The Stuff of Thought: Language as a Window into Human Nature. Viking.",
+    "Daniel Kahneman. Thinking, Fast and Slow",
+    "Richard H. Thaler. Misbehaving: The Making of Behavioral Economics",
+    "Seth Stephens-Davidowitz. Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are",
+    "James Andreoni. Impure Altruism and Donations to Public Goods: A Theory of Warm-Glow Giving (The Economic Journal, 1990)",
+    "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied.",
+    "Darley, J. M., & Latané, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology.",
+    "Mercier, H., & Sperber, D. (2017). The Enigma of Reason. Harvard University Press.",
+    "Klein, G. (1998). Sources of Power: How People Make Decisions. MIT Press.",
+    "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology.",
+    "Tannen, D. (1986). That's Not What I Meant! How Conversational Style Makes or Breaks Relationships.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow.",
+    "Gottman, J. M., & Silver, N. (1999). The Seven Principles for Making Marriage Work.",
+    "Чалдини Р. Психология влияния. Убеждай, воздействуй, защищайся.",
+    "Берн Э. Игры, в которые играют люди. Психология человеческих взаимоотношений.",
+    "Кристенсон С. Газлайтинг: как распознать эмоциональное насилие.",
+    "Канеман Д. Думай медленно... решай быстро.",
+    "Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. Advances in experimental social psychology, 10, 173-220.",
+    "Jones, E. E., & Nisbett, R. E. (1971). The actor and the observer: Divergent perceptions of the causes of behavior.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences, 108(17), 6889-6892.",
+    "Chambers, C. (2017). The Seven Deadly Sins of Psychology: A Manifesto for Reforming the Culture of Scientific Practice.",
+    "Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences.",
+    "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science.",
+    "Hofstede, G. (2001). Culture's Consequences: Comparing Values, Behaviors, Institutions and Organizations Across Nations. Sage Publications.",
+    "Edmondson, A. C. (2018). The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth. Wiley.",
+    "Freud, S. (1910). \"Wild\" Psycho-Analysis. The Standard Edition of the Complete Psychological Works of Sigmund Freud, Volume XI.",
+    "Gottman, J. M. (2011). The Science of Trust: Emotional Attunement for Couples. W. W. Norton & Company."
+  ]
+}

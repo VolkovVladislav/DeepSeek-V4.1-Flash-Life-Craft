@@ -1,0 +1,219 @@
+{
+  "slug": "body-distance",
+  "description": "Увлекательное погружение в проксемику и нейробиологию личного пространства. Вы узнаете, как мозг создает невидимые защитные поля, как архитектура и культура управляют нашими дистанциями, и почему популярные мифы о «чтении» языка тела далеки от настоящей науки. Этот курс поможет понять истинную природу физических границ и того, как они определяют наше доверие к миру.",
+  "audience": [
+    "Любители научно-популярной психологии, антропологии и нейробиологии",
+    "Специалисты по коммуникациям, дизайну, архитектуре и урбанистике",
+    "Все, кто хочет понять, почему испытывает дискомфорт в толпе или при нарушении дистанции",
+    "Люди, уставшие от поверхностных советов по «чтению людей» и ищущие научно обоснованные знания"
+  ],
+  "outcomes": [
+    "Поймете биологическую природу личного пространства и работу «периперсонального пространства» мозга",
+    "Узнаете, как культура, климат, пол и социальный статус влияют на выбор комфортной дистанции",
+    "Научитесь замечать, как дизайн городов, офисов и транспорта невидимо управляет нашим поведением",
+    "Осознаете ограничения популярной психологии жестов и научитесь оценивать поведение только в контексте",
+    "Увидите, как виртуальная реальность, цифровое общение и глобальные пандемии трансформируют наши границы"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Пространство вокруг нас: от инстинктов к культуре",
+      "summary": "На этой неделе мы разберемся в биологических и антропологических основах личного пространства, узнаем, как мозг рисует невидимые границы вокруг нашего тела, и поймем, как культурный фон и архитектура формируют наши повседневные привычки.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Биология невидимых границ",
+          "text": "Знакомство с историей проксемики и погружение в современные нейробиологические концепции пространственного восприятия.",
+          "chapters": [
+            {
+              "slug": "rozhdenie-proksemiki",
+              "title": "Откуда берутся невидимые пузыри",
+              "minutes": 9
+            },
+            {
+              "slug": "mozg-i-prostranstvo",
+              "title": "Мозг и периперсональное пространство",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Культурный ландшафт и архитектура",
+          "text": "Изучение влияния общества, традиций и физического окружения на то, как мы держим дистанцию.",
+          "chapters": [
+            {
+              "slug": "kulturnye-kody-distantsii",
+              "title": "Культурная география пространства",
+              "minutes": 7
+            },
+            {
+              "slug": "arhitektura-i-povedenie",
+              "title": "Архитектура, управляющая доверием",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Психология дистанции и контекст",
+      "summary": "Вы узнаете, как гормоны и эмоции регулируют наше чувство безопасности, почему статусные различия позволяют одним нарушать границы других, и почему популярным книгам по чтению языка тела не стоит безоговорочно верить.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Анатомия сближения и угрозы",
+          "text": "Как биохимия нашего тела и эмоции реагируют на вторжение и формирование доверительной дистанции.",
+          "chapters": [
+            {
+              "slug": "gormony-i-distantsiya",
+              "title": "Биохимия: между доверием и тревогой",
+              "minutes": 8
+            },
+            {
+              "slug": "vtorzhenie-i-zashita",
+              "title": "Вторжение, защита и микроагрессии",
+              "minutes": 8
+            },
+            {
+              "slug": "vynuzhdennaya-blizost",
+              "title": "Вынужденная близость: дистанция, которую не выбирают",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Ограничения и ловушки восприятия",
+          "text": "Развенчание мифов популярной психологии и анализ того, как социальный статус искажает пространство.",
+          "chapters": [
+            {
+              "slug": "mify-chteniya-ludei",
+              "title": "Иллюзия «чтения» людей как открытой книги",
+              "minutes": 7
+            },
+            {
+              "slug": "vlast-i-ierarhiya",
+              "title": "Статус, иерархия и асимметрия пространства",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Гибкие границы в меняющемся мире",
+      "summary": "В финальной части мы рассмотрим, как личностные особенности и нейроотличия влияют на восприятие пространства, и заглянем в будущее: от цифровых аватаров до последствий пандемии.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Индивидуальные настройки пространства",
+          "text": "Анализ того, как темперамент, прошлый опыт и нейротипичность делают наши границы уникальными.",
+          "chapters": [
+            {
+              "slug": "introversiya-i-otpechatki-proshlogo",
+              "title": "Отпечатки прошлого и темперамент",
+              "minutes": 8
+            },
+            {
+              "slug": "distanciya-v-trudnom",
+              "title": "Дистанция в разговоре о трудном",
+              "minutes": 4
+            },
+            {
+              "slug": "neirootlichiya-i-prostranstvo",
+              "title": "Особые границы: нейроотличия",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Будущее наших границ",
+          "text": "Как технологии и глобальные кризисы навсегда меняют наше отношение к дистанции и близости.",
+          "chapters": [
+            {
+              "slug": "granicy-v-ofise",
+              "title": "Границы в рабочих пространствах",
+              "minutes": 4
+            },
+            {
+              "slug": "tsifrovaya-proksemika",
+              "title": "Цифровая проксемика: границы в пикселях",
+              "minutes": 8
+            },
+            {
+              "slug": "sindrom-pandemii-i-adaptatsiya",
+              "title": "Постковидное пространство и истинная близость",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Эдвард Холл. Скрытое измерение (1966)",
+    "Michael S. A. Graziano. The Spaces Between Us: A Story of Neuroscience, Evolution, and Human Nature (2018)",
+    "Ирвинг Гофман. Поведение в публичных местах (1963)"
+  ],
+  "sources": [
+    "Hall, E. T. The Hidden Dimension. Doubleday, 1966.",
+    "Graziano, M. S. A. The Spaces Between Us. Oxford University Press, 2018.",
+    "Sorokowska, A. et al. Preferred Personal Distances: A Global Study. Journal of Cross-Cultural Psychology, 2017.",
+    "Goffman, E. Behavior in Public Places. The Free Press, 1963.",
+    "Osmond, H. Function as the Basis of Psychiatric Ward Design. Mental Hospitals, 1957.",
+    "Kennedy, D. P. et al. Personal space regulation by the human amygdala. Nature Neuroscience, 2009.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Sommer, R. (1969). Personal Space: The Behavioral Basis of Design. Prentice-Hall.",
+    "Hayduk, L. A. (1983). Personal space: Where we now stand. Psychological Bulletin, 94(2), 293–335.",
+    "Lloyd, D. M. (2009). The space between us: A neurophilosophical framework for the investigation of human interpersonal space. Neuroscience & Biobehavioral Reviews, 33(3), 297-304.",
+    "Graziano, M. S. A. (2018). The Spaces Between Us: A Story of Neuroscience, Evolution, and Human Nature. Oxford University Press.",
+    "Iriki, A., Tanaka, M., & Iwamura, Y. (1996). Coding of modified body schema during tool use by macaque postcentral neurones. Neuroreport.",
+    "Rizzolatti, G., Fadiga, L., Fogassi, L., & Gallese, V. (1997). The space around us. Science.",
+    "Blanke, O., Slater, M., & Serino, A. (2015). Behavioral, Neural, and Computational Principles of Bodily Self-Consciousness. Neuron.",
+    "Sorokowska, A., et al. (2017). Preferred Interpersonal Distances: A Global Comparison. Journal of Cross-Cultural Psychology.",
+    "Goffman, E. (1971). Relations in Public: Microstudies of the Public Order. Basic Books.",
+    "Fincher, C. L., & Thornhill, R. (2012). Parasite-stress promotes in-group assortative sociality: The cases of strong family ties and heightened religiosity. Behavioral and Brain Sciences.",
+    "Newman, O. (1972). Defensible Space: Crime Prevention Through Urban Design. Macmillan.",
+    "Goffman, E. (1963). Behavior in Public Places: Notes on the Social Organization of Gatherings. The Free Press.",
+    "Jacobs, J. (1961). The Death and Life of Great American Cities. Random House.",
+    "Kennedy, D. P., Gläscher, J., Tyszka, J. M., & Adolphs, R. (2009). Personal space regulation by the human amygdala. Nature Neuroscience.",
+    "Stokols, D. (1972). On the distinction between density and crowding: Some implications for future research. Psychological Review.",
+    "De Dreu, C. K., et al. (2010). The Neuropeptide Oxytocin Regulates Parochial Altruism in Intergroup Conflict Among Humans. Science.",
+    "Welsch, R., von Castell, C., & Hecht, H. (2017). Anxiety and the regulation of interpersonal distance. Experimental Brain Research.",
+    "Henley, N. M. (1977). Body Politics: Power, Sex, and Nonverbal Communication. Prentice-Hall.",
+    "Argyle, M., & Dean, J. (1965). Eye-Contact, Distance and Affiliation. Sociometry, 28(3), 289–304.",
+    "Evans, G. W., & Wener, R. E. (2007). Crowding and personal space invasion on the train: Please don't make me sit in the middle. Journal of Environmental Psychology, 27(1), 90-94.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of deception judgments. Personality and Social Psychology Review.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam Books.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Hall, E. T. (1966). The Hidden Dimension. Anchor Books.",
+    "Goffman, E. (1967). Interaction Ritual: Essays on Face-to-Face Behavior. Anchor Books.",
+    "Bernstein, E. S., & Turban, S. (2018). The impact of the 'open' workspace on human collaboration. Philosophical Transactions of the Royal Society B.",
+    "Eysenck, H. J. (1967). The Biological Basis of Personality. Charles C Thomas Publisher.",
+    "Van der Kolk, B. (2014). The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma. Viking.",
+    "Levine, A., & Heller, R. (2010). Attached: The New Science of Adult Attachment and How It Can Help You Find – and Keep – Love. TarcherPerigee.",
+    "Lourenco, S. F., Longo, M. R., & Pathman, T. (2011). Near space and its relation to claustrophobic fear. Cognition, 119(3), 448-453.",
+    "Sambo, C. F., & Iannetti, G. D. (2013). Better safe than sorry? The safety margin surrounding the body is increased by anxiety. Journal of Neuroscience, 33(35), 14225-14230.",
+    "Markram, K., & Markram, H. (2010). The Intense World Theory – a unifying theory of the neurobiology of autism. Frontiers in Human Neuroscience.",
+    "Mostafa, M. (2014). Architecture for Autism: Autism ASPECTSS in School Design. International Journal of Architectural Research.",
+    "Прайс, Д. (2022). Истинная сущность аутиста: Как понять себя и принять таким, какой ты есть.",
+    "Силберман, С. (2017). Нейротрибы: Наследие аутизма и будущее нейроразнообразия.",
+    "Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. Technology, Mind, and Behavior.",
+    "Yee, N. (2014). The Proteus Paradox: How Online Games and Virtual Worlds Change Us. Yale University Press.",
+    "Bailenson, J. (2018). Experience on Demand: What Virtual Reality Is, How It Works, and What It Can Do. W. W. Norton & Company.",
+    "Walters, M. L., et al. (2005). The influence of subjects' personality traits on personal spatial zones in a human-robot interaction experiment. IEEE International Workshop on Robot and Human Interactive Communication.",
+    "Schaller, M. (2006). Parasites, behavioral defenses, and the social psychological mechanisms through which cultures are evoked. Psychological Inquiry.",
+    "Field, T. (2014). Touch. MIT Press.",
+    "Iachini, T., et al. (2021). The spatial margin of safety during the COVID-19 pandemic. Frontiers in Psychology."
+  ]
+}

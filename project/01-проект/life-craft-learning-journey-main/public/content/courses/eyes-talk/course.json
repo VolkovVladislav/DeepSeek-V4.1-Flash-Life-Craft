@@ -1,0 +1,262 @@
+{
+  "slug": "eyes-talk",
+  "description": "Курс развенчивает популярные мифы о языке тела и предлагает строго научный взгляд на зрительный контакт. Опираясь на эволюционную биологию, когнитивную психологию и нейробиологию, мы разберёмся, о чём на самом деле говорят движения наших глаз, и почему попытки «читать людей как открытую книгу» чаще всего приводят к ошибкам.",
+  "audience": [
+    "Люди, интересующиеся научной психологией и невербальной коммуникацией",
+    "Специалисты, работающие с людьми (HR, переговорщики, преподаватели, руководители)",
+    "Все, кто устал от псевдонаучных советов по «чтению мыслей» и НЛП"
+  ],
+  "outcomes": [
+    "Понимание эволюционных и физиологических причин различных движений глаз",
+    "Умение отличать научно доказанные факты о зрительном контакте от популярных мифов",
+    "Навык корректно интерпретировать отведённый, долгий и бегающий взгляд в контексте ситуации",
+    "Знание культурных и социальных особенностей невербального общения"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и скрытая механика взгляда",
+      "summary": "Вы узнаете, как эволюционировали человеческие глаза, почему они отличаются от глаз других животных и как работают неосознаваемые механизмы зрительного внимания.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Биологический фундамент",
+          "text": "Изучаем эволюционные предпосылки зрительного контакта и нейробиологию внимания.",
+          "chapters": [
+            {
+              "slug": "cooperative-eye-hypothesis",
+              "title": "Гипотеза кооперативного глаза: почему мы видим чужой взгляд",
+              "minutes": 7
+            },
+            {
+              "slug": "neurobiology-of-eye-contact",
+              "title": "Нейробиология контакта: что происходит в мозге при встрече взглядов",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Микромоторика и зрачки",
+          "text": "Разбираем, как глаза двигаются в пространстве и почему зрачки реагируют не только на свет.",
+          "chapters": [
+            {
+              "slug": "saccades-and-fixations",
+              "title": "Саккады и фиксации: иллюзия плавного взгляда",
+              "minutes": 7
+            },
+            {
+              "slug": "pupilometry-and-cognitive-load",
+              "title": "Зрачки не лгут: когнитивная нагрузка и возбуждение",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Психология отведённого и пристального взгляда",
+      "summary": "Разбираем полярные формы зрительного поведения: от подавляющего долгого контакта до избегания взгляда.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Долгий взгляд и его власть",
+          "text": "Почему пристальный взгляд может означать и агрессию, и высшую степень доверия.",
+          "chapters": [
+            {
+              "slug": "prolonged-stare-arousal",
+              "title": "Анатомия пристального взгляда: угроза, власть и близость",
+              "minutes": 8
+            },
+            {
+              "slug": "eye-contact-turn-taking",
+              "title": "Синхронизация в диалоге: взгляд как регулятор беседы",
+              "minutes": 7
+            },
+            {
+              "slug": "tears-as-language",
+              "title": "Слёзы: сигнал, который не читают, а видят",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Загадка отведённого взгляда",
+          "text": "Разрушаем стереотип о том, что избегание зрительного контакта всегда связано с обманом или слабостью.",
+          "chapters": [
+            {
+              "slug": "cognitive-disengagement",
+              "title": "Смотреть в пустоту: когнитивная перегрузка и память",
+              "minutes": 8
+            },
+            {
+              "slug": "social-anxiety-and-gaze",
+              "title": "Защитный барьер: социальная тревожность и аутистический спектр",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Мифы, ложь и культурные коды",
+      "summary": "Вы выясните, существуют ли «ключи глазного доступа» из НЛП, как ведут себя глаза лжеца и почему правила меняются от страны к стране.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Иллюзия детектора лжи",
+          "text": "Разбираем самые популярные заблуждения о связи направления взгляда и обмана.",
+          "chapters": [
+            {
+              "slug": "debunking-nlp-eye-cues",
+              "title": "Взгляд вправо и вверх: разоблачение главного мифа НЛП",
+              "minutes": 8
+            },
+            {
+              "slug": "deception-and-gaze-behavior",
+              "title": "Существует ли «взгляд лжеца»? Что говорит строгая наука",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Культурный и социальный контекст",
+          "text": "Учимся понимать, как общество, статус и пол влияют на правила зрительного контакта.",
+          "chapters": [
+            {
+              "slug": "cultural-differences-gaze",
+              "title": "Запад и Восток: как культура программирует наш взгляд",
+              "minutes": 7
+            },
+            {
+              "slug": "gender-and-power-dynamics",
+              "title": "Власть и пол: кто на кого смотрит",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Будущее взгляда и границы интерпретаций",
+      "summary": "Разберем, как машины пытаются читать наши глаза, и подведем итоги того, как грамотно применять полученные знания в жизни.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Технологии чтения по глазам",
+          "text": "Изучаем айтрекинг и попытки алгоритмов ИИ расшифровать наши эмоции.",
+          "chapters": [
+            {
+              "slug": "eye-tracking-reality",
+              "title": "Айтрекинг: что маркетологи действительно видят в наших глазах",
+              "minutes": 9
+            },
+            {
+              "slug": "ai-and-emotion-recognition",
+              "title": "Искусственный интеллект против человеческого взгляда",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Практическое применение",
+          "text": "Как использовать научные знания о взгляде, не впадая в крайности и иллюзии.",
+          "chapters": [
+            {
+              "slug": "authentic-connection",
+              "title": "Подлинный контакт: эмпатия вместо манипуляций",
+              "minutes": 8
+            },
+            {
+              "slug": "ecological-validity",
+              "title": "Контекст — король: почему нельзя судить только по глазам",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Заключение",
+      "summary": "Подведение итогов курса, интеграция знаний о нейробиологии, психологии и культуре зрительного контакта.",
+      "hours": "1 час",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Майкл Томаселло — «Истоки человеческого общения» (2007)",
+    "Даниэль Канеман — «Думай медленно... решай быстро» (2011) (особенно главы про когнитивную нагрузку и зрачки)",
+    "Ричард Уайзман — «Развеянные мифы: разоблачение поп-психологии»",
+    "Олдерт Фрий — «Детекция лжи и обмана» (2008)",
+    "Документальный фильм «Взгляд изнутри: как работает наш мозг» (Brain Games, эпизоды о внимании)"
+  ],
+  "sources": [
+    "Tomasello, M., Hare, B., Lehmann, H., & Call, J. Reliance on head versus eyes in the gaze following of great apes and human infants: the cooperative eye hypothesis. Journal of Human Evolution, 2007.",
+    "Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE, 2012.",
+    "Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. Averting the gaze disengages the environment and facilitates remembering. Memory & Cognition, 1998.",
+    "Hess, E. H. The Tell-Tale Eye: How Your Eyes Reveal Hidden Thoughts and Emotions. Van Nostrand Reinhold, 1975.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Hasson, U., Ghazanfar, A. A., Galantucci, B., Garrod, S., & Keysers, C. Brain-to-brain coupling: a mechanism for creating and sharing a social world. Trends in Cognitive Sciences, 2012.",
+    "Tomasello, M., Hare, B., Lehmann, H., & Call, J. (2007). Reliance on head versus eyes in the gaze following of great apes and human infants. Journal of Human Evolution.",
+    "Kobayashi, H., & Kohshima, S. (2001). Unique morphology of the human eye and its adaptive meaning: comparative studies on external morphology of the primate eye. Journal of Human Evolution.",
+    "Mayhew, J. A., & Gómez, J. C. (2015). Gorillas with white sclera: A naturally occurring variation in a morphological trait linked to social cognitive functions. American Journal of Primatology.",
+    "Wrangham, R. (2019). The Goodness Paradox: The Strange Relationship Between Virtue and Violence in Human Evolution. Pantheon Books.",
+    "Senju, A., & Johnson, M. H. (2009). The eye contact effect: mechanisms and development. Trends in Cognitive Sciences.",
+    "Kikusui, T., et al. (2015). Oxytocin-gaze positive loop and the coevolution of human-dog bonds. Science.",
+    "Kampe, K. K., et al. (2001). Reward value of attractiveness and gaze. Nature.",
+    "Emery, N. J. (2000). The eyes have it: the neuroethology, function and evolution of social gaze. Neuroscience & Biobehavioral Reviews.",
+    "Ярбус, А. Л. (1965). Роль движений глаз в процессе зрения. Издательство «Наука».",
+    "Martinez-Conde, S., Macknik, S. L., & Hubel, D. H. (2004). The role of fixational eye movements in visual perception. Nature Reviews Neuroscience.",
+    "Rayner, K. (1998). Eye movements in reading and information processing: 20 years of research. Psychological Bulletin.",
+    "Шифман, Х. Р. (2003). Ощущение и восприятие. Питер.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Hess, E. H. (1965). Attitude and pupil size. Scientific American, 212(4), 46-51.",
+    "Laeng, B., Sirois, S., & Gredebæ, G. (2012). Pupillometry: A Window to the Preconscious? Perspectives on Psychological Science, 7(1), 18-27.",
+    "Beatty, J., & Lucero-Wagoner, B. (2000). The pupillary system. In Handbook of psychophysiology (2nd ed., pp. 142-162). Cambridge University Press.",
+    "Dovidio, J. F., Ellyson, S. L., Keating, C. F., Heltman, K., & Brown, C. E. (1988). The relationship of social power to visual displays of dominance between men and women. Journal of Personality and Social Psychology.",
+    "Kellerman, J., Lewis, J., & Laird, J. D. (1989). Looking and loving: The effects of mutual gaze on feelings of romantic love. Journal of Research in Personality.",
+    "Goffman, E. (1963). Behavior in Public Places: Notes on the Social Organization of Gatherings.",
+    "Exline, R. V., Ellyson, S. L., & Long, P. (1975). Visual behavior as an aspect of power role relationships. Nonverbal communication of aggression.",
+    "Kendon, A. (1967). Some functions of gaze-direction in social interaction. Acta Psychologica.",
+    "Nakano, T., Kato, M., Morito, Y., Itoi, S., & Kitazawa, Sh. (2013). Blink-related momentary activation of the default mode network while viewing a fluid video. Proceedings of the National Academy of Sciences.",
+    "Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. Technology, Mind, and Behavior.",
+    "Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. (1998). Averting the gaze disengages the environment and facilitates remembering. Memory & Cognition.",
+    "Doherty-Sneddon, G., Bruce, V., Bonner, L., Longbotham, S., & Doyle, C. (2002). Children's gaze aversion while thinking. Journal of Child Psychology and Psychiatry.",
+    "Baddeley, A. (2000). The episodic buffer: a new component of working memory? Trends in Cognitive Sciences.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Klin, A., Lin, D. J., Gorrindo, P., Ramsay, G., & Jones, W. (2009). Two-year-olds with autism orient to non-social contingencies rather than biological motion. Nature, 459(7244), 257-261.",
+    "Markram, K., & Markram, H. (2010). The intense world theory – a unifying theory of the neurobiology of autism. Frontiers in Human Neuroscience, 4, 224.",
+    "Mogg, K., & Bradley, B. P. (1998). A cognitive-motivational analysis of anxiety. Behaviour Research and Therapy, 36(9), 809-848.",
+    "Grandin, T., & Panek, R. (2013). The Autistic Brain: Thinking Across the Spectrum. Houghton Mifflin Harcourt.",
+    "Bandler, R., & Grinder, J. (1979). Frogs into Princes: Neuro Linguistic Programming. Real People Press.",
+    "Leal, S., & Vrij, A. (2008). Blinking during and after lying. Journal of Nonverbal Behavior.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of deception judgments. Personality and Social Psychology Review.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Ekman, P. (1972). Universals and cultural differences in facial expressions of emotion. In J. Cole (Ed.), Nebraska Symposium on Motivation.",
+    "Nisbett, R. E. (2003). The Geography of Thought: How Asians and Westerners Think Differently... and Why. Free Press.",
+    "Blais, C., Jack, R. E., Scheepers, C., Fiset, D., & Caldara, R. (2008). Culture Shapes How We Look at Faces. PLoS ONE.",
+    "Henley, N. M. (1977). Body Politics: Power, Sex, and Nonverbal Communication. Prentice-Hall.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. (2013). Nonverbal Communication in Human Interaction. Cengage Learning.",
+    "LaFrance, M., & Henley, N. M. (1994). On oppressing hypotheses: Or differences in nonverbal sensitivity revisited. In H. L. Radtke & H. J. Stam (Eds.), Power/gender: Social relations in theory and practice.",
+    "Yarbus, A. L. \"Eye Movements and Vision\" (Plenum Press)",
+    "Nielsen, J., & Pernice, K. \"Eyetracking Web Usability\" (New Riders)",
+    "Simons, D. J., & Chabris, C. F. \"Gorillas in our midst: sustained inattentional blindness for dynamic events\" (Perception)",
+    "Duchowski, A. T. \"Eye Tracking Methodology: Theory and Practice\" (Springer)",
+    "Barrett, Lisa Feldman. \"How Emotions Are Made: The Secret Life of the Brain.\" Houghton Mifflin Harcourt, 2017.",
+    "Crawford, Kate. \"Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence.\" Yale University Press, 2021.",
+    "Harwell, Drew. \"A face-scanning algorithm increasingly decides whether you deserve the job.\" The Washington Post, 2019.",
+    "Bailenson, Jeremy. \"Experience on Demand: What Virtual Reality Is, How It Works, and What It Can Do.\" W. W. Norton & Company, 2018.",
+    "Argyle, M., & Cook, M. (1976). Gaze and mutual gaze. Cambridge University Press.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Risko, E. F., & Kingstone, A. (2015). Social attention in the real world. In The Many Faces of Social Attention.",
+    "Matsumoto, D., & Hwang, H. C. (2013). Reading People: Introduction to Empirical Approaches to Nonverbal Behavior. American Psychological Association."
+  ]
+}

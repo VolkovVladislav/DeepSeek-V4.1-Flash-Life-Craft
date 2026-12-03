@@ -1,0 +1,264 @@
+{
+  "slug": "read-people",
+  "description": "Этот курс — научно обоснованное путешествие в мир человеческого поведения, эмоций и невербальной коммуникации. Вы узнаете, как современные исследователи расшифровывают язык тела, мимику и скрытые мотивы, отделяя популярные мифы от доказанных фактов. Разбирая классические теории и передовые открытия, вы научитесь лучше понимать окружающих без помощи слов.",
+  "audience": [
+    "Люди, желающие улучшить свои коммуникативные навыки и эмпатию",
+    "Специалисты, работающие с людьми (переговорщики, менеджеры, HR)",
+    "Те, кто хочет защитить себя от манипуляций и лучше распознавать обман",
+    "Все, кто интересуется психологией и загадками человеческого поведения"
+  ],
+  "outcomes": [
+    "Понимать биологические и эволюционные основы невербальной коммуникации",
+    "Отличать доказанные научные факты о языке тела от мифов поп-психологии",
+    "Видеть разницу между классической теорией универсальных эмоций и теорией конструированных эмоций",
+    "Распознавать скрытые мотивы и обман с помощью анализа когнитивной нагрузки и лингвистических маркеров",
+    "Применять знания об эмоциональном интеллекте для глубокого и осознанного общения"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия поведения: как тело говорит без слов",
+      "summary": "Вы узнаете об эволюционных механизмах, управляющих нашими инстинктивными движениями, и научитесь отличать реальные научные данные о языке тела от популярных мифов.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Эволюция невербалики и мозг",
+          "text": "Разбираем, как древние отделы мозга формируют наши бессознательные реакции и почему тело реагирует быстрее, чем мы успеваем подумать.",
+          "chapters": [
+            {
+              "slug": "limbicheskaya-sistema-i-instinkti",
+              "title": "Лимбическая система: дирижер нашего поведения",
+              "minutes": 9
+            },
+            {
+              "slug": "chestnie-nogi-i-zashitnie-reakcii",
+              "title": "От стоп до головы: где скрывается правда",
+              "minutes": 7
+            },
+            {
+              "slug": "bazovaya-liniya",
+              "title": "Базовая линия: почему без неё жест ничего не значит",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Мифы и реальность поп-психологии",
+          "text": "Развенчиваем самые популярные заблуждения о языке тела и учимся видеть истинное значение жестов через призму контекста.",
+          "chapters": [
+            {
+              "slug": "mifi-o-skreshennih-rukah",
+              "title": "Скрещенные руки и взгляд вправо: разоблачение стереотипов",
+              "minutes": 8
+            },
+            {
+              "slug": "proksemika-i-kontekst",
+              "title": "Проксемика: невидимые границы общения",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо как открытая книга: загадка человеческих эмоций",
+      "summary": "Вы погрузитесь в захватывающий научный спор о природе эмоций, изучите микровыражения и узнаете, почему наш мозг сам конструирует то, что мы чувствуем.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Классическая парадигма: универсальные эмоции",
+          "text": "Изучаем теорию Пола Экмана о базовых эмоциях, заложенных в нас биологически, и механизм работы микровыражений.",
+          "chapters": [
+            {
+              "slug": "pol-ekman-i-plemya-fore",
+              "title": "В поисках базовых эмоций: от Новой Гвинеи до лабораторий",
+              "minutes": 8
+            },
+            {
+              "slug": "mikrovirazheniya-lica",
+              "title": "Микровыражения: когда лицо не умеет хранить секреты",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Новая парадигма: конструирование эмоций",
+          "text": "Разбираем революционную критику классической теории и понимаем, почему эмоции — это не реакции, а предсказания нашего мозга.",
+          "chapters": [
+            {
+              "slug": "revoluciya-lizi-feldman-barrett",
+              "title": "Эмоции, которых нет: вызов Лизе Фельдман Барретт",
+              "minutes": 8
+            },
+            {
+              "slug": "kultura-i-kontekst-emocij",
+              "title": "Культура и язык: как слова создают чувства",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Анатомия обмана и скрытых мотивов",
+      "summary": "Вы узнаете, как современные криминальные психологи выявляют ложь, почему полиграфы ошибаются и как слова выдают то, что человек пытается скрыть.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Можно ли распознать ложь?",
+          "text": "Разрушаем мифы о детекторах лжи и изучаем метод когнитивной нагрузки, который реально работает на практике.",
+          "chapters": [
+            {
+              "slug": "mif-o-poligrafe",
+              "title": "Эффект Пиноккио и иллюзия сыворотки правды",
+              "minutes": 8
+            },
+            {
+              "slug": "kognitivnaya-nagruzka",
+              "title": "Когнитивная нагрузка: как заставить лжеца выдать себя",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Слова и голос: что скрывается между строк",
+          "text": "Учимся анализировать лингвистические маркеры и паралингвистику, чтобы понимать не только то, что сказано, но и как это сказано.",
+          "chapters": [
+            {
+              "slug": "paralingvistika",
+              "title": "Паралингвистика: музыка скрытых смыслов",
+              "minutes": 7
+            },
+            {
+              "slug": "lingvisticheskie-markeri",
+              "title": "Лингвистические маркеры: слова, которые нас выдают",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Эмпатия, контекст и эмоциональный интеллект",
+      "summary": "Вы узнаете, как наши собственные когнитивные искажения мешают объективно оценивать людей, и поймете, почему эмпатия — главный инструмент чтения поведения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Иллюзия прозрачности и ловушки разума",
+          "text": "Разбираем, как мозг обманывает нас самих, заставляя видеть в людях то, чего нет, и проецировать на них свои мысли.",
+          "chapters": [
+            {
+              "slug": "kognitivnie-iskazheniya-v-obchenii",
+              "title": "Эффект ореола и предвзятость: почему мы ошибаемся",
+              "minutes": 8
+            },
+            {
+              "slug": "illyuziya-prozrachnosti",
+              "title": "Иллюзия прозрачности: мы не так понятны, как нам кажется",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. От наблюдения к пониманию",
+          "text": "Синтезируем полученные знания и переходим от механического считывания жестов к глубокому эмпатичному пониманию личности.",
+          "chapters": [
+            {
+              "slug": "emocionalnij-intellekt",
+              "title": "Эмоциональный интеллект: подход Дэниела Гоулмана",
+              "minutes": 8
+            },
+            {
+              "slug": "sintez-dannyh",
+              "title": "Сборка пазла: контекст, слова и тело",
+              "minutes": 8
+            },
+            {
+              "slug": "gaptika",
+              "title": "Тактильный канал: гаптика, о которой забывают",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Лиза Фельдман Барретт. Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями (2018)",
+    "Джо Наварро, Марвин Карлинс. Я вижу, о чем вы думаете (2009)",
+    "Дэниел Гоулман. Эмоциональный интеллект. Почему он может значить больше, чем IQ (2009)",
+    "Дэсмонд Моррис. Голая обезьяна (1967)",
+    "Малкольм Гладуэлл. Озарение. Сила мгновенных решений (2005)",
+    "Документальный сериал «Игры разума» (Brain Games), National Geographic (2011)"
+  ],
+  "sources": [
+    "Пол Экман. Психология эмоций. Я знаю, что ты чувствуешь. Питер, 2010.",
+    "Олдерт Фрай. Детекция лжи и обмана. Олма-Пресс, 2005.",
+    "Charles Darwin. The Expression of the Emotions in Man and Animals. John Murray, 1872.",
+    "Lisa Feldman Barrett. The theory of constructed emotion: an active inference account of interoception and categorization. Social Cognitive and Affective Neuroscience, 2017.",
+    "Aldert Vrij, Ronald Fisher, Samantha Mann, Sharon Leal. A cognitive load approach to lie detection. Journal of Investigative Psychology and Offender Profiling, 5(1–2), 39–43, 2008.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Darwin, C. (1872). The Expression of the Emotions in Man and Animals. John Murray.",
+    "LeDoux, J. (1996). The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon & Schuster.",
+    "Джо Наварро, Марвин Карлинс. «Я вижу, о чем вы думаете» (What Every BODY is Saying)",
+    "Пол Экман. «Психология лжи» (Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage)",
+    "Аллан Пиз, Барбара Пиз. «Новый язык телодвижений» (The Definitive Book of Body Language)",
+    "Десмонд Моррис. «Библия языка телодвижений. Фундаментальное исследование всех невербальных сигналов». Эксмо, 2010.",
+    "Wiseman, R., Watt, C., Ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People.",
+    "Экман, П. (2010). Психология лжи. Обмани меня, если сможешь (Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage).",
+    "Edward T. Hall. The Hidden Dimension (1966)",
+    "Robert Sommer. Personal Space: The Behavioral Basis of Design (1969)",
+    "Sorokowska, A. et al. Preferred Interpersonal Distances: A Global Comparison. Journal of Cross-Cultural Psychology (2017)",
+    "Kennedy, D. P. et al. Personal space regulation by the human amygdala. Nature Neuroscience (2009)",
+    "Пол Экман, Уоллес Фризен \"Узнай лжеца по выражению лица\"",
+    "Paul Ekman, Wallace V. Friesen. Facial Action Coding System: A Technique for the Measurement of Facial Movement. Consulting Psychologists Press, 1978.",
+    "Ekman P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Ekman P. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books, 2003.",
+    "Ekman P., Friesen W. V. Nonverbal Leakage and Clues to Deception. Psychiatry, 32(1), 88–106, 1969.",
+    "Duchenne de Boulogne G. B. The Mechanism of Human Facial Expression. Cambridge University Press, 1990 (оригинальное издание 1862).",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Gendron, M., Roberson, D., van der Vyver, J. M., & Barrett, L. F. (2014). Perceptions of emotion from facial expressions are not culturally universal: Evidence from a remote culture. Emotion, 14(2), 251–262.",
+    "Lindquist, K. A., Wager, T. D., Kober, H., Bliss-Moreau, E., & Barrett, L. F. (2012). The brain basis of emotion: A meta-analytic review. Behavioral and Brain Sciences, 35(3), 121-143.",
+    "Барретт Л. Ф. Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями. — М.: Манн, Иванов и Фербер, 2018.",
+    "Tiffany Watt Smith. The Book of Human Emotions: An Encyclopedia of Feeling from Anger to Wanderlust. Profile Books / Wellcome Collection, 2015.",
+    "Aviezer H., Trope Y., Todorov A. Body cues, not facial expressions, discriminate between intense positive and negative emotions // Science. — 2012. — Vol. 338.",
+    "Rosaldo R. Culture & Truth: The Remaking of Social Analysis. — Beacon Press, 1993.",
+    "National Research Council. \"The Polygraph and Lie Detection\" (2003)",
+    "Vrij, A. \"Detecting Lies and Deceit: Pitfalls and Opportunities\" (2008)",
+    "Bond, C. F., & DePaulo, B. M. \"Accuracy of Deception Judgments\" (Personality and Social Psychology Review, 2006)",
+    "Vrij, A., Fisher, R. P., Blank, H. \"A Cognitive Approach to Lie Detection: A Meta-Analysis\", Legal and Criminological Psychology, 2017.",
+    "Ormerod, T. C., Dando, C. J. \"Finding a Needle in a Haystack: Toward a Psychologically Informed Method for Aviation Security Screening\", Journal of Experimental Psychology: General, 2015.",
+    "Steller, M., Köhnken, G. \"Criteria-Based Content Analysis\", Psychological Expert Testimony, 1989.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Adams, S. H., & Harpster, T. (2008). 911 Homicide Calls and Statement Analysis: Is the Caller the Killer? FBI Law Enforcement Bulletin, 77(6), 22–31.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press.",
+    "Matsumoto, D., Hwang, H. C., & Frank, M. G. (Eds.). (2016). APA Handbook of Nonverbal Communication. American Psychological Association.",
+    "Meyer, P. (2010). Liespotting: Proven Techniques to Detect Deception. St. Martin's Press.",
+    "Даниэль Канеман. Думай медленно... решай быстро.",
+    "Ли Росс, Ричард Нисбетт. Человек и ситуация. Уроки социальной психологии.",
+    "Александр Тодоров. Face Value: The Irresistible Influence of First Impressions.",
+    "Gilovich, T., Medvec, V. H., & Savitsky, K. (1998). The illusion of transparency: Biased assessments of others' ability to read one's emotional states. Journal of Personality and Social Psychology, 75(2), 332–346.",
+    "Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? Journal of Personality and Social Psychology, 89(6), 925–936.",
+    "Ickes, W. (2003). Everyday Mind Reading: Understanding What Other People Think and Feel. Prometheus Books.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Goleman, D. (1995). Emotional Intelligence: Why It Can Matter More Than IQ.",
+    "Salovey, P., & Mayer, J. D. (1990). Emotional Intelligence. Imagination, Cognition and Personality, 9(3), 185-211.",
+    "Ekman, P. (2007). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life.",
+    "Babiak, P., & Hare, R. D. (2006). Snakes in Suits: When Psychopaths Go to Work.",
+    "Джо Наварро, Марвин Карлинс. «Я вижу, о чём вы думаете. Как читать людей по их жестам» (What Every BODY is Saying).",
+    "Пол Экман. «Психология лжи. Обмани меня, если сможешь» (Paul Ekman, Telling Lies)",
+    "Десмонд Моррис. «Наблюдая за человеком» (Desmond Morris, Peoplewatching)",
+    "Дэниел Гоулман. «Эмоциональный интеллект. Почему он может значить больше, чем IQ» (Daniel Goleman, Emotional Intelligence)"
+  ]
+}

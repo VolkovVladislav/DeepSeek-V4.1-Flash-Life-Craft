@@ -1,0 +1,208 @@
+{
+  "slug": "hands-tell",
+  "description": "В этом курсе мы исследуем, как движения рук, ладоней и пальцев выдают наши истинные эмоции — от искренней открытости до глубокого стресса и желания защититься. Вы узнаете, как наука о невербальной коммуникации отделяет популярные мифы от реальных физиологических реакций. Мы разберем эволюционные механизмы жестов и научимся замечать скрытые сигналы, учитывая контекст и базовую линию поведения человека.",
+  "audience": [
+    "Люди, желающие лучше понимать истинные эмоции собеседников в личных и деловых коммуникациях.",
+    "Те, кто интересуется психологией, эволюционной биологией и поведенческими науками.",
+    "Скептики, желающие отделить научно обоснованные факты о языке тела от популярной псевдопсихологии."
+  ],
+  "outcomes": [
+    "Вы поймете эволюционные и нейробиологические причины защитных и успокаивающих жестов рук.",
+    "Научитесь распознавать маркеры скрытого стресса и дискомфорта (адаптеры и манипуляторы).",
+    "Узнаете, почему нельзя трактовать «скрещенные на груди руки» однозначно, и как важен контекст.",
+    "Познакомитесь с актуальными научными спорами, включая теорию когнитивной нагрузки при лжи.",
+    "Сможете лучше калибровать базовую линию поведения собеседника, избегая поспешных выводов."
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и открытость: Как руки показывают доверие",
+      "summary": "Вы узнаете о нейробиологической связи между мозгом и движениями рук, поймете природу жестов открытости и разберете, как руки помогают нам мыслить.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Нейробиология жестов и доверие",
+          "text": "Разбираем эволюционные основы движений рук и почему демонстрация ладоней исторически ассоциируется с отсутствием угрозы.",
+          "chapters": [
+            {
+              "slug": "ruki-i-mozg-evolyucionnaya-svyaz",
+              "title": "Глава 1. Почему руки «говорят» быстрее слов?",
+              "minutes": 8
+            },
+            {
+              "slug": "anatomiya-otkrytosti-ladoni",
+              "title": "Глава 2. Анатомия открытости: ладони и социальные связи",
+              "minutes": 8
+            },
+            {
+              "slug": "zhesty-illustratory-kak-ruki-pomogayut-dumat",
+              "title": "Глава 3. Жесты-иллюстраторы: как руки помогают нам говорить",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Мышление через движение: иллюстраторы",
+          "text": "Изучаем, как жесты-иллюстраторы помогают нам формулировать мысли и почему их отсутствие должно настораживать.",
+          "chapters": [
+            {
+              "slug": "shpil-i-dominirovanie",
+              "title": "Глава 4. «Шпиль» и доминирование: между уверенностью и высокомерием",
+              "minutes": 8
+            },
+            {
+              "slug": "ruki-kak-myshlenie",
+              "title": "Руки, которые думают вместе с нами",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Барьеры и защита: Развенчание мифов",
+      "summary": "Мы разберем, как люди выстраивают физические барьеры с помощью рук, почему популярная трактовка скрещенных рук часто ошибочна и как проявляется вентральная защита.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Иллюзии закрытой позы",
+          "text": "Развенчиваем самый популярный миф поп-психологии о скрещенных руках и учимся видеть реальные причины защитных барьеров.",
+          "chapters": [
+            {
+              "slug": "mif-skreshennyh-ruk",
+              "title": "Глава 5. Великий миф закрытой позы: всегда ли это защита?",
+              "minutes": 8
+            },
+            {
+              "slug": "modificirovannye-bariery",
+              "title": "Глава 6. Модифицированные барьеры: сумочки, чашки и телефоны",
+              "minutes": 7
+            },
+            {
+              "slug": "ventralnaya-zashchita",
+              "title": "Глава 7. Вентральная защита: инстинкт сохранения жизни",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Вентральное отрицание и реакция замирания",
+          "text": "Изучаем, как лимбическая система защищает наши самые уязвимые органы при стрессе и как руки выдают желание дистанцироваться.",
+          "chapters": [
+            {
+              "slug": "zastyvshie-ruki-effekt-zamiraniya",
+              "title": "Глава 8. Застывшие руки: эффект замирания при стрессе",
+              "minutes": 8
+            },
+            {
+              "slug": "skrytye-ruki",
+              "title": "Скрытые руки и адаптеры под столом",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Скрытое волнение: Маркеры стресса и пределы науки",
+      "summary": "Вы научитесь распознавать жесты-манипуляторы (адаптеры), разберете научные теории о связи языка тела с ложью и поймете важность контекста.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Адаптеры и самоуспокоение",
+          "text": "Изучаем успокаивающее поведение (pacifying behaviors) и микрожесты, которые мозг использует для снижения стресса.",
+          "chapters": [
+            {
+              "slug": "zhesty-manipulyatory-peregruzka",
+              "title": "Глава 9. Жесты-манипуляторы: успокоение нервной системы",
+              "minutes": 8
+            },
+            {
+              "slug": "mikrozhesty-diskomforta",
+              "title": "Глава 10. Микрожесты дискомфорта: кольца, ручки и скрепки",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Споры ученых и золотые правила невербалики",
+          "text": "Завершаем курс критическим разбором теорий детекции лжи по жестам и формируем научный, эмпатичный подход к анализу поведения.",
+          "chapters": [
+            {
+              "slug": "lozh-i-ruki-spory",
+              "title": "Глава 11. Можно ли по рукам вычислить ложь? Научные споры",
+              "minutes": 8
+            },
+            {
+              "slug": "kontekst-i-bazovaya-liniya",
+              "title": "Глава 12. Контекст — это король: как избежать эффекта Барнума",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Заключение",
+      "summary": "Подведение итогов курса, интеграция полученных знаний и советы по практическому применению эмпатичного наблюдения.",
+      "hours": "1 час",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Наварро, Джо. «Я вижу о чем вы думаете» (What Every BODY is Saying), 2008",
+    "Моррис, Десмонд. «Наблюдение за человеком» (Manwatching), 1977",
+    "Экман, Пол. «Психология лжи» (Telling Lies), 1985/2001",
+    "Фрай, Алдерт. «Детекция лжи и обмана» (Detecting Lies and Deceit), 2008"
+  ],
+  "sources": [
+    "Ekman, P., & Friesen, W. V. The repertoire of nonverbal behavior: Categories, origins, usage, and coding. Semiotica, 1969.",
+    "Navarro, J., & Karlins, M. What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins, 2008.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Morris, D. Manwatching: A Field Guide to Human Behavior. Harry N. Abrams, 1977.",
+    "Burgoon, J. K., Guerrero, L. K., & Floyd, K. Nonverbal Communication. Routledge, 2016.",
+    "Джо Наварро, Марвин Карлинс «Я вижу, о чем вы думаете»",
+    "Пол Экман «Психология лжи. Обмани меня, если сможешь»",
+    "Олдерт Фрай «Детекция лжи и обмана»",
+    "David Matsumoto, Hyi Sung Hwang \"Nonverbal Communication\"",
+    "Саймон Сингх, Эдзард Эрнст «Ни кошелька, ни жизни» (история развития медицины и нейробиологии)",
+    "Джейн Гудолл. «В тени человека» (In the Shadow of Man).",
+    "Аллан Пиз, Барбара Пиз. «Новый язык телодвижений» (The Definitive Book of Body Language).",
+    "Дэвид Мацумото. «Психология и культура» (Culture and Psychology).",
+    "McNeill, D. \"Hand and Mind: What Gestures Reveal about Thought.\" University of Chicago Press.",
+    "Goldin-Meadow, S. \"Hearing Gesture: How Our Hands Help Us Think.\" Harvard University Press.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins.",
+    "Morris, D. (2002). Peoplewatching: The Desmond Morris Guide to Body Language. Vintage Books.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam Books.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. C. (2013). Nonverbal Communication: Science and Applications. SAGE Publications.",
+    "Friedman, R., & Elliot, A. J. (2008). The effect of arm crossing on persistence and performance. European Journal of Social Psychology.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. S. (2013). Nonverbal Communication: Science and Applications.",
+    "Джо Наварро, «Я вижу, о чем вы думаете» (What Every BODY is Saying)",
+    "Аллан и Барбара Пиз, «Новый язык телодвижений» (The Definitive Book of Body Language)",
+    "Десмонд Моррис, «Наблюдая за человеком. Биология поведения» (Peoplewatching)",
+    "Наварро Дж., Карлинс М. Я вижу о чем вы думаете (Громче слов). — Минск: Попурри, 2009.",
+    "Моррис Д. Биология поведения. Введение в этологию человека. — М.: АСТ, 2007.",
+    "Гивенс Д. Язык жестов, язык любви. — М.: Эксмо, 2007.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Morris, D. (1977). Manwatching: A Field Guide to Human Behavior. Harry N. Abrams.",
+    "Porges, S. W. (2011). The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "DePaulo, B. M., et al. (2003). Cues to deception. Psychological Bulletin, 129(1), 74–118.",
+    "Lorenz, K. (1966). On Aggression. Harcourt, Brace & World.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Navarro, J. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Morris, D. (2015). The Naked Ape: A Zoologist's Study of the Human Animal. Vintage."
+  ]
+}

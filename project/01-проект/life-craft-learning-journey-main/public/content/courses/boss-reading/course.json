@@ -1,0 +1,277 @@
+{
+  "slug": "boss-reading",
+  "description": "Курс о том, как понимать руководителя без догадок и тревоги. Мы разберём, почему поведение начальника определяется ролью сильнее, чем характером, что можно заметить в его речи и обстановке, а что остаётся проекцией. Отдельная часть — практика: как говорить, как просить, как сообщать о проблемах и что делать, если понимание не помогает.",
+  "audience": [
+    "Сотрудники, которым важно выстраивать отношения с руководителем",
+    "Те, кто недавно сменил работу и пытается понять новые правила",
+    "Руководители, которые хотят понять, как их читают подчинённые",
+    "Все, кто устал угадывать настроение начальника по выражению лица"
+  ],
+  "outcomes": [
+    "Понимать, какие ограничения накладывает на поведение роль руководителя",
+    "Отличать наблюдаемые сигналы от собственных проекций",
+    "Знать, как говорить с руководителем о проблемах и приоритетах",
+    "Уметь просить о повышении и ресурсах без манипуляции",
+    "Различать сложные ситуации: конфликт, токсичность, некомпетентность"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Роль, а не характер",
+      "summary": "Разбираем, что значит быть руководителем и почему его поведение объясняется условиями должности чаще, чем личными качествами. Учимся смотреть на роль, а не на личность.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Ограничения должности",
+          "text": "Изучаем, какие ограничения накладывает руководящая роль и как они меняют поведение человека.",
+          "chapters": [
+            {
+              "slug": "role-not-personality",
+              "title": "Почему начальник ведёт себя как начальник",
+              "minutes": 7
+            },
+            {
+              "slug": "attention-economy",
+              "title": "Экономика внимания руководителя",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Власть и её основания",
+          "text": "Разбираем, откуда берётся власть руководителя и почему она не сводится к должности.",
+          "chapters": [
+            {
+              "slug": "bases-of-power",
+              "title": "Откуда берётся власть",
+              "minutes": 5
+            },
+            {
+              "slug": "what-leader-sees",
+              "title": "Что видит руководитель",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Что можно и чего нельзя прочитать",
+      "summary": "Разбираем наблюдаемые сигналы и их пределы. Учимся отличать реальные признаки от проекций и не строить выводов на одном наблюдении.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Наблюдаемые сигналы",
+          "text": "Изучаем, что действительно видно в поведении, речи и обстановке руководителя.",
+          "chapters": [
+            {
+              "slug": "observable-signals",
+              "title": "Что действительно видно",
+              "minutes": 5
+            },
+            {
+              "slug": "speech-patterns",
+              "title": "Речь и её изменения",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Проекции и ошибки",
+          "text": "Разбираем, как тревога искажает восприятие руководителя и как это исправить.",
+          "chapters": [
+            {
+              "slug": "projection-trap",
+              "title": "Ловушка проекции",
+              "minutes": 8
+            },
+            {
+              "slug": "conflict-with-boss",
+              "title": "Конфликт с руководителем",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Как говорить и просить",
+      "summary": "Практическая неделя: как доносить информацию, как просить о ресурсах и повышении, как сообщать о проблемах и задавать вопросы о приоритетах.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Коммуникация",
+          "text": "Осваиваем практические приёмы разговора с руководителем.",
+          "chapters": [
+            {
+              "slug": "how-to-report",
+              "title": "Как сообщать о проблемах",
+              "minutes": 4
+            },
+            {
+              "slug": "asking-for-raise",
+              "title": "Как просить о повышении",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Приоритеты и границы",
+          "text": "Учимся выяснять приоритеты, договариваться о нагрузке и обозначать границы.",
+          "chapters": [
+            {
+              "slug": "clarifying-priorities",
+              "title": "Как выяснить приоритеты",
+              "minutes": 4
+            },
+            {
+              "slug": "boundaries-at-work",
+              "title": "Границы и нагрузка",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Сложные случаи",
+      "summary": "Разбираем конфликт, токсичность, некомпетентность и ситуации, где понимание не помогает. Учимся выбирать стратегию.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Когда что-то не так",
+          "text": "Сложные случаи и долгосрочная стратегия поведения.",
+          "chapters": [
+            {
+              "slug": "toxic-or-incompetent",
+              "title": "Токсичность и некомпетентность",
+              "minutes": 5
+            },
+            {
+              "slug": "long-game",
+              "title": "Долгая стратегия",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 4
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 4
+  },
+  "further": [
+    "Гоулман, Д. «Эмоциональный интеллект» — о саморегуляции и её роли в работе.",
+    "Гоффман, Э. «Представление себя другим» — о ролях и самопрезентации.",
+    "Готтман, Дж. «Семь принципов счастливого брака» — о конфликте и его стадиях.",
+    "Канеман, Д. «Думай медленно, решай быстро» — об искажениях восприятия."
+  ],
+  "sources": [
+    "Goffman, E. The Presentation of Self in Everyday Life. Doubleday, 1959.",
+    "Goffman, E. Encounters: Two Studies in the Sociology of Interaction. Bobbs-Merrill, 1961.",
+    "Mehrabian, A., Wiener, M. Decoding of Inconsistent Communications. Journal of Personality and Social Psychology, 1967.",
+    "Lapakko, D. Three Cheers for Language: A Closer Examination of a Widely Cited Study of Nonverbal Communication. Education, 1997.",
+    "Ekman, P., Friesen, W. V. Nonverbal Leakage and Clues to Deception. Psychiatry, 1969.",
+    "Ekman, P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Hall, J. A., Coats, E. J., LeBeau, L. S. Nonverbal Behavior and the Vertical Dimension of Social Relations: A Meta-Analysis. Psychological Bulletin, 2005.",
+    "Kraus, M. W., Keltner, D. Signs of Socioeconomic Status: A Thin-Slicing Approach. Psychological Science, 2009.",
+    "Todorov, A., Pakrashi, M., Oosterhof, N. N. Evaluating Faces on Trustworthiness After Minimal Time Exposure. Social Cognition, 2009.",
+    "Ambady, N., Rosenthal, R. Thin Slices of Expressive Behavior as Predictors of Interpersonal Consequences: A Meta-Analysis. Psychological Bulletin, 1992.",
+    "Fiske, S. T., Cuddy, A. J. C., Glick, P. Universal Dimensions of Social Cognition: Warmth and Competence. Trends in Cognitive Sciences, 2007.",
+    "Cuddy, A. J. C., Fiske, S. T., Glick, P. Warmth and Competence as Universal Dimensions of Social Perception. Advances in Experimental Social Psychology, 2008.",
+    "Fiske, S. T. Interpersonal Stratification: Status, Power, and Subordination. Handbook of Social Psychology, 2010.",
+    "French, J. R. P., Raven, B. The Bases of Social Power. Studies in Social Power, 1959.",
+    "Raven, B. H. The Bases of Power and the Power/Interaction Model of Interpersonal Influence. Analyses of Social Issues and Public Policy, 2008.",
+    "Emerson, R. M. Power-Dependence Relations. American Sociological Review, 1962.",
+    "Pfeffer, J. Power: Why Some People Have It and Others Don't. HarperBusiness, 2010.",
+    "Pfeffer, J. Managing with Power: Politics and Influence in Organizations. Harvard Business School Press, 1992.",
+    "Mintzberg, H. The Nature of Managerial Work. Harper & Row, 1973.",
+    "Mintzberg, H. Power In and Around Organizations. Prentice-Hall, 1983.",
+    "Kotter, J. P. Power and Influence: Beyond Formal Authority. Free Press, 1985.",
+    "Kanter, R. M. Men and Women of the Corporation. Basic Books, 1977.",
+    "Gabarro, J. J., Kotter, J. P. Managing Your Boss. Harvard Business Review, 1980.",
+    "Gabarro, J. J. The Dynamics of Taking Charge. Harvard Business School Press, 1987.",
+    "Goleman, D. Emotional Intelligence: Why It Can Matter More Than IQ. Bantam Books, 1995.",
+    "Goleman, D., Boyatzis, R., McKee, A. Primal Leadership: Realizing the Power of Emotional Intelligence. Harvard Business School Press, 2002.",
+    "Gottman, J. M. Why Marriages Succeed or Fail. Simon & Schuster, 1994.",
+    "Gottman, J. M., Levenson, R. W. The Timing of Divorce: Predicting When a Couple Will Divorce From Observed Conflict. Journal of Consulting and Clinical Psychology, 2002.",
+    "Gottman, J. M. The Marriage Clinic: A Scientifically Based Marital Therapy. W. W. Norton, 1999.",
+    "Glasl, F. Konfliktmanagement: Ein Handbuch für Führungskräfte. Haupt, 2004.",
+    "Fisher, R., Ury, W. Getting to Yes: Negotiating Agreement Without Giving In. Houghton Mifflin, 1981.",
+    "Ury, W. Getting Past No: Negotiating in Difficult Situations. Bantam Books, 1991.",
+    "Stone, D., Heen, S., Patton, B. Difficult Conversations. Viking, 1999.",
+    "Kahneman, D. Thinking, Fast and Slow. Farrar, Straus and Giroux, 2011.",
+    "Tversky, A., Kahneman, D. Judgment under Uncertainty: Heuristics and Biases. Science, 1974.",
+    "Ross, L. The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process. Advances in Experimental Social Psychology, 1977.",
+    "Jones, E. E., Harris, V. A. The Attribution of Attitudes. Journal of Experimental Social Psychology, 1967.",
+    "Kruger, J., Gilovich, T. Actions, Intentions, and Self-Assessment: The Road to Self-Enhancement Is Paved with Good Intentions. Personality and Social Psychology Bulletin, 2004.",
+    "Dunning, D., Heath, C., Suls, J. M. Flawed Self-Assessment: Implications for Health, Education, and the Workplace. Psychological Science in the Public Interest, 2004.",
+    "Cuddy, A. J. C., Kohut, M., Neffinger, J. Connect, Then Lead. Harvard Business Review, 2013.",
+    "Pfeffer, J., Sutton, R. I. The Knowing-Doing Gap. Harvard Business School Press, 2000.",
+    "Sutton, R. I. The No Asshole Rule: Building a Civilized Workplace. Business Plus, 2007.",
+    "Sutton, R. I. Good Boss, Bad Boss. Business Plus, 2010.",
+    "Hogan, R., Hogan, J., Kaiser, R. B. The Hogan Guide: Interpretation and Use of Hogan Inventories. Hogan Press, 2007.",
+    "Hogan, R., Kaiser, R. B. What We Know About Leadership. Review of General Psychology, 2005.",
+    "Kaiser, R. B., Hogan, R., Craig, S. B. Leadership and the Fate of Organizations. American Psychologist, 2008.",
+    "Schaubroeck, J., Lam, S. S. K., Peng, A. C. Cognition-Based and Affect-Based Trust as Mediators of Leader Behavior Influences. Journal of Applied Psychology, 2011.",
+    "Mayer, R. C., Davis, J. H., Schoorman, F. D. An Integrative Model of Organizational Trust. Academy of Management Review, 1995.",
+    "Dirks, K. T., Ferrin, D. L. Trust in Leadership: Meta-Analytic Findings and Implications. Journal of Applied Psychology, 2002.",
+    "Lewicki, R. J., Tomlinson, E. C., Gillespie, N. Models of Interpersonal Trust Development. Journal of Management, 2006.",
+    "Graen, G. B., Uhl-Bien, M. Relationship-Based Approach to Leadership. The Leadership Quarterly, 1995.",
+    "Liden, R. C., Sparrowe, R. T., Wayne, S. J. Leader-Member Exchange Theory. Research in Personnel and Human Resources Management, 1997.",
+    "Dansereau, F., Graen, G., Haga, W. J. A Vertical Dyad Linkage Approach to Leadership. Organizational Behavior and Human Performance, 1975.",
+    "Dienesch, R. M., Liden, R. C. Leader-Member Exchange Model of Leadership: A Critique and Further Development. Academy of Management Review, 1986.",
+    "Tyler, T. R., Blader, S. L. Cooperation in Groups: Procedural Justice, Social Identity, and Behavioral Engagement. Psychology Press, 2000.",
+    "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., Ng, K. Y. Justice at the Millennium: A Meta-Analytic Review of 25 Years of Organizational Justice Research. Journal of Applied Psychology, 2001.",
+    "Greenberg, J. Organizational Justice: Yesterday, Today, and Tomorrow. Journal of Management, 1990.",
+    "Bies, R. J., Moag, J. S. Interactional Justice: Communication Criteria of Fairness. Research on Negotiation in Organizations, 1986.",
+    "Akerlof, G. A. Labor Contracts as Partial Gift Exchange. Quarterly Journal of Economics, 1982.",
+    "Cropanzano, R., Mitchell, M. S. Social Exchange Theory: An Interdisciplinary Review. Journal of Management, 2005.",
+    "Blau, P. M. Exchange and Power in Social Life. John Wiley & Sons, 1964.",
+    "Homans, G. C. Social Behavior: Its Elementary Forms. Harcourt, Brace & World, 1961.",
+    "Gouldner, A. W. The Norm of Reciprocity: A Preliminary Statement. American Sociological Review, 1960.",
+    "Cialdini, R. B. Influence: The Psychology of Persuasion. HarperBusiness, 1984.",
+    "Cialdini, R. B., Goldstein, N. J. Social Influence: Compliance and Conformity. Annual Review of Psychology, 2004.",
+    "Milgram, S. Obedience to Authority. Harper & Row, 1974.",
+    "Asch, S. E. Studies of Independence and Conformity. Psychological Monographs, 1956.",
+    "Hofstede, G. Culture's Consequences: International Differences in Work-Related Values. Sage, 1980.",
+    "Trompenaars, F., Hampden-Turner, C. Riding the Waves of Culture. Nicholas Brealey, 1997.",
+    "Meyer, E. The Culture Map. PublicAffairs, 2014.",
+    "Schein, E. H. Organizational Culture and Leadership. Jossey-Bass, 1985.",
+    "Schein, E. H. Career Anchors: Discovering Your Real Values. Pfeiffer, 1990.",
+    "Argyris, C., Schön, D. A. Organizational Learning: A Theory of Action Perspective. Addison-Wesley, 1978.",
+    "Senge, P. M. The Fifth Discipline: The Art and Practice of the Learning Organization. Doubleday, 1990.",
+    "Edmondson, A. C. Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly, 1999.",
+    "Edmondson, A. C. The Fearless Organization. Wiley, 2018.",
+    "Weick, K. E., Sutcliffe, K. M. Managing the Unexpected. Jossey-Bass, 2001.",
+    "Vaughan, D. The Challenger Launch Decision. University of Chicago Press, 1996.",
+    "Janis, I. L. Groupthink: Psychological Studies of Policy Decisions and Fiascoes. Houghton Mifflin, 1982.",
+    "Nisbett, R. E., Ross, L. Human Inference: Strategies and Shortcomings of Social Judgment. Prentice-Hall, 1980.",
+    "Gilbert, D. T., Malone, P. S. The Correspondence Bias. Psychological Bulletin, 1995.",
+    "Gilbert, D. T., Pinel, E. C., Wilson, T. D., Blumberg, S. J., Wheatley, T. P. Immune Neglect: A Source of Durability Bias in Affective Forecasting. Journal of Personality and Social Psychology, 1998.",
+    "Ekman, P., Friesen, W. V., O'Sullivan, M. Smiles When Lying. Journal of Personality and Social Psychology, 1988.",
+    "Frank, M. G., Ekman, P., Friesen, W. V. Behavioral Markers and Recognizability of the Smile of Enjoyment. Journal of Personality and Social Psychology, 1993.",
+    "Scherer, K. R. Vocal Communication of Emotion: A Review of Research Paradigms. Speech Communication, 2003.",
+    "Bond, C. F., DePaulo, B. M. Accuracy of Deception Judgments. Personality and Social Psychology Review, 2006.",
+    "DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., Cooper, H. Cues to Deception. Psychological Bulletin, 2003.",
+    "Levine, T. R. Truth-Default Theory (TDT). Journal of Language and Social Psychology, 2014.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Barsade, S. G. The Ripple Effect: Emotional Contagion and Its Influence on Group Behavior. Administrative Science Quarterly, 2002.",
+    "Hatfield, E., Cacioppo, J. T., Rapson, R. L. Emotional Contagion. Cambridge University Press, 1994.",
+    "Sy, T., Côté, S., Saavedra, R. The Contagious Leader: Impact of the Leader's Mood on the Mood of Group Members. Journal of Applied Psychology, 2005.",
+    "Kelly, J. R., Barsade, S. G. Mood and Emotions in Small Groups and Work Teams. Organizational Behavior and Human Decision Processes, 2001.",
+    "Elfenbein, H. A. Emotion in Organizations: A Review and Theoretical Integration. Academy of Management Annals, 2007.",
+    "Rafaeli, A., Sutton, R. I. Expression of Emotion as Part of the Work Role. Academy of Management Review, 1987.",
+    "Hochschild, A. R. The Managed Heart: Commercialization of Human Feeling. University of California Press, 1983.",
+    "Grandey, A. A. Emotion Regulation in the Workplace. Journal of Occupational Health Psychology, 2000.",
+    "Ashforth, B. E., Humphrey, R. H. Emotional Labor in Service Roles: The Influence of Identity. Academy of Management Review, 1993.",
+    "Morris, J. A., Feldman, D. C. The Dimensions, Antecedents, and Consequences of Emotional Labor. Academy of Management Review, 1996.",
+    "Brotheridge, C. M., Lee, R. T. Development and Validation of the Emotional Labour Scale. Journal of Occupational and Organizational Psychology, 2003."
+  ]
+}

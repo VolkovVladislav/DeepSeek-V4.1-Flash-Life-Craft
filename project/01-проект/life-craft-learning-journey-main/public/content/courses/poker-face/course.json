@@ -1,0 +1,267 @@
+{
+  "slug": "poker-face",
+  "description": "Курс о том, как устроено управление собственным лицом: почему одни люди держат невозмутимость в любой ситуации, а других выдаёт каждая мышца. Мы разберём, что действительно поддаётся контролю, какие сигналы утекают помимо воли и почему профессиональные игроки в покер знают о собственной мимике больше, чем психологи. Отдельно — о цене постоянной маски.",
+  "audience": [
+    "Те, кому важно сохранять спокойствие в переговорах и сложных разговорах",
+    "Люди, которые замечают, что лицо выдаёт их раньше слов",
+    "Профессионалы публичных выступлений и продаж",
+    "Все, кто интересуется невербальной коммуникацией и самоконтролем"
+  ],
+  "outcomes": [
+    "Понимать, какие каналы лица контролируются сознанием, а какие нет",
+    "Знать, что именно выдаёт напряжение даже при отработанной маске",
+    "Владеть приёмами снижения напряжения без имитации спокойствия",
+    "Понимать цену постоянного контроля выражения",
+    "Различать настоящую невозмутимость и заученную гримасу"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия лица: что поддаётся контролю",
+      "summary": "Разбираем устройство мимических мышц и понимаем, почему нижняя часть лица контролируется лучше верхней. Узнаём, что говорит наука о произвольном управлении эмоциями и чего она не обещает.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Какие мышцы слушаются приказа",
+          "text": "Изучаем, почему одни мимические мышцы подходят под сознательный контроль, а другие работают сами, и что это значит для невозмутимого лица.",
+          "chapters": [
+            {
+              "slug": "voluntary-and-involuntary",
+              "title": "Произвольные и непроизвольные мышцы",
+              "minutes": 5
+            },
+            {
+              "slug": "control-zones",
+              "title": "Четыре зоны и их возможности",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Что говорит наука о контроле эмоций",
+          "text": "Разбираем эксперименты по подавлению экспрессии и их главный вывод: контроль лица не убирает эмоцию, а меняет её последствия.",
+          "chapters": [
+            {
+              "slug": "suppression-experiments",
+              "title": "Эксперимент подавления экспрессии",
+              "minutes": 5
+            },
+            {
+              "slug": "cost-of-the-mask",
+              "title": "Цена непроявленной эмоции",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Что утекает даже при маске",
+      "summary": "Вторая неделя про утечки: временные характеристики эмоции, которые нельзя спрятать, тело и голос, выдающие напряжение при внешне спокойном лице.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Скорость и длительность",
+          "text": "Разбираем, почему подлинная эмоция протекает медленнее и неравномернее поддельной, и как это выдаёт маску.",
+          "chapters": [
+            {
+              "slug": "onset-asymmetry",
+              "title": "Асимметрия нарастания",
+              "minutes": 6
+            },
+            {
+              "slug": "blank-face-tells",
+              "title": "Почему пустое лицо тоже выдаёт",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Тело и голос при маске",
+          "text": "Разбираем, как напряжение уходит в тело и голос, когда лицо занято контролем.",
+          "chapters": [
+            {
+              "slug": "leakage-hierarchy",
+              "title": "Иерархия утечки",
+              "minutes": 5
+            },
+            {
+              "slug": "voice-while-masked",
+              "title": "Голос под нагрузкой",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Не маскировать, а снижать",
+      "summary": "Разбираем физиологические и когнитивные способы реально уменьшить возбуждение: дыхание, переоценку, подготовку. Учимся достигать спокойствия, а не имитировать его.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Работа с телом",
+          "text": "Изучаем, как дыхание и мышечное расслабление влияют на состояние, и почему физиология сильнее воли.",
+          "chapters": [
+            {
+              "slug": "breathing-first",
+              "title": "Дыхание как рычаг",
+              "minutes": 5
+            },
+            {
+              "slug": "body-before-face",
+              "title": "Тело раньше лица",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Состояние и подготовка",
+          "text": "Разбираем, что делает маску хрупкой и как подготовка снимает напряжение лучше, чем усилие.",
+          "chapters": [
+            {
+              "slug": "posture-status",
+              "title": "Поза без насилия",
+              "minutes": 5
+            },
+            {
+              "slug": "preparation-scripts",
+              "title": "Подготовка вместо импровизации",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Цена маски и маска у других",
+      "summary": "Разбираем, что происходит с человеком, который годами держит лицо, и как замечать чужую маску, не принимая её за равнодушие.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Что маска делает с человеком",
+          "text": "Изучаем эмоциональный труд, его последствия и разницу между профессиональной маской и постоянной.",
+          "chapters": [
+            {
+              "slug": "emotional-labor",
+              "title": "Эмоциональный труд",
+              "minutes": 5
+            },
+            {
+              "slug": "mask-as-habit",
+              "title": "Когда маска становится лицом",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Читаем маску у других",
+          "text": "Учимся замечать чужую маску и правильно интерпретировать её, не принимая за холодность.",
+          "chapters": [
+            {
+              "slug": "recognizing-mask",
+              "title": "Как заметить чужую маску",
+              "minutes": 5
+            },
+            {
+              "slug": "why-people-mask",
+              "title": "Зачем люди прячут лицо",
+              "minutes": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 4
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 4
+  },
+  "further": [
+    "Экман, П. «Психология лжи» — классическая работа о мимике и утечке информации.",
+    "Хохшильд, А. «Управляемое сердце» — об эмоциональном труде и его цене.",
+    "Гросс, Дж. Обзоры по стратегиям регуляции эмоций.",
+    "Гоффман, Э. «Представление себя другим в повседневной жизни» — о самопрезентации."
+  ],
+  "sources": [
+    "Ekman, P., Friesen, W. V. Nonverbal Leakage and Clues to Deception. Psychiatry, 1969.",
+    "Ekman, P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Ekman, P., Friesen, W. V. Measuring Facial Movement. Environmental Psychology and Nonverbal Behavior, 1976.",
+    "Darwin, C. The Expression of the Emotions in Man and Animals. John Murray, 1872.",
+    "Duchenne de Boulogne, G.-B. Mécanisme de la physionomie humaine. 1862.",
+    "Ambadar, Z., Cohn, J. F., Reed, L. I. All Smiles are Not Created Equal. Journal of Nonverbal Behavior, 2009.",
+    "Gross, J. J. Antecedent- and Response-Focused Emotion Regulation. Journal of Personality and Social Psychology, 1998.",
+    "Gross, J. J., Levenson, R. W. Emotional Suppression: Physiology, Self-Report, and Expressive Behavior. Journal of Personality and Social Psychology, 1993.",
+    "John, O. P., Gross, J. J. Healthy and Unhealthy Emotion Regulation. Journal of Personality, 2004.",
+    "Butler, E. A., Egloff, B., Wilhelm, F. H., Smith, N. C., Erickson, E. A., Gross, J. J. The Social Consequences of Expressive Suppression. Emotion, 2003.",
+    "Scherer, K. R. Vocal Communication of Emotion: A Review of Research Paradigms. Speech Communication, 2003.",
+    "Bond, C. F., DePaulo, B. M. Accuracy of Deception Judgments. Personality and Social Psychology Review, 2006.",
+    "DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., Cooper, H. Cues to Deception. Psychological Bulletin, 2003.",
+    "Levine, T. R. Truth-Default Theory (TDT). Journal of Language and Social Psychology, 2014.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Scheflen, A. E. The Significance of Posture in Communication Systems. Psychiatry, 1964.",
+    "Hall, E. T. The Hidden Dimension. Doubleday, 1966.",
+    "Birdwhistell, R. L. Kinesics and Context. University of Pennsylvania Press, 1970.",
+    "Baumeister, R. F., Bratslavsky, E., Muraven, M., Tice, D. M. Ego Depletion: Is the Active Self a Limited Resource? Journal of Personality and Social Psychology, 1998.",
+    "Hagger, M. S., et al. A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science, 2016.",
+    "Carney, D. R., Cuddy, A. J. C., Yip, A. I. Power Posing. Psychological Science, 2010.",
+    "Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S., Weber, R. A. Assessing the Robustness of Power Posing. Psychological Science, 2015.",
+    "Matsumoto, D., Hwang, H. S. Evidence for Training the Ability to Read Microexpressions of Emotion. Motivation and Emotion, 2011.",
+    "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., Pollak, S. D. Emotional Expressions Reconsidered. Psychological Science in the Public Interest, 2019.",
+    "Killgore, W. D. S., et al. Sleep Deprivation and Recognition of Facial Expressions of Emotion. Sleep, 2017.",
+    "Vandekerckhove, M., Wang, Y. Emotion, Emotion Regulation and Sleep. AIMS Neuroscience, 2018.",
+    "Thayer, J. F., Lane, R. D. Claude Bernard and the Heart–Brain Connection. Neuroscience & Biobehavioral Reviews, 2009.",
+    "Lehrer, P., Gevirtz, R. Heart Rate Variability Biofeedback. Frontiers in Psychology, 2014.",
+    "Brooks, A. W., et al. Don't Stop Believing: Rituals Improve Performance by Decreasing Anxiety. Organizational Behavior and Human Decision Processes, 2016.",
+    "Kendon, A. Conducting Interaction. Cambridge University Press, 1990.",
+    "Goffman, E. The Presentation of Self in Everyday Life. Doubleday, 1959.",
+    "Hochschild, A. R. The Managed Heart. University of California Press, 1983.",
+    "Grandey, A. A. Emotion Regulation in the Workplace. Journal of Occupational Health Psychology, 2000.",
+    "Srivastava, S., Tamir, M., McGonigal, K. M., John, O. P., Gross, J. J. The Social Costs of Emotional Suppression. Emotion, 2009.",
+    "Fridlund, A. J. Human Facial Expression: An Evolutionary View. Academic Press, 1994.",
+    "Russell, J. A. Is There Universal Recognition of Emotion From Facial Expression? Psychological Bulletin, 1994.",
+    "Keltner, D., Ekman, P., Gonzaga, G. C., Beer, J. Facial Expression of Emotion. Handbook of Affective Sciences, 2003.",
+    "Levenson, R. W., Ekman, P., Friesen, W. V. Voluntary Facial Action Generates Emotion-Specific Autonomic Nervous System Activity. Psychophysiology, 1990.",
+    "Adelmann, P. K., Zajonc, R. B. Facial Efference and the Experience of Emotion. Annual Review of Psychology, 1989.",
+    "Dimberg, U., Thunberg, M., Elmehed, K. Unconscious Facial Reactions to Emotional Facial Expressions. Psychological Science, 2000.",
+    "Hess, U., Blairy, S. Facial Mimicry and Emotional Contagion to Dynamic Emotional Facial Expressions. International Journal of Psychophysiology, 2001.",
+    "Chartrand, T. L., Bargh, J. A. The Chameleon Effect. Journal of Personality and Social Psychology, 1999.",
+    "Ekman, P., Friesen, W. V., O'Sullivan, M. Smiles When Lying. Journal of Personality and Social Psychology, 1988.",
+    "Frank, M. G., Ekman, P., Friesen, W. V. Behavioral Markers and Recognizability of the Smile of Enjoyment. Journal of Personality and Social Psychology, 1993.",
+    "Morris, D. Manwatching: A Field Guide to Human Behavior. Harry N. Abrams, 1977.",
+    "Navarro, J., Karlins, M. What Every BODY Is Saying. William Morrow, 2008.",
+    "Snyder, M. Self-Monitoring of Expressive Behavior. Journal of Personality and Social Psychology, 1974.",
+    "Gangestad, S. W., Snyder, M. Self-Monitoring: Appraisal and Reappraisal. Psychological Bulletin, 2000.",
+    "Leary, M. R., Kowalski, R. M. Impression Management: A Literature Review and Two-Component Model. Psychological Bulletin, 1990.",
+    "Schlenker, B. R. Impression Management. Brooks/Cole, 1980.",
+    "Tracy, J. L., Robins, R. W. The Nonverbal Expression of Pride. Journal of Personality and Social Psychology, 2008.",
+    "Elfenbein, H. A., Ambady, N. On the Universality and Cultural Specificity of Emotion Recognition: A Meta-Analysis. Psychological Bulletin, 2002.",
+    "Jack, R. E., Garrod, O. G. B., Yu, H., Caldara, R., Schyns, P. G. Facial Expressions of Emotion Are Not Culturally Universal. PNAS, 2012.",
+    "Willis, J., Todorov, A. First Impressions: Making Up Your Mind After a 100-Ms Exposure to a Face. Psychological Science, 2006.",
+    "Todorov, A., Pakrashi, M., Oosterhof, N. N. Evaluating Faces on Trustworthiness After Minimal Time Exposure. Social Cognition, 2009.",
+    "Oosterhof, N. N., Todorov, A. The Functional Basis of Face Evaluation. PNAS, 2008.",
+    "Ambady, N., Rosenthal, R. Thin Slices of Expressive Behavior as Predictors of Interpersonal Consequences: A Meta-Analysis. Psychological Bulletin, 1992.",
+    "Troy, A. S., Shallcross, A. J., Mauss, I. B. A Person-by-Situation Approach to Emotion Regulation. Psychological Science, 2013.",
+    "Aldao, A., Nolen-Hoeksema, S., Schweizer, S. Emotion-Regulation Strategies Across Psychopathology: A Meta-Analytic Review. Clinical Psychology Review, 2010.",
+    "Côté, S., Gyurak, A., Levenson, R. W. The Ability to Regulate Emotion Is Associated with Greater Well-Being. Emotion, 2010.",
+    "Richards, J. M., Gross, J. J. Emotion Regulation and Memory: The Cognitive Costs of Keeping One's Cool. Journal of Personality and Social Psychology, 2000.",
+    "Inzlicht, M., Schmeichel, B. J., Macrae, C. N. Why Self-Control Seems (But May Not Be) Limited. Trends in Cognitive Sciences, 2014.",
+    "Duckworth, A. L., Gendler, T. S., Gross, J. J. Situational Strategies for Self-Control. Perspectives on Psychological Science, 2016.",
+    "Duckworth, A. L., Milkman, K. L., Laibson, D. Beyond Willpower. Psychological Science in the Public Interest, 2018.",
+    "Hofmann, W., Friese, M., Strack, F. Impulse and Self-Control From a Dual-Systems Perspective. Perspectives on Psychological Science, 2009.",
+    "Hall, J. A., Coats, E. J., LeBeau, L. S. Nonverbal Behavior and the Vertical Dimension of Social Relations: A Meta-Analysis. Psychological Bulletin, 2005.",
+    "Kraus, M. W., Keltner, D. Signs of Socioeconomic Status: A Thin-Slicing Approach. Psychological Science, 2009.",
+    "Shariff, A. F., Tracy, J. L. Knowing Who's Boss: Implicit Perceptions of Status From the Nonverbal Expression of Pride. Emotion, 2009.",
+    "Mehrabian, A. Nonverbal Communication. Aldine-Atherton, 1972.",
+    "Lapakko, D. Three Cheers for Language: A Closer Examination of a Widely Cited Study of Nonverbal Communication. Education, 1997.",
+    "Riggio, R. E. Nonverbal Skills and Abilities. Handbook of Nonverbal Communication, 2006.",
+    "Nowicki, S., Duke, M. P. Individual Differences in the Nonverbal Communication of Affect. Journal of Nonverbal Behavior, 1994.",
+    "Hall, J. A., Andrzejewski, S. A., Yopchick, J. E. Psychosocial Correlates of Interpersonal Sensitivity: A Meta-Analysis. Journal of Nonverbal Behavior, 2009.",
+    "Matsumoto, D., LeRoux, J., Wilson-Cohn, C. A New Test to Measure Emotion Recognition Ability. Journal of Nonverbal Behavior, 2000."
+  ]
+}

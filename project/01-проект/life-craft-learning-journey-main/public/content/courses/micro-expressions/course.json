@@ -1,0 +1,265 @@
+{
+  "slug": "micro-expressions",
+  "description": "Человеческое лицо способно передать эмоцию всего за 1/25 секунды, невольно выдавая истинные чувства через микровыражения. Этот курс погружает в науку о мимике, от классических исследований Пола Экмана до современных дебатов о природе эмоций Лизы Фельдман Барретт. Вы узнаете, как работает анатомия лица, почему нас так легко обмануть и как научиться замечать то, что скрыто от большинства.",
+  "audience": [
+    "Люди, интересующиеся психологией, нейробиологией и природой человеческого поведения",
+    "Специалисты в сфере коммуникаций, управления и переговоров",
+    "Все, кто хочет глубже понимать окружающих, развить эмпатию и критическое мышление"
+  ],
+  "outcomes": [
+    "Понимать биологические и эволюционные механизмы возникновения микровыражений",
+    "Знать анатомические маркеры основных эмоций (радость, грусть, гнев, отвращение, страх, удивление, презрение)",
+    "Ориентироваться в современных научных спорах: от теории универсальности до конструктивизма",
+    "Видеть ограничения «чтения по лицам» и не путать волнение или стресс с ложью",
+    "Понимать разницу между искренними и социальными проявлениями эмоций"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия эмоций и рождение микровыражений",
+      "summary": "На первой неделе мы разберем эволюционные корни нашей мимики, узнаем, как наука начала изучать лицо, и погрузимся в физиологию непроизвольных мышечных сокращений.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. От Дарвина до Экмана: Как наука научилась читать лица",
+          "text": "История исследований мимики: от первых гипотез эволюционной биологии до масштабных кросс-культурных экспериментов.",
+          "chapters": [
+            {
+              "slug": "evolution-of-the-face",
+              "title": "Глава 1. Эволюция лица. Зачем нам мимика?",
+              "minutes": 7
+            },
+            {
+              "slug": "universal-emotions-ekman",
+              "title": "Глава 2. Универсальность эмоций: племя форе и Пол Экман",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Что такое микровыражения на самом деле?",
+          "text": "Физиология и механика процессов, которые происходят на нашем лице за доли секунды, помимо нашей воли.",
+          "chapters": [
+            {
+              "slug": "fraction-of-a-second-mechanics",
+              "title": "Глава 3. Доля секунды: механика и нейробиология микровыражений",
+              "minutes": 7
+            },
+            {
+              "slug": "seven-basic-emotions",
+              "title": "Глава 4. Семь базовых эмоций на лице",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Детализация эмоций: читаем между строк",
+      "summary": "Вы погрузитесь в тонкости анатомических маркеров. Мы разберем, как отличать похожие эмоции и как распознавать искренность.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Гнев, страх и отвращение: сигналы угрозы и защиты",
+          "text": "Анализ самых ярких защитных эмоций, их биологического смысла и мышечных проявлений.",
+          "chapters": [
+            {
+              "slug": "anatomy-of-anger-and-disgust",
+              "title": "Глава 5. Анатомия гнева и отвращения",
+              "minutes": 8
+            },
+            {
+              "slug": "disgust-anatomy",
+              "title": "Глава 6. Отвращение: эмоция, которую нельзя подделать",
+              "minutes": 6
+            },
+            {
+              "slug": "micro-expression-training",
+              "title": "Глава 7. Можно ли натренировать взгляд: тренажёр METT",
+              "minutes": 5
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Радость, грусть и презрение: социальные маркеры",
+          "text": "Изучение эмоций, которые чаще всего подделывают в обществе, и единственной асимметричной эмоции.",
+          "chapters": [
+            {
+              "slug": "fear-and-surprise",
+              "title": "Глава 6. Страх и удивление: как их не перепутать",
+              "minutes": 7
+            },
+            {
+              "slug": "duchenne-smile",
+              "title": "Глава 7. Искренняя улыбка Дюшена и фальшивая радость",
+              "minutes": 7
+            },
+            {
+              "slug": "sadness-and-contempt",
+              "title": "Глава 8. Грусть и презрение: самые тихие микровыражения",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Научные споры и границы применимости",
+      "summary": "На третьей неделе мы снимем розовые очки: разберем критику классической теории эмоций и мифы о детекции лжи по лицу.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Великий спор: универсальны ли эмоции?",
+          "text": "Как современные исследования нейробиологов бросают вызов теории Экмана и меняют взгляд на природу эмоций.",
+          "chapters": [
+            {
+              "slug": "constructed-emotion-barrett",
+              "title": "Глава 9. Критика Экмана: конструктивистская теория",
+              "minutes": 8
+            },
+            {
+              "slug": "context-is-everything",
+              "title": "Глава 10. Контекст решает всё: почему лицо — это не книга",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Ложь, правда и полиграф на лице",
+          "text": "Развенчание мифов о том, что микровыражения — это стопроцентный детектор лжи, и анализ того, что они показывают на самом деле.",
+          "chapters": [
+            {
+              "slug": "myth-of-lie-detection",
+              "title": "Глава 11. Выдают ли микровыражения ложь?",
+              "minutes": 7
+            },
+            {
+              "slug": "othello-and-brokaw-errors",
+              "title": "Глава 12. Ошибки Отелло и Брокау",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Практическое восприятие и развитие эмпатии",
+      "summary": "Заключительная неделя посвящена тому, как наш мозг обрабатывает лица, как технологии меняют коммуникацию и как применять знания с этической точки зрения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Внимание и восприятие: как мозг обрабатывает лица",
+          "text": "Понимание механизмов распознавания лиц мозгом и разница между интуитивным и аналитическим восприятием.",
+          "chapters": [
+            {
+              "slug": "face-blindness-and-superrecognizers",
+              "title": "Глава 13. Лицевая слепота и суперраспознаватели",
+              "minutes": 8
+            },
+            {
+              "slug": "intuition-vs-observation",
+              "title": "Глава 14. Интуиция или насмотренность?",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Микровыражения в реальной жизни",
+          "text": "Влияние цифровой эпохи на наше восприятие мимики и этические основы использования этих знаний.",
+          "chapters": [
+            {
+              "slug": "digital-era-and-masks",
+              "title": "Глава 15. Мимика в эпоху цифровых технологий и масок",
+              "minutes": 7
+            },
+            {
+              "slug": "ethical-empathy",
+              "title": "Глава 16. Этичная эмпатия: как использовать знания во благо",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Итоговое заключение",
+      "summary": "Подведение итогов курса, интеграция полученных знаний и финальные размышления о человеческом общении.",
+      "hours": "2–3 часа",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Книга: Пол Экман — «Психология эмоций. Я знаю, что ты чувствуешь» (2003)",
+    "Книга: Лиза Фельдман Барретт — «Как рождаются эмоции» (2017)",
+    "Книга: Десмонд Моррис — «Наблюдая за человеком» (1977)",
+    "Книга: Малкольм Гладуэлл — «Озарение. Сила мгновенных решений» (2005)"
+  ],
+  "sources": [
+    "Дарвин Ч. Выражение эмоций у человека и животных. — 1872.",
+    "Экман П. Психология лжи. Обмани меня, если сможешь. — Питер, 2010.",
+    "Фельдман Барретт Л. Как рождаются эмоции. — Манн, Иванов и Фербер, 2018.",
+    "Ekman, P., & Friesen, W. V. (1978). Facial Action Coding System: A Technique for the Measurement of Facial Movement. Consulting Psychologists Press.",
+    "Gottman, J. M., & Levenson, R. W. (1992). Marital processes predictive of later dissolution: behavior, physiology, and health. Journal of Personality and Social Psychology.",
+    "Gendron, M., Roberson, D., van der Vyver, J. M., & Barrett, L. F. (2014). Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture. Emotion.",
+    "Darwin, C. (1872). The Expression of the Emotions in Man and Animals. London: John Murray.",
+    "Duchenne de Boulogne, G.-B. (1862). Mécanisme de la physionomie humaine, ou Analyse électro-physiologique de l'expression des passions. Paris: Ve Jules Renouard.",
+    "Susskind, J. M., Lee, D. H., Cusi, A., Feiman, R., Grabski, W., & Anderson, A. K. (2008). Expressing fear enhances sensory acquisition. Nature Neuroscience, 11(7), 843-850.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Ekman, P., & Friesen, W. V. (1971). Constants across cultures in the face and emotion. Journal of Personality and Social Psychology.",
+    "Ekman, P., & Rosenberg, E. L. (Eds.). (1997). What the Face Reveals: Basic and Applied Studies of Spontaneous Expression Using the Facial Action Coding System (FACS).",
+    "Russell, J. A. (1994). Is there universal recognition of emotion from facial expression? A review of the cross-cultural studies. Psychological Bulletin.",
+    "Matsumoto, D., & Hwang, H. C. (2011). Evidence for a neurological origin of facial expressions of emotion.",
+    "Rinn, W. E. (1984). The neuropsychology of facial expression: A review of the neurological and psychological mechanisms for producing facial expressions.",
+    "Gazzaniga, M. S., Ivry, R. B., & Mangun, G. R. (2014). Cognitive Neuroscience: The Biology of the Mind.",
+    "Matsumoto, D., Hwang, H. C., & Frank, M. G. (2015). APA Handbook of Nonverbal Communication. American Psychological Association.",
+    "Hjortsjö, C.-H. (1969). Man's face and mimic language. Studentlitteratur.",
+    "Darwin, C. The Expression of the Emotions in Man and Animals.",
+    "Rozin, P., Haidt, J., & McCauley, C. R. Disgust. Handbook of Emotions.",
+    "Ekman, P. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life.",
+    "Matsumoto, D., & Hwang, H. C. (2011). Reading facial expressions of emotion. American Psychological Association.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Duchenne, G. B. (1990). The Mechanism of Human Facial Expression (R. A. Cuthbertson, Trans.). Cambridge University Press.",
+    "Hochschild, A. R. (2012). The Managed Heart: Commercialization of Human Feeling. University of California Press.",
+    "Neal, D. T., & Chartrand, T. L. (2011). Embodied Emotion Perception: Amplifying and Dampening Facial Feedback Modulates Emotion Perception Accuracy. Social Psychological and Personality Science, 2(6), 673-678.",
+    "Экман, П. (2010). Психология эмоций. Я знаю, что ты чувствуешь. Питер.",
+    "Готтман, Дж., и Силвер, Н. (2020). Семь принципов счастливого брака, или Эмоциональный интеллект в любви. Эксмо.",
+    "Дарвин, Ч. (2014). О выражении эмоций у человека и животных. Питер.",
+    "Ekman, P., & Friesen, W. V. (2003). Unmasking the Face: A Guide to Recognizing Emotions from Facial Clues. Malor Books.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Jack, R. E., Blais, C., Scheepers, C., Schyns, P. G., & Caldara, R. (2009). Cultural confusions show that facial expressions are not universal. Current Biology, 19(18), 1543-1548.",
+    "Hillel Aviezer, Yaacov Trope, Alexander Todorov. Body Cues, Not Facial Expressions, Discriminate Between Intense Positive and Negative Emotions (Science, 2012)",
+    "Alan J. Fridlund. Human Facial Expression: An Evolutionary View (Academic Press, 1994)",
+    "Thomas Gilovich, Kenneth Savitsky, Victoria Husted Medvec. The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States (Journal of Personality and Social Psychology, 1998)",
+    "Лев Кулешов. Искусство кино (Теакинопечать, 1929)",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review, 10(3), 214-234.",
+    "Hartwig, M., & Bond, C. F. (2011). Why do lie-catchers fail? A lens model meta-analysis of human lie judgments. Psychological Bulletin, 137(4), 643-659.",
+    "Garrido, E., Masip, J., & Herrero, C. (2004). Police Officers' Credibility Judgments: Accuracy and Estimated Ability. International Journal of Psychology.",
+    "Innocence Project. (2020). DNA Exonerations in the United States. False Confessions & Recording Of Custodial Interrogations.",
+    "Oliver Sacks. \"The Mind’s Eye\" (Оливер Сакс. «Глаз разума»).",
+    "Richard Russell, Brad Duchaine, Ken Nakayama. \"Super-recognizers: People with extraordinary face recognition ability\" (Psychonomic Bulletin & Review, 2009).",
+    "Nancy Kanwisher. \"Functional specificity in the human brain: A window into the functional architecture of the mind\" (PNAS, 2010).",
+    "Simon Baron-Cohen. \"Mindblindness: An Essay on Autism and Theory of Mind\" (Саймон Барон-Коэн. «Слепота ума»).",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Reber, A. S. (1993). Implicit Learning and Tacit Knowledge: An Essay on the Cognitive Unconscious. Oxford University Press.",
+    "Klein, G. (1998). Sources of Power: How People Make Decisions. MIT Press.",
+    "LeDoux, J. (1996). The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon & Schuster.",
+    "Jeremy N. Bailenson. Nonverbal Overload: A Theoretical Argument for the Causes of Zoom Fatigue. Technology, Mind, and Behavior, 2021.",
+    "Lisa Feldman Barrett, Ralph Adolphs, et al. Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. Psychological Science in the Public Interest, 2019.",
+    "Kate Crawford. Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence. Yale University Press, 2021.",
+    "Masahiro Mori. The Uncanny Valley. IEEE Robotics & Automation Magazine, 2012 (translated from the 1970 original).",
+    "Экман П. Психология эмоций. Я знаю, что ты чувствуешь. — СПб.: Питер, 2010.",
+    "Гоулман Д. Эмоциональный интеллект. Почему он может значить больше, чем IQ. — М.: Манн, Иванов и Фербер, 2013.",
+    "Роджерс К. Р. Взгляд на психотерапию. Становление человека. — М.: Прогресс, 1994.",
+    "Розенберг М. Ненасильственное общение. Язык жизни. — М.: София, 2018."
+  ]
+}

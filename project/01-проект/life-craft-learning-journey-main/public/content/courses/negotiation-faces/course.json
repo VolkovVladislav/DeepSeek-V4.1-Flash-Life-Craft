@@ -1,0 +1,245 @@
+{
+  "slug": "negotiation-faces",
+  "description": "Курс о том, как распознать неочевидные поведенческие, лингвистические и физиологические сигналы, указывающие на готовность оппонента к компромиссу. Мы оставляем в стороне мифы поп-психологии и опираемся на когнитивистику, чтобы понять, что происходит с человеком в момент внутреннего согласия.",
+  "audience": [
+    "Переговорщики, менеджеры по продажам и закупкам",
+    "Юристы, медиаторы и специалисты по разрешению конфликтов",
+    "Все, кто хочет понимать реальные, научно обоснованные механизмы человеческого поведения"
+  ],
+  "outcomes": [
+    "Умение отличать научно доказанные признаки когнитивной нагрузки от мифов языка тела",
+    "Навык определения базовой линии поведения и калибровки отклонений от нее",
+    "Способность анализировать лингвистические изменения (хеджирование, смена местоимений) в речи оппонента",
+    "Понимание того, как выстраивать кластеры поведенческих признаков для прогнозирования уступки"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. От поп-психологии к науке: как на самом деле работает анализ поведения",
+      "summary": "Вы узнаете, почему старые книги по языку тела не работают на практике, что такое базовая линия поведения и как когнитивная перегрузка заставляет оппонента выдавать свои истинные намерения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Разрушение мифов о человеке-рентгене",
+          "text": "Разбираем главные заблуждения о невербалике и учимся смотреть на поведение как на систему отклонений от нормы.",
+          "chapters": [
+            {
+              "slug": "myth-of-body-language",
+              "title": "Смерть «словаря жестов»",
+              "minutes": 9
+            },
+            {
+              "slug": "baseline-and-context",
+              "title": "Базовая линия: точка отсчета",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Когнитивная перегрузка: мозг, который сдается",
+          "text": "Изучаем концепцию когнитивной нагрузки и понимаем, почему невозможно контролировать все свои реакции одновременно.",
+          "chapters": [
+            {
+              "slug": "cognitive-load-in-negotiations",
+              "title": "Система 1 и Система 2 за столом переговоров",
+              "minutes": 7
+            },
+            {
+              "slug": "leakage-of-doubt",
+              "title": "Утечка сомнения",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо и тело: микродинамика уступки",
+      "summary": "Вы поймете, как трактовать изменения в мимике и позе, опираясь на современные исследования поведенческой экологии, и научитесь видеть разницу между защитой и готовностью открыться.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Лицевые сигналы: больше, чем просто эмоции",
+          "text": "Разбираем, почему лицо — это инструмент социального влияния, а не просто экран для трансляции эмоций.",
+          "chapters": [
+            {
+              "slug": "microexpressions-and-limits",
+              "title": "Микровыражения: реальность и ограничения",
+              "minutes": 8
+            },
+            {
+              "slug": "eyes-and-gaze-shifts",
+              "title": "Анатомия взгляда",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Поза и жестикуляция в динамике",
+          "text": "Как напряжение в теле сменяется расслаблением, и какие физические маркеры предвещают скорую уступку.",
+          "chapters": [
+            {
+              "slug": "freeze-flight-fight-table",
+              "title": "Замри, беги, сражайся в переговорной",
+              "minutes": 7
+            },
+            {
+              "slug": "shift-to-relaxation",
+              "title": "Сдвиг к расслаблению: физика компромисса",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Слова и голос: как звучит готовность договориться",
+      "summary": "Вы научитесь анализировать лингвистические сдвиги, изменения в использовании местоимений и интонациях, которые выдают внутреннее смягчение позиции оппонента.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Анатомия неуверенности в речи",
+          "text": "Изучаем, как категоричные требования обрастают оговорками и как меняется паралингвистика при подготовке к компромиссу.",
+          "chapters": [
+            {
+              "slug": "linguistic-hedging",
+              "title": "Хеджирование: от «никогда» к «возможно»",
+              "minutes": 7
+            },
+            {
+              "slug": "vocal-shifts-and-pauses",
+              "title": "Голос и тишина",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Смена фокуса и местоимений",
+          "text": "Как лексикон выдает переход от конфронтации к поиску совместного решения.",
+          "chapters": [
+            {
+              "slug": "pronoun-shift-i-to-we",
+              "title": "Местоимения сотрудничества",
+              "minutes": 7
+            },
+            {
+              "slug": "questions-and-reframing",
+              "title": "Когда они начинают задавать правильные вопросы",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Психология согласия и ограничения метода",
+      "summary": "Синтез всех знаний: вы поймете, как эмоции, время и когнитивное истощение подводят человека к уступке, а также осознаете пределы поведенческого анализа.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Эмоциональный сдвиг и истощение эго",
+          "text": "Исследуем, как усталость от принятия решений и смена эмоций создают окно возможностей для сделки.",
+          "chapters": [
+            {
+              "slug": "anger-to-acceptance",
+              "title": "От гнева к принятию",
+              "minutes": 7
+            },
+            {
+              "slug": "ego-depletion-and-timing",
+              "title": "Усталость от решений и время уступки",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Критические ограничения и финальный синтез",
+          "text": "Собираем все поведенческие пазлы воедино и учимся избегать ловушек собственного восприятия.",
+          "chapters": [
+            {
+              "slug": "cross-cultural-differences",
+              "title": "Культурный контекст уступки",
+              "minutes": 7
+            },
+            {
+              "slug": "confirmation-bias-and-synthesis",
+              "title": "Правило кластеров и иллюзия прозрачности",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Книга — Крис Восс. «Никаких компромиссов. Беспроигрышные переговоры с экстремально высокими ставками», 2016",
+    "Книга — Даниэль Канеман. «Думай медленно... решай быстро», 2011",
+    "Книга — Джо Наварро. «Я вижу, о чем вы думаете», 2008"
+  ],
+  "sources": [
+    "Vrij, Aldert. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Ekman, Paul. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books, 2003.",
+    "Fridlund, Alan J. Human Facial Expression: An Evolutionary View. Academic Press, 1994.",
+    "Pennebaker, James W. The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press, 2011.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Wiseman, R., Watt, C., Ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE, 7(7).",
+    "Navarro J., Karlins M. What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins, 2008.",
+    "Vrij A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Ekman P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Morris D. Manwatching: A Field Guide to Human Behavior. Harry N. Abrams, 1977.",
+    "Даниэль Канеман. «Думай медленно... решай быстро» (Thinking, Fast and Slow).",
+    "Олдерт Фрай. «Детекция лжи и обмана» (Detecting Lies and Deceit: Pitfalls and Opportunities).",
+    "Vrij, A., Fisher, R. P., Mann, S., & Leal, S. (2006). A cognitive load approach to lie detection. Journal of Investigative Psychology and Offender Profiling.",
+    "Navarro, J. (2008). What Every BODY is Saying (исследования замирания в контексте лимбических реакций и перегрузки).",
+    "Ekman, P., & Friesen, W. V. (1969). Nonverbal Leakage and Clues to Deception. Psychiatry, 32(1), 88–106.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Fridlund, A. J. (1994). Human Facial Expression: An Evolutionary View. Academic Press.",
+    "Vrij, A., Fisher, R. P., & Blank, H. (2017). A cognitive approach to lie detection: A meta-analysis. Legal and Criminological Psychology, 22(1), 1-21.",
+    "Ekman, P., & Friesen, W. V. (1978). Facial Action Coding System: A Technique for the Measurement of Facial Movement. Consulting Psychologists Press.",
+    "Russell, J. A., & Fernández-Dols, J. M. (Eds.). (1997). The Psychology of Facial Expression. Cambridge University Press.",
+    "Rinn, W. E. (1984). The neuropsychology of facial expression: A review of the neurological and psychological mechanisms for producing facial expressions. Psychological Bulletin, 95(1), 52-77.",
+    "Kajimura, S., & Nomura, M. (2016). When we cannot speak: Eye contact disrupts resources available to cognitive control processes during verb generation. Cognition.",
+    "Hess, E. H. (1965). Attitude and Pupil Size. Scientific American.",
+    "Porges, S. W. (2011). The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company.",
+    "Givens, D. B. (2005). Love Signals: A Practical Field Guide to the Body Language of Courtship. St. Martin's Press. (Используется материал из The Nonverbal Dictionary того же автора).",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Lakoff, G. (1973). Hedges: A Study in Meaning Criteria and the Logic of Fuzzy Concepts. Journal of Philosophical Logic.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press.",
+    "Brown, P., & Levinson, S. C. (1987). Politeness: Some universals in language usage. Cambridge University Press.",
+    "Voss, C., & Raz, T. (2016). Never Split the Difference: Negotiating As If Your Life Depended On It. Harper Business.",
+    "Scherer, K. R. (2003). Vocal communication of emotion: A review of research paradigms. Speech Communication.",
+    "Vlemincx, E., Van Diest, I., & Van den Bergh, O. (2016). A sigh of relief or a sigh to relieve: The psychological and physiological relief effect of deep breaths. Physiology & Behavior.",
+    "Tausczik, Y. R., & Pennebaker, J. W. (2010). The psychological meaning of words: LIWC and computerized text analysis methods. Journal of Language and Social Psychology.",
+    "Malhotra, D., & Bazerman, M. H. (2007). Negotiation Genius: How to Overcome Obstacles and Achieve Brilliant Results at the Bargaining Table and Beyond. Bantam Books.",
+    "Chris Voss, Tahl Raz. Never Split the Difference: Negotiating As If Your Life Depended On It (Harper Business, 2016).",
+    "Roger Fisher, William Ury, Bruce Patton. Getting to Yes: Negotiating Agreement Without Giving In (Penguin Books, 2011).",
+    "Deepak Malhotra, Max Bazerman. Negotiation Genius: How to Overcome Obstacles and Achieve Brilliant Results at the Bargaining Table and Beyond (Bantam Books, 2008).",
+    "Erving Goffman. Interaction Ritual: Essays on Face-to-Face Behavior (Aldine Transaction, 1967).",
+    "Кюблер-Росс Э. О смерти и умирании. — М.: София, 2001.",
+    "Юри У. Преодолевая нет, или Переговоры с трудными людьми. — М.: Альпина Паблишер, 2012.",
+    "Восс К., Раз Т. Никаких компромиссов. Беспроигрышные переговоры с экстремально высокими ставками. — М.: Альпина Паблишер, 2018.",
+    "Ting-Toomey S. Communicating Across Cultures. — The Guilford Press, 1999.",
+    "Скиннер Б. Ф. О поведении вещей. — М.: Изд-во МГУ, 2003.",
+    "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource? Journal of Personality and Social Psychology.",
+    "Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences.",
+    "Inzlicht, M., & Schmeichel, B. J. (2012). What is ego depletion? Toward a mechanistic revision of the resource model of self-control. Perspectives on Psychological Science.",
+    "Hagger, M. S., Chatzisarantis, N. L., et al. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business. PublicAffairs.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Lewis, R. D. (2006). When Cultures Collide: Leading Across Cultures. Nicholas Brealey International.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States. Journal of Personality and Social Psychology."
+  ]
+}

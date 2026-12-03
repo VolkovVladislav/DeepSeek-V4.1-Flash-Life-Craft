@@ -1,0 +1,30 @@
+{
+  "minimum": 4,
+  "maximum": 7,
+  "targets": {
+    "body-distance": 4,
+    "child-signals": 4,
+    "couple-code": 4,
+    "crowd-reading": 4,
+    "cultural-gestures": 4,
+    "emotional-iq": 4,
+    "eyes-talk": 4,
+    "feet-truth": 4,
+    "first-7-seconds": 4,
+    "hands-tell": 4,
+    "hidden-motives": 4,
+    "interview-reading": 4,
+    "lie-detector": 4,
+    "manipulation-radar": 4,
+    "micro-expressions": 4,
+    "mirror-effect": 4,
+    "negotiation-faces": 4,
+    "pause-power": 4,
+    "power-poses": 4,
+    "read-people": 5,
+    "smile-types": 4,
+    "stress-signals": 4,
+    "text-tells": 4,
+    "voice-tone": 4
+  }
+}

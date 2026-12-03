@@ -1,0 +1,224 @@
+{
+  "slug": "questions-reveal",
+  "description": "Курс о том, как формулировка вопроса меняет ответ и почему одну реплику нельзя принимать за характер. Разберём открытые и закрытые вопросы, скрытые предпосылки, выбор, память, шутку и право не отвечать — без обещания «просветить человека насквозь».",
+  "audience": [
+    "Тем, кто по короткому ответу делает далеко идущие выводы",
+    "Тем, кто берёт интервью, ведёт встречи или семейные разговоры",
+    "Тем, кому важно отличить сказанное от додуманного",
+    "Читателям, которым надоели приёмы «вопросов, раскрывающих личность»"
+  ],
+  "outcomes": [
+    "Различать вопрос, который оставляет выбор слов, и вопрос, который его уже сделал",
+    "Замечать скрытую предпосылку и два запроса в одной фразе",
+    "Отделять цену выбора от громких деклараций о ценностях",
+    "Не принимать заминку, шутку и «не помню» за диагноз характера",
+    "Оставлять человеку право не отвечать и не достраивать отказ догадкой"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Форма вопроса",
+      "summary": "Вопрос уже содержит рамку: какие ответы допустимы и кто выбирает слова. Посмотрим, чем открытый вопрос отличается от закрытого и как одна фраза прячет два разных запроса.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Какую дверь открыли",
+          "text": "Тип вопроса задаёт тип ответа.",
+          "chapters": [
+            {
+              "slug": "bilet",
+              "title": "Билет в один конец",
+              "minutes": 4
+            },
+            {
+              "slug": "predposylka",
+              "title": "Ответ, который уже подсказан",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Один вопрос за раз",
+          "text": "Две просьбы в одной фразе и одно неясное слово.",
+          "chapters": [
+            {
+              "slug": "odin-vopros",
+              "title": "Чья очередь отвечать",
+              "minutes": 4
+            },
+            {
+              "slug": "odno-slovo",
+              "title": "Одно слово в полях",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Что человек выбирает",
+      "summary": "Ценности видны не в громких словах, а в цене отказа и в том, что человек готов вспомнить. Разберём выбор, память о прошлом решении и пределы личной ответственности.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Цена и память",
+          "text": "Два блага и то, что было известно тогда.",
+          "chapters": [
+            {
+              "slug": "dva-blaga",
+              "title": "Два блага и цена отказа",
+              "minutes": 4
+            },
+            {
+              "slug": "togda-i-seychas",
+              "title": "Что он знал тогда",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Воображение и итог",
+          "text": "Одно изменённое условие, гордость и сожаление.",
+          "chapters": [
+            {
+              "slug": "esli-izmenit",
+              "title": "Если изменить одно условие",
+              "minutes": 4
+            },
+            {
+              "slug": "gordost",
+              "title": "Гордость, сожаление и чужая доля",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Как звучит ответ",
+      "summary": "Заминка, шутка и уход в сторону легко принять за характер. Посмотрим, что в ответе является содержанием, а что — границей разговора.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Неожиданность и шутка",
+          "text": "Пауза и смех не равны признанию.",
+          "chapters": [
+            {
+              "slug": "zaminka",
+              "title": "Заминка после неожиданного вопроса",
+              "minutes": 4
+            },
+            {
+              "slug": "shutka",
+              "title": "Что в шутке сказано всерьёз",
+              "minutes": 4
+            },
+            {
+              "slug": "ne-portret",
+              "title": "Одна реплика — ещё не характер",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Память и отказ",
+          "text": "Детали, «не помню» и право промолчать.",
+          "chapters": [
+            {
+              "slug": "ne-pomnyu",
+              "title": "Детали, чувство и «не помню»",
+              "minutes": 4
+            },
+            {
+              "slug": "ryadom",
+              "title": "Ответ на соседний вопрос",
+              "minutes": 4
+            },
+            {
+              "slug": "dlya-dela",
+              "title": "Когда вопрос нужен для дела",
+              "minutes": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Норберт Шварц — работы о том, как формулировка вопроса меняет самоотчёт",
+    "Говард Шуман и Стэнли Прессер, «Questions and Answers in Attitude Surveys»",
+    "Дебора Таннен, «Ты просто меня не понимаешь»",
+    "Эрвин Гоффман, «Представление себя другим в повседневной жизни»"
+  ],
+  "sources": [
+    "Schwarz, N. — Self-reports: How the questions shape the answers. American Psychologist, 1999, 54(2), 93–105. https://doi.org/10.1037/0003-066x.54.2.93",
+    "Tourangeau, R.; Yan, T. — Sensitive questions in surveys. Psychological Bulletin, 2007, 133(5), 859–883. https://doi.org/10.1037/0033-2909.133.5.859",
+    "Krosnick, J. A. — Response strategies for coping with the cognitive demands of attitude measures in surveys. Applied Cognitive Psychology, 1991, 5(3), 213–236. https://doi.org/10.1002/acp.2350050305",
+    "Schuman, H.; Presser, S. — The Open and Closed Question. American Sociological Review, 1979, 44(5), 692–712. https://doi.org/10.2307/2094521",
+    "Bradburn, N. M.; Rips, L. J.; Shevell, S. K. — Answering Autobiographical Questions: The Impact of Memory and Inference on Surveys. Science, 1987, 236(4798), 157–161. https://doi.org/10.1126/science.3563494",
+    "Krosnick, J. A.; Alwin, D. F. — An Evaluation of a Cognitive Theory of Response-Order Effects in Survey Measurement. Public Opinion Quarterly, 1987, 51(2), 201–219. https://doi.org/10.1086/269029",
+    "Schwarz, N.; Hippler, H.-J.; Deutsch, B.; Strack, F. — Response Scales: Effects of Category Range on Reported Behavior and Comparative Judgments. Public Opinion Quarterly, 1985, 49(3), 388–395. https://doi.org/10.1086/268936",
+    "Tourangeau, R.; Rasinski, K. A. — Cognitive processes underlying context effects in attitude measurement. Psychological Bulletin, 1988, 103(3), 299–314. https://doi.org/10.1037/0033-2909.103.3.299",
+    "Beatty, P. C.; Willis, G. B. — Research Synthesis: The Practice of Cognitive Interviewing. Public Opinion Quarterly, 2007, 71(2), 287–311. https://doi.org/10.1093/poq/nfm006",
+    "Brinkmann, S. — Research Design in Interview Studies. Qualitative Interviewing, 2013, 45–82. https://doi.org/10.1093/acprof:osobl/9780199861392.003.0002",
+    "DiCicco‐Bloom, B.; Crabtree, B. F. — The qualitative research interview. Medical Education, 2006, 40(4), 314–321. https://doi.org/10.1111/j.1365-2929.2006.02418.x",
+    "Kallio, H.; Pietilä, A. M.; Johnson, M.; Kangasniemi, M. — Systematic methodological review: developing a framework for a qualitative semi‐structured interview guide. Journal of Advanced Nursing, 2016, 72(12), 2954–2965. https://doi.org/10.1111/jan.13031",
+    "Rubin, H.; Rubin, I. — Qualitative Interviewing (2nd ed.): The Art of Hearing Data. SAGE Publications, Inc, 2005. https://doi.org/10.4135/9781452226651",
+    "Potter, J.; Hepburn, A. — Qualitative interviews in psychology: problems and possibilities. Qualitative Research in Psychology, 2005, 2(4), 281–307. https://doi.org/10.1191/1478088705qp045oa",
+    "Roulston, K. — Considering quality in qualitative interviewing. Qualitative Research, 2010, 10(2), 199–228. https://doi.org/10.1177/1468794109356739",
+    "DeJonckheere, M.; Vaughn, L. M. — Semistructured interviewing in primary care research: a balance of relationship and rigour. Family Medicine and Community Health, 2019, 7(2), e000057. https://doi.org/10.1136/fmch-2018-000057",
+    "Huang, K.; Yeomans, M.; Brooks, A. W.; Minson, J.; Gino, F. — It doesn’t hurt to ask: Question-asking increases liking. Journal of Personality and Social Psychology, 2017, 113(3), 430–452. https://doi.org/10.1037/pspi0000097",
+    "Sacks, H.; Schegloff, E. A.; Jefferson, G. — A simplest systematics for the organization of turn-taking for conversation. Language, 1974, 50(4), 696–735. https://doi.org/10.2307/412243",
+    "Schegloff, E. A.; Jefferson, G.; Sacks, H. — The Preference for Self-Correction in the Organization of Repair in Conversation. Language, 1977, 53(2), 361–382. https://doi.org/10.2307/413107",
+    "Stivers, T.; Enfield, N. J. — A coding scheme for question–response sequences in conversation. Journal of Pragmatics, 2010, 42(10), 2620–2626. https://doi.org/10.1016/j.pragma.2010.04.002",
+    "Stivers, T. — An overview of the question–response system in American English conversation. Journal of Pragmatics, 2010, 42(10), 2772–2781. https://doi.org/10.1016/j.pragma.2010.04.011",
+    "Raymond, G. — Grammar and Social Organization: Yes/No Interrogatives and the Structure of Responding. American Sociological Review, 2003, 68(6), 939–967. https://doi.org/10.2307/1519752",
+    "Clayman, S. E. — Answers and evasions. Language in Society, 2001, 30(3), 403–442. https://doi.org/10.1017/s0047404501003037",
+    "Heritage, J.; Raymond, G. — The Terms of Agreement: Indexing Epistemic Authority and Subordination in Talk-in-Interaction. Social Psychology Quarterly, 2005, 68(1), 15–38. https://doi.org/10.1177/019027250506800103",
+    "Pomerantz, A. — Extreme case formulations: A way of legitimizing claims. Human Studies, 1986, 9(2-3), 219–229. https://doi.org/10.1007/bf00148128",
+    "Clark, H. H. — Using Language. Cambridge University Press, 1996. https://doi.org/10.1017/cbo9780511620539",
+    "Clark, H. H. — Responding to indirect speech acts. Cognitive Psychology, 1979, 11(4), 430–477. https://doi.org/10.1016/0010-0285(79)90020-3",
+    "Clark, H. H.; Brennan, S. E. — Grounding in communication. Perspectives on socially shared cognition, 1991, 127–149. https://doi.org/10.1037/10096-006",
+    "Levinson, S. C. — Pragmatics. Cambridge University Press, 1983. https://doi.org/10.1017/cbo9780511813313",
+    "Brown, P.; Levinson, S. C. — Politeness: Some Universals in Language Usage. Cambridge University Press, 1987. https://doi.org/10.1017/cbo9780511813085",
+    "Clark, H. H.; Gerrig, R. J. — On the pretense theory of irony. Journal of Experimental Psychology: General, 1984, 113(1), 121–126. https://doi.org/10.1037/0096-3445.113.1.121",
+    "Isaacs, E. A.; Clark, H. H. — References in conversation between experts and novices. Journal of Experimental Psychology: General, 1987, 116(1), 26–37. https://doi.org/10.1037/0096-3445.116.1.26",
+    "Drew, P. — Po-faced receipts of teases. Linguistics, 1987, 25(1), 219–253. https://doi.org/10.1515/ling.1987.25.1.219",
+    "Conway, M. A.; Pleydell-Pearce, C. W. — The construction of autobiographical memories in the self-memory system. Psychological Review, 2000, 107(2), 261–288. https://doi.org/10.1037/0033-295x.107.2.261",
+    "Loftus, E. F.; Palmer, J. C. — Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 1974, 13(5), 585–589. https://doi.org/10.1016/s0022-5371(74)80011-3",
+    "Loftus, E. F. — Leading questions and the eyewitness report. Cognitive Psychology, 1975, 7(4), 560–572. https://doi.org/10.1016/0010-0285(75)90023-7",
+    "Johnson, M. K.; Hashtroudi, S.; Lindsay, D. S. — Source monitoring. Psychological Bulletin, 1993, 114(1), 3–28. https://doi.org/10.1037/0033-2909.114.1.3",
+    "Schacter, D. L. — The seven sins of memory: Insights from psychology and cognitive neuroscience. American Psychologist, 1999, 54(3), 182–203. https://doi.org/10.1037/0003-066x.54.3.182",
+    "Tulving, E.; Thomson, D. M. — Encoding specificity and retrieval processes in episodic memory. Psychological Review, 1973, 80(5), 352–373. https://doi.org/10.1037/h0020071",
+    "Neisser, U.; Harsch, N. — Phantom flashbulbs: False recollections of hearing the news about Challenger. Affect and Accuracy in Recall, 1992, 9–31. https://doi.org/10.1017/cbo9780511664069.003",
+    "Robinson, J. A. — Sampling autobiographical memory. Cognitive Psychology, 1976, 8(4), 578–595. https://doi.org/10.1016/0010-0285(76)90020-7",
+    "Nisbett, R. E.; Wilson, T. D. — Telling more than we can know: Verbal reports on mental processes. Psychological Review, 1977, 84(3), 231–259. https://doi.org/10.1037/0033-295x.84.3.231",
+    "McCrae, R. R.; Costa, P. T. — Validation of the five-factor model of personality across instruments and observers. Journal of Personality and Social Psychology, 1987, 52(1), 81–90. https://doi.org/10.1037/0022-3514.52.1.81",
+    "Funder, D. C. — On the accuracy of personality judgment: A realistic approach. Psychological Review, 1995, 102(4), 652–670. https://doi.org/10.1037/0033-295x.102.4.652",
+    "Fleeson, W. — Toward a structure- and process-integrated view of personality: Traits as density distributions of states. Journal of Personality and Social Psychology, 2001, 80(6), 1011–1027. https://doi.org/10.1037/0022-3514.80.6.1011",
+    "Vazire, S. — Who knows what about a person? The self–other knowledge asymmetry (SOKA) model. Journal of Personality and Social Psychology, 2010, 98(2), 281–300. https://doi.org/10.1037/a0017908",
+    "Gosling, S. D.; Rentfrow, P. J.; Swann, W. B. — A very brief measure of the Big-Five personality domains. Journal of Research in Personality, 2003, 37(6), 504–528. https://doi.org/10.1016/s0092-6566(03)00046-1",
+    "Soto, C. J.; John, O. P. — The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power. Journal of Personality and Social Psychology, 2017, 113(1), 117–143. https://doi.org/10.1037/pspp0000096",
+    "McAdams, D. P. — What Do We Know When We Know a Person? Journal of Personality, 1995, 63(3), 365–396. https://doi.org/10.1111/j.1467-6494.1995.tb00500.x",
+    "McAdams, D. P.; McLean, K. C. — Narrative Identity. Current Directions in Psychological Science, 2013, 22(3), 233–238. https://doi.org/10.1177/0963721413475622",
+    "Paulhus, D. L. — Two-component models of socially desirable responding. Journal of Personality and Social Psychology, 1984, 46(3), 598–609. https://doi.org/10.1037/0022-3514.46.3.598",
+    "Schwartz, S. H. — Universals in the Content and Structure of Values: Theoretical Advances and Empirical Tests in 20 Countries. Advances in Experimental Social Psychology, 1992, 25, 1–65. https://doi.org/10.1016/s0065-2601(08)60281-6",
+    "Schwartz, S. H.; Boehnke, K. — Evaluating the structure of human values with confirmatory factor analysis. Journal of Research in Personality, 2004, 38(3), 230–255. https://doi.org/10.1016/s0092-6566(03)00069-2",
+    "Schwartz, S. H.; Cieciuch, J.; Vecchione, M.; Davidov, E.; Fischer, R.; Beierlein, C.; Ramos, A.; Verkasalo, M.; Lönnqvist, J.-E.; Demirutku, K.; Dirilen-Gumus, O.; Konty, M. — Refining the theory of basic individual values. Journal of Personality and Social Psychology, 2012, 103(4), 663–688. https://doi.org/10.1037/a0029393",
+    "Bardi, A.; Schwartz, S. H. — Values and Behavior: Strength and Structure of Relations. Personality and Social Psychology Bulletin, 2003, 29(10), 1207–1220. https://doi.org/10.1177/0146167203254602",
+    "Maio, G. R. — Mental Representations of Social Values. Advances in Experimental Social Psychology, 2010, 42, 1–43. https://doi.org/10.1016/s0065-2601(10)42001-8",
+    "Verplanken, B.; Holland, R. W. — Motivated decision making: Effects of activation and self-centrality of values on choices and behavior. Journal of Personality and Social Psychology, 2002, 82(3), 434–447. https://doi.org/10.1037/0022-3514.82.3.434",
+    "Hitlin, S.; Piliavin, J. A. — Values: Reviving a Dormant Concept. Annual Review of Sociology, 2004, 30(1), 359–393. https://doi.org/10.1146/annurev.soc.30.012703.110640",
+    "Schwartz, S. H. — An Overview of the Schwartz Theory of Basic Values. Online Readings in Psychology and Culture, 2012, 2(1). https://doi.org/10.9707/2307-0919.1116",
+    "Lichtenstein, S.; Slovic, P. (eds.) — The Construction of Preference. Cambridge University Press, 2006. https://doi.org/10.1017/cbo9780511618031"
+  ]
+}

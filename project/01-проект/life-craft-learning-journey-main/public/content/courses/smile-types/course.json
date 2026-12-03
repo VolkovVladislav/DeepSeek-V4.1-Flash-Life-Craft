@@ -1,0 +1,262 @@
+{
+  "slug": "smile-types",
+  "description": "Курс «Девятнадцать улыбок» погружает в увлекательный мир невербальной коммуникации и психологии эмоций. Опираясь на реальные научные исследования от Чарльза Дарвина до современных нейробиологов, мы разберем анатомию человеческого лица и эволюцию мимики. Вы научитесь видеть разницу между неподдельной радостью и защитными, вежливыми или обманчивыми социальными масками.",
+  "audience": [
+    "Люди, интересующиеся психологией, невербальным общением и природой человеческих эмоций.",
+    "Специалисты профессий типа «человек-человек» (переговоры, HR, клиентский сервис, медицина).",
+    "Все, кто хочет развить эмпатию, лучше понимать собеседников и не поддаваться на социальные манипуляции."
+  ],
+  "outcomes": [
+    "Понимание анатомии лица и механизмов работы мышц, отвечающих за формирование различных эмоций.",
+    "Способность отличить искреннюю «улыбку Дюшена» от 18 других видов фальшивых, вежливых и защитных улыбок.",
+    "Знание актуальных научных дебатов о природе эмоций: от теории универсальности Пола Экмана до концепции конструируемых эмоций Лизы Фельдман Барретт.",
+    "Осознание социокультурного контекста невербального общения и избавление от стереотипов в трактовке чужой мимики."
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и анатомия радости",
+      "summary": "На первой неделе вы узнаете, как эволюционировала улыбка, почему она появилась у приматов и как анатомически устроено наше лицо при выражении радости.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. От приматов к человеку: зачем нам улыбаться",
+          "text": "Исследуем эволюционные корни мимики и анатомическую базу, позволяющую человеку генерировать сложнейшие выражения лица.",
+          "chapters": [
+            {
+              "slug": "evolution-of-smile",
+              "title": "Глава 1. Оскал или приветствие? Эволюционная история улыбки",
+              "minutes": 8
+            },
+            {
+              "slug": "facial-anatomy",
+              "title": "Глава 2. Анатомия лица: мышцы, создающие эмоции",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Искренняя радость и открытие Дюшена",
+          "text": "Знакомство с историей открытия единственной искренней улыбки и ее отличительными чертами.",
+          "chapters": [
+            {
+              "slug": "duchenne-experiments",
+              "title": "Глава 3. Гийом Дюшен и его электрические эксперименты",
+              "minutes": 8
+            },
+            {
+              "slug": "duchenne-smile",
+              "title": "Глава 4. Улыбка Дюшена: золотой стандарт искренности",
+              "minutes": 9
+            },
+            {
+              "slug": "gustatory-smile",
+              "title": "Глава 5. Вкусовая улыбка: самая древняя из всех",
+              "minutes": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. 18 фальшивых масок",
+      "summary": "Разберем, почему мы так часто используем фальшивые улыбки, как они выглядят и какие истинные эмоции (от страха до презрения) могут за ними скрываться.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Социальные и вежливые улыбки",
+          "text": "Изучаем улыбки, которые не несут злого умысла, но помогают сглаживать социальные углы.",
+          "chapters": [
+            {
+              "slug": "polite-social-smile",
+              "title": "Глава 5. Социальный клей: зачем мы улыбаемся из вежливости",
+              "minutes": 8
+            },
+            {
+              "slug": "submission-fear-smile",
+              "title": "Глава 6. Улыбка подчинения и умиротворения",
+              "minutes": 7
+            },
+            {
+              "slug": "greeting-smile",
+              "title": "Глава 6. Знак бровями: улыбка при встрече",
+              "minutes": 6
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Маскировка негативных эмоций",
+          "text": "Разбираем, как улыбка становится щитом, за которым прячутся боль, гнев, презрение и скрытые намерения.",
+          "chapters": [
+            {
+              "slug": "aggression-contempt-smile",
+              "title": "Глава 7. Улыбка превосходства и скрытой агрессии",
+              "minutes": 7
+            },
+            {
+              "slug": "miserable-pain-smile",
+              "title": "Глава 8. Жалкая улыбка: маскировка грусти и физической боли",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Научные дебаты: универсальность против контекста",
+      "summary": "На этой неделе мы перейдем от классической теории базовых эмоций к критике этой модели, разбирая горячие споры современных ученых.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Теория базовых эмоций",
+          "text": "Изучение позиции Пола Экмана о врожденной универсальности эмоций и механизма их «утечки».",
+          "chapters": [
+            {
+              "slug": "ekman-fore-tribe",
+              "title": "Глава 9. Пол Экман и племя форе: универсальны ли эмоции?",
+              "minutes": 7
+            },
+            {
+              "slug": "microexpressions-leakage",
+              "title": "Глава 10. Микровыражения: утечка скрытых чувств",
+              "minutes": 9
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Вызов классической теории",
+          "text": "Знакомимся с альтернативными взглядами, утверждающими, что эмоции не зашиты в ДНК, а контекст значит больше, чем мышечные сокращения.",
+          "chapters": [
+            {
+              "slug": "barrett-constructed-emotion",
+              "title": "Глава 11. Конструирование эмоций: теория Лизы Фельдман Барретт",
+              "minutes": 8
+            },
+            {
+              "slug": "fridlund-behavioral-ecology",
+              "title": "Глава 12. Поведенческая экология: улыбка как инструмент (Алан Фридлунд)",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Улыбка в современном мире и реальной жизни",
+      "summary": "На заключительной неделе мы проанализируем, как культура диктует нам правила улыбки, и почему попытки автоматизировать чтение по лицам часто проваливаются.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Культурные коды улыбки",
+          "text": "Разбор влияния культурных норм на проявление эмоций и цену, которую люди платят за принудительный позитив.",
+          "chapters": [
+            {
+              "slug": "cultural-differences-smile",
+              "title": "Глава 13. Культура улыбки: почему в некоторых странах не принято улыбаться",
+              "minutes": 8
+            },
+            {
+              "slug": "emotional-labor-service",
+              "title": "Глава 14. Индустрия сервиса: цена эмоционального труда",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Ограничения чтения по лицам",
+          "text": "Почему люди не являются открытыми книгами, а использование алгоритмов и предрассудков может привести к фатальным ошибкам.",
+          "chapters": [
+            {
+              "slug": "botox-ai-facial-reading",
+              "title": "Глава 15. Ботокс, синдром Мебиуса и слепота искусственного интеллекта",
+              "minutes": 7
+            },
+            {
+              "slug": "illusion-of-control-lie-detection",
+              "title": "Глава 16. Иллюзия контроля: почему нельзя доверять детекции лжи по лицу",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Пол Экман. Психология эмоций. Я знаю, что ты чувствуешь (2003).",
+    "Лиза Фельдман Барретт. Как рождаются эмоции (2017).",
+    "Десмонд Моррис. Голая обезьяна (1967).",
+    "Алан Фридлунд. Human Facial Expression: An Evolutionary View (1994)."
+  ],
+  "sources": [
+    "Ekman, P. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books, 2003.",
+    "Barrett, L. F. How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt, 2017.",
+    "Darwin, C. The Expression of the Emotions in Man and Animals. John Murray, 1872.",
+    "Duchenne de Boulogne, G.-B. The Mechanism of Human Facial Expression. Cambridge University Press, 1990 (репринт издания 1862).",
+    "Fridlund, A. J. Human Facial Expression: An Evolutionary View. Academic Press, 1994.",
+    "Hochschild, A. R. The Managed Heart: Commercialization of Human Feeling. University of California Press, 1983.",
+    "Darwin, C. (1872). The Expression of the Emotions in Man and Animals.",
+    "Van Hooff, J. A. R. A. M. (1972). A comparative approach to the phylogeny of laughter and smiling.",
+    "Eibl-Eibesfeldt, I. (1989). Human Ethology.",
+    "De Waal, F. B. M. (2003). Darwin's legacy and the study of primate visual communication.",
+    "Rinn, W. E. (1984). The neuropsychology of facial expression: A review of the neurological and psychological mechanisms for producing facial expressions. Psychological Bulletin.",
+    "Ekman, P., Hager, J. C., & Friesen, W. V. (1981). The symmetry of emotional and deliberate facial actions. Psychophysiology.",
+    "Standring, S. (Ed.). (2020). Gray's Anatomy: The Anatomical Basis of Clinical Practice (42nd ed.). Elsevier.",
+    "Frank, M. G., Ekman, P., & Friesen, W. V. (1993). Behavioral markers and recognizability of the smile of enjoyment. Journal of Personality and Social Psychology.",
+    "Duchenne de Boulogne, G.-B. (1990). The Mechanism of Human Facial Expression (R. A. Cuthbertson, Trans.). Cambridge University Press.",
+    "Delaporte, F. (2008). Anatomy of the Passions. Stanford University Press.",
+    "Ekman, P., Davidson, R. J., & Friesen, W. V. (1990). The Duchenne smile: Emotional expression and brain physiology. Journal of Personality and Social Psychology, 58(2), 342–353.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Keltner, D. (2009). Born to Be Good: The Science of a Meaningful Life. W. W. Norton & Company.",
+    "Davidson, R. J., Ekman, P., Saron, C. D., Senulis, J. A., & Friesen, W. V. (1990). Approach-withdrawal and cerebral asymmetry: Emotional expression and brain physiology I. Journal of Personality and Social Psychology.",
+    "Abel, E. L., & Kruger, M. L. (2010). Smile intensity in photographs predicts longevity. Psychological Science.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Goffman, E. (1967). Interaction Ritual: Essays on Face-to-Face Behavior. Anchor Books.",
+    "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: the perception-behavior link and social interaction. Journal of Personality and Social Psychology.",
+    "Eibl-Eibesfeldt, I. (1989). Human Ethology. Aldine de Gruyter.",
+    "de Waal, F. B. M. (1989). Peacemaking among Primates. Harvard University Press.",
+    "Walker, P. (2013). Complex PTSD: From Surviving to Thriving. Azure Coyote.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Gottman, J. M., & Silver, N. (1999). The Seven Principles for Making Marriage Work. Harmony.",
+    "Smith, R. H. (2013). The Joy of Pain: Schadenfreude and the Dark Side of Human Nature. Oxford University Press.",
+    "Matsumoto, D., & Hwang, H. C. (2014). Facial signs of imminent aggression. Journal of Threat Assessment and Management.",
+    "Bonanno, G. A., & Keltner, D. (1997). Facial expressions of emotion and the course of conjugal bereavement.",
+    "Kraft, T. L., & Pressman, S. D. (2012). Grin and bear it: The influence of manipulated facial expression on the stress response.",
+    "Пол Экман. Психология эмоций. Я знаю, что ты чувствуешь (Emotions Revealed).",
+    "Чарльз Дарвин. О выражении эмоций у человека и животных.",
+    "Ekman, P., & Friesen, W. V. (1971). Constants across cultures in the face and emotion. Journal of Personality and Social Psychology.",
+    "Matsumoto, D., & Willingham, B. (2009). Spontaneous facial expressions of emotion of congenitally and noncongenitally blind individuals. Journal of Personality and Social Psychology.",
+    "Matsumoto, D., & Hwang, H. C. (2011). Evidence for training the ability to read microexpressions of emotion. Motivation and Emotion, 35(2), 181-191.",
+    "Porter, S., & ten Brinke, L. (2008). Reading between the lies: Identifying concealed and falsified emotions in universal facial expressions. Psychological Science, 19(5), 508-514.",
+    "Барретт Л. Ф. Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями. — М.: Манн, Иванов и Фербер, 2018.",
+    "Barrett L. F., Adolphs R., Marsella S., Martinez A. M., Pollak S. D. Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements // Psychological Science in the Public Interest. — 2019. — Vol. 20, No. 1.",
+    "Gendron M., Roberson D., van der Vyver J. M., Barrett L. F. Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture // Emotion. — 2014. — Vol. 14, No. 2.",
+    "Fridlund, A. J. (1994). Human Facial Expression: An Evolutionary View. Academic Press.",
+    "Kraut, R. E., & Johnston, R. E. (1979). Social and Emotional Messages of Smiling: An Ethological Approach. Journal of Personality and Social Psychology.",
+    "Fridlund, A. J. (1991). Sociality of solitary smiling: Potentiation by an implicit audience. Journal of Personality and Social Psychology.",
+    "Fernández-Dols, J. M., & Ruiz-Belda, M. A. (1995). Are Smiles a Sign of Happiness? Gold Medal Winners at the Olympic Games. Journal of Personality and Social Psychology.",
+    "Krys, K. et al. (2016). Be Careful Where You Smile: Culture Shapes Judgments of Intelligence and Honesty of Smiling Individuals. Journal of Nonverbal Behavior, 40(2), 101–116.",
+    "Niedenthal, P. M., Rychlowska, M., & Wood, A. (2017). Historical migration predicts macroscopic societal-level display rules. Proceedings of the National Academy of Sciences, 114(20), 5345-5350.",
+    "Matsumoto, D., & Hwang, H. C. (2011). Reading faces: The window to the soul? In Applied Issues in Investigative Interviewing, Eyewitness Memory, and Credibility Assessment (pp. 53-81). Springer.",
+    "Hofstede, G. (2001). Culture's Consequences: Comparing Values, Behaviors, Institutions and Organizations Across Nations. Sage Publications.",
+    "Arlie Russell Hochschild. The Managed Heart: Commercialization of Human Feeling",
+    "Alicia A. Grandey. Emotion Regulation in the Workplace: A New Way to Conceptualize Emotional Labor (Journal of Occupational Health Psychology)",
+    "Stephen Fineman. Emotion in Organizations",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Crawford, K. (2021). Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence. Yale University Press.",
+    "Neal, D. T., & Chartrand, T. L. (2011). Embodied Emotion Perception: Amplifying and Dampening Facial Feedback Modulates Emotion Perception Accuracy. Social Psychological and Personality Science.",
+    "Barrett, L. F., Adolphs, R., Martinez, A. M., Pollock, A. K., & Pollak, S. D. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. Psychological Science in the Public Interest.",
+    "Ekman P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage.",
+    "Vrij A. Detecting Lies and Deceit: Pitfalls and Opportunities.",
+    "Bond C. F., DePaulo B. M. Accuracy of Deception Judgments // Personality and Social Psychology Review. 2006.",
+    "Wiseman R. 59 Seconds: Think a Little, Change a Lot."
+  ]
+}

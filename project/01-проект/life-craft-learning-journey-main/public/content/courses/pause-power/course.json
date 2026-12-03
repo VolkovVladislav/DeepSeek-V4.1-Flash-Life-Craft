@@ -1,0 +1,257 @@
+{
+  "slug": "pause-power",
+  "description": "Курс исследует феномен молчания в коммуникации через призму когнитивной психологии, нейробиологии и социологии. Вы узнаете, почему паузы несут больше информации, чем слова, и как наука объясняет заминки, ступор и тактическое молчание. Мы развенчаем популярные мифы о «чтении людей» и покажем реальные ограничения поведенческого анализа.",
+  "audience": [
+    "Специалисты по переговорам и коммуникациям",
+    "Психологи и психотерапевты",
+    "Руководители и HR-специалисты",
+    "Все, кто интересуется научной психологией и невербальным поведением"
+  ],
+  "outcomes": [
+    "Понимать разницу между когнитивной нагрузкой и эмоциональным ступором во время паузы",
+    "Распознавать культурные и контекстуальные особенности молчания",
+    "Видеть манипулятивное использование пауз в переговорах и конфликтах",
+    "Критически оценивать методы «детекции лжи» и избегать ошибки Отелло",
+    "Выдерживать неопределенность в общении, не проецируя свои страхи на молчание собеседника"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия тишины: от нейробиологии до культуры",
+      "summary": "Вы узнаете, что происходит в мозге человека во время паузы, и почему молчание в разных культурах имеет противоположные значения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Природа коммуникативной паузы",
+          "text": "Разбираем базовые механизмы молчания: почему пауза — это активное действие, а не просто отсутствие звука.",
+          "chapters": [
+            {
+              "slug": "nevozmozhno-ne-obshchatsya",
+              "title": "Глава 1. «Невозможно не общаться»: молчание как сообщение",
+              "minutes": 7
+            },
+            {
+              "slug": "mozg-na-pauze",
+              "title": "Глава 2. Мозг на паузе: когнитивная нагрузка и ступор",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Контекст и культурные ловушки",
+          "text": "Изучаем, как культурный код и социальный контекст полностью меняют смысл одной и той же паузы.",
+          "chapters": [
+            {
+              "slug": "kulturnaya-hronemika",
+              "title": "Глава 3. Культурная хронемика: время и тишина",
+              "minutes": 8
+            },
+            {
+              "slug": "mif-ob-universalnyh-markerah",
+              "title": "Глава 4. Миф об универсальных маркерах",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Чтение между строк: ложь, память и власть",
+      "summary": "Вы разберетесь в том, как паузы связаны с обманом, извлечением воспоминаний и распределением статусов в переговорах.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Хезитация, память и детекция лжи",
+          "text": "Разбираем связь заминок в речи с обманом и процессами вспоминания.",
+          "chapters": [
+            {
+              "slug": "kognitivniy-podhod-k-lzhi",
+              "title": "Глава 5. Пауза и обман: когнитивный подход",
+              "minutes": 7
+            },
+            {
+              "slug": "na-konchike-yazyka",
+              "title": "Глава 6. Феномен «на кончике языка» и поиск слов",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Власть, статус и эмоциональная глухота",
+          "text": "Изучаем, как молчание используется как инструмент доминирования, защиты и эмоционального наказания.",
+          "chapters": [
+            {
+              "slug": "kamennaya-stena",
+              "title": "Глава 7. «Каменная стена»: молчание как защита и нападение",
+              "minutes": 8
+            },
+            {
+              "slug": "takticheskaya-pauza",
+              "title": "Глава 8. Статус и тактическая пауза в переговорах",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Экстремальные ситуации и пределы понимания",
+      "summary": "Вы узнаете о роли пауз в криминалистике и травме, а также научитесь справляться с неопределенностью в оценке поведения.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Молчание под давлением и травма",
+          "text": "Исследуем, как экстремальный стресс блокирует речь, и к каким трагедиям приводит неправильная трактовка таких пауз.",
+          "chapters": [
+            {
+              "slug": "kriminalistika-i-oshibka-otello",
+              "title": "Глава 9. Криминалистика, допросы и «ошибка Отелло»",
+              "minutes": 8
+            },
+            {
+              "slug": "travma-i-nevurazimoje",
+              "title": "Глава 10. Травма и невыразимое",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Эпистемология тишины",
+          "text": "Подводим философские и практические итоги: как научиться выдерживать паузу без желания немедленно ее интерпретировать.",
+          "chapters": [
+            {
+              "slug": "iluziya-yasnovideniya",
+              "title": "Глава 11. Иллюзия поведенческого ясновидения",
+              "minutes": 8
+            },
+            {
+              "slug": "iskusstvo-vyderzhivat-pauzu",
+              "title": "Глава 12. Искусство выдерживать паузу",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Практика осознанного присутствия (Дополнение)",
+      "summary": "Эта неделя интегрирует полученные знания в повседневную жизнь, показывая, как изменить свои коммуникативные привычки.",
+      "hours": "2–3 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Переосмысление собственных пауз",
+          "text": "Анализируем, как мы сами используем молчание и как это влияет на восприятие нас окружающими.",
+          "chapters": [
+            {
+              "slug": "pravo-na-molchanie",
+              "title": "Глава 13. Право на собственную паузу",
+              "minutes": 8
+            },
+            {
+              "slug": "zerkalo-proekciy",
+              "title": "Глава 14. Молчание как зеркало проекций",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Интеграция и новые горизонты",
+          "text": "Завершающий модуль о том, как знания о природе пауз меняют качество наших отношений с миром.",
+          "chapters": [
+            {
+              "slug": "ekologiya-obsheniya",
+              "title": "Глава 15. Экология общения",
+              "minutes": 8
+            },
+            {
+              "slug": "za-predelami-slov",
+              "title": "Глава 16. За пределами слов: новая парадигма",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Лиза Фельдман Барретт. Как рождаются эмоции (2017)",
+    "Джон Готтман. Семь принципов счастливого брака (1999)",
+    "Бессел ван дер Колк. Тело помнит все (2014)"
+  ],
+  "sources": [
+    "Пол Вацлавик. Прагматика человеческих коммуникаций. Изд-во ЭКСМО, 2000.",
+    "Эдвард Т. Холл. Вне культуры. Издательство Anchor Books, 1976.",
+    "Aldert Vrij. Detecting Lies and Deceit: Pitfalls and Opportunities. Wiley, 2008.",
+    "Saul Kassin. The Psychology of Confessions. Annual Review of Law and Social Science, 2015.",
+    "Alan Baddeley. Working Memory, Thought, and Action. Oxford University Press, 2007.",
+    "Watzlawick, P., Bavelas, J. B., & Jackson, D. D. (1967). Pragmatics of Human Communication: A Study of Interactional Patterns, Pathologies, and Paradoxes. W. W. Norton & Company.",
+    "Bruneau, T. J. (1973). Communicative silences: Forms and functions. Journal of Communication, 23(1), 17-46.",
+    "Shannon, C. E. (1948). A Mathematical Theory of Communication. The Bell System Technical Journal, 27(3), 379-423.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Соколов, Е. Н. (2003). Восприятие и условный рефлекс. Новый взгляд. Окно.",
+    "Baddeley, A. D., & Hitch, G. (1974). Working memory. In G.H. Bower (Ed.), The psychology of learning and motivation (Vol. 8, pp. 47-89). Academic Press.",
+    "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257-285.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "LeDoux, J. E. (2015). Anxious: Using the Brain to Understand and Treat Fear and Anxiety. Viking.",
+    "Doherty-Sneddon, G., Bruce, V., Bonner, L., Longbotham, S., & Doyle, C. (2002). Development of gaze aversion as cognitive load management. Developmental Psychology, 38(3), 438-445.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Stivers, T., Enfield, N. J., et al. (2009). Universals and cultural variation in turn-taking in conversation. Proceedings of the National Academy of Sciences (PNAS).",
+    "Hasegawa, T., & Gudykunst, W. B. (1998). Silence in Japan and the United States. Journal of Cross-Cultural Psychology.",
+    "Koudenburg, N., Postmes, T., & Gordijn, E. H. (2011). Disrupting the flow: How brief silences in group conversations affect social needs. Journal of Experimental Social Psychology.",
+    "Барретт Л. Ф. Как рождаются эмоции. Революция в понимании мозга и управлении эмоциями. — М.: Манн, Иванов и Фербер, 2018.",
+    "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M., & Pollak, S. D. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. Psychological Science in the Public Interest.",
+    "Экман П. Психология эмоций. Я знаю, что ты чувствуешь. — СПб.: Питер, 2010.",
+    "Lilienfeld, S. O., Lynn, S. J., Ruscio, J., & Beyerstein, B. L. (2009). 50 Great Myths of Popular Psychology: Shattering Widespread Misconceptions about Human Behavior. Wiley-Blackwell.",
+    "DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., & Cooper, H. (2003). Cues to deception. Psychological Bulletin, 129(1), 74–118.",
+    "Wiseman, R. (2012). Rip It Up: The Radically New Approach to Changing Your Life. (Разделы, посвящённые поведению и детекции лжи). Macmillan.",
+    "Фрай О. (2006). Ложь. Три способа выявления. Как читать мысли лжеца. Как обмануть детектор лжи. Прайм-Еврознак.",
+    "Levelt, W. J. M. (1989). Speaking: From Intention to Articulation. MIT Press.",
+    "Brown, R., & McNeill, D. (1966). The \"tip of the tongue\" phenomenon. Journal of Verbal Learning and Verbal Behavior.",
+    "Clark, H. H., & Fox Tree, J. E. (2002). Using uh and um in spontaneous speaking. Cognition.",
+    "Schwartz, B. L. (1999). Sparkling at the end of the tongue: The etiology of tip-of-the-tongue states. Psychonomic Bulletin & Review.",
+    "Gottman, J. M., & Silver, N. (1999). The Seven Principles for Making Marriage Work. Crown.",
+    "Williams, K. D. (2001). Ostracism: The Power of Silence. Guilford Press.",
+    "Eisenberger, N. I., Lieberman, M. D., & Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. Science, 302(5643), 290-292.",
+    "Gottman, J. M. (1993). The roles of conflict engagement, escalation, and avoidance in marital interaction: A longitudinal view of five types of couples. Journal of Consulting and Clinical Psychology, 61(1), 6-15.",
+    "Voss, C., & Raz, T. (2016). Never Split the Difference: Negotiating As If Your Life Depended On It. Harper Business.",
+    "Fisher, R., Ury, W., & Patton, B. (2011). Getting to Yes: Negotiating Agreement Without Giving In. Penguin Books.",
+    "Levinson, S. C. (2016). Turn-taking in human communication: Origins and implications for language processing. Trends in Cognitive Sciences, 20(1), 6-14.",
+    "Curhan, J. R., Overbeck, J. R., Cho, Y., Zhang, T., & Yang, Y. (2022). Silence is golden: Extended silence, value creation, and the development of breakthrough alternatives in negotiation. Journal of Applied Psychology, 107(1), 78–94.",
+    "Kassin, S. M. (2015). The Social Psychology of False Confessions. Social Issues and Policy Review.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Gudjonsson, G. H. (2003). The Psychology of Interrogations and Confessions: A Handbook. John Wiley & Sons.",
+    "Starr, D. (2013). The Interview. Do police interrogation techniques produce false confessions? The New Yorker.",
+    "Ван дер Колк Б. Тело помнит всё: какую роль психологическая травма играет в жизни человека и какие техники помогают ее преодолеть. — М.: Бомбора, 2020.",
+    "Винникотт Д. В. Способность быть в одиночестве // Игра и реальность. — М.: Институт общегуманитарных исследований, 2002.",
+    "Порджес С. Поливагальная теория: нейрофизиологические основы эмоций, привязанности, общения и саморегуляции. — Киев: Мультимедийное издательство Стрельбицкого, 2020.",
+    "Kruglanski, A. W. (2004). The Psychology of Closed Mindedness. Psychology Press.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The illusion of transparency: Biased assessments of others' ability to read one's emotional states. Journal of Personality and Social Psychology.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of deception judgments. Personality and Social Psychology Review.",
+    "Rogers C. R. On Becoming a Person: A Therapist's View of Psychotherapy. Houghton Mifflin, 1961.",
+    "Kline N. Time to Think: Listening to Ignite the Human Mind. Cassell, 1999.",
+    "Kruglanski A. W. The Psychology of Closed Mindedness. Psychology Press, 2004.",
+    "Frenkel-Brunswik E. Intolerance of ambiguity as an emotional and perceptual personality variable. Journal of Personality, 1949.",
+    "Clark, H. H. (1996). Using Language. Cambridge University Press.",
+    "Turkle, S. (2015). Reclaiming Conversation: The Power of Talk in a Digital Age. Penguin Press.",
+    "Tannen, D. (2005). Conversational Style: Analyzing Talk among Friends. Oxford University Press.",
+    "Beck, A. T. (1976). Cognitive Therapy and the Emotional Disorders. International Universities Press.",
+    "Fonagy, P., Gergely, G., Jurist, E. L., & Target, M. (2002). Affect Regulation, Mentalization, and the Development of the Self. Other Press.",
+    "Downey, G., & Feldman, S. I. (1996). Implications of rejection sensitivity for intimate relationships. Journal of Personality and Social Psychology, 70(6), 1327–1343.",
+    "Argyris, C. (1990). Overcoming Organizational Defenses: Facilitating Organizational Learning. Allyn and Bacon.",
+    "Hasson, U., Ghazanfar, A. A., Galantucci, B., Garrod, S., & Keysers, C. (2012). Brain-to-brain coupling: a mechanism for creating and sharing a social world. Trends in Cognitive Sciences.",
+    "Rowe, M. B. (1974). Wait-time and rewards as instructional variables, their influence on language, logic, and fate control: Part one-wait-time. Journal of Research in Science Teaching.",
+    "Edmondson, A. C. (1999). Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly.",
+    "Jaworski, A. (1993). The Power of Silence: Social and Pragmatic Perspectives. Sage Publications.",
+    "Rogers, C. R. (1961). On Becoming a Person: A Therapist's View of Psychotherapy. Houghton Mifflin.",
+    "Baxter, L. A., & Montgomery, B. M. (1996). Relating: Dialogues and dialectics. Guilford Press."
+  ]
+}

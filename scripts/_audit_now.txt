@@ -1,0 +1,546 @@
+﻿Курс                      Глав  Нед  Мод  Медиана    Мин   Макс  Пометки  Ошибки
+--------------------------------------------------------------------------------------
+body-distance               14    3    6    10655   2879  12106        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 2}
+    внимание: rozhdenie-proksemiki: 12106 симв > 12000
+    внимание: mozg-i-prostranstvo: 11086 симв вне цели 5500-8000
+    внимание: mozg-i-prostranstvo: разделов 7 (норма 4-6)
+    внимание: kulturnye-kody-distantsii: 10199 симв вне цели 5500-8000
+    внимание: arhitektura-i-povedenie: 10925 симв вне цели 5500-8000
+    внимание: gormony-i-distantsiya: 10664 симв вне цели 5500-8000
+    внимание: gormony-i-distantsiya: разделов 7 (норма 4-6)
+    внимание: vtorzhenie-i-zashita: 10542 симв вне цели 5500-8000
+    внимание: mify-chteniya-ludei: 9362 симв вне цели 5500-8000
+    внимание: mify-chteniya-ludei: разделов 7 (норма 4-6)
+    внимание: vlast-i-ierarhiya: 9909 симв вне цели 5500-8000
+    внимание: introversiya-i-otpechatki-proshlogo: 10862 симв вне цели 5500-8000
+    внимание: neirootlichiya-i-prostranstvo: 10903 симв вне цели 5500-8000
+    внимание: tsifrovaya-proksemika: 10647 симв вне цели 5500-8000
+    внимание: sindrom-pandemii-i-adaptatsiya: 10760 симв вне цели 5500-8000
+boss-reading                16    4    8     6019   4474   9348        0       0
+    внимание: intro: 5373 симв вне нормы intro/final 2000-4500
+    внимание: role-not-personality: разделов 10 (норма 4-6)
+    внимание: attention-economy: разделов 8 (норма 4-6)
+    внимание: bases-of-power: разделов 8 (норма 4-6)
+    внимание: what-leader-sees: разделов 9 (норма 4-6)
+    внимание: observable-signals: разделов 10 (норма 4-6)
+    внимание: speech-patterns: 5499 симв вне цели 5500-8000
+    внимание: speech-patterns: разделов 9 (норма 4-6)
+    внимание: projection-trap: 9348 симв вне цели 5500-8000
+    внимание: projection-trap: разделов 15 (норма 4-6)
+    внимание: how-to-report: 5365 симв вне цели 5500-8000
+    внимание: how-to-report: разделов 9 (норма 4-6)
+    внимание: asking-for-raise: разделов 10 (норма 4-6)
+    внимание: clarifying-priorities: 4568 симв вне цели 5500-8000
+    внимание: clarifying-priorities: разделов 7 (норма 4-6)
+    внимание: boundaries-at-work: 4583 симв вне цели 5500-8000
+    внимание: boundaries-at-work: разделов 8 (норма 4-6)
+    внимание: conflict-with-boss: 5020 симв вне цели 5500-8000
+    внимание: conflict-with-boss: разделов 8 (норма 4-6)
+    внимание: toxic-or-incompetent: разделов 11 (норма 4-6)
+    внимание: long-game: разделов 13 (норма 4-6)
+child-signals               18    4    8    10081   2207  11029        0       1
+    ОШИБКА: запрещённая разметка: {'h3': 3, 'список -': 3}
+    внимание: chapter-1-evolution-of-signals: 10478 симв вне цели 5500-8000
+    внимание: chapter-2-still-face-and-attachment: 11029 симв вне цели 5500-8000
+    внимание: chapter-2-still-face-and-attachment: разделов 1 (норма 4-6)
+    внимание: chapter-3-pointing-and-shared-attention: 9972 симв вне цели 5500-8000
+    внимание: chapter-4-stress-and-body-preschoolers: 10983 симв вне цели 5500-8000
+    внимание: chapter-5-children-and-deception: 9954 симв вне цели 5500-8000
+    внимание: chapter-6-emotional-leakage-and-masking: 9231 симв вне цели 5500-8000
+    внимание: chapter-6-emotional-leakage-and-masking: разделов 1 (норма 4-6)
+    внимание: chapter-7-proxemics-and-dominance: 10462 симв вне цели 5500-8000
+    внимание: chapter-8-mimicry-and-belonging: 10589 симв вне цели 5500-8000
+    внимание: chapter-9-the-remodeling-brain: 10095 симв вне цели 5500-8000
+    внимание: chapter-10-posture-and-transformation: 9684 симв вне цели 5500-8000
+    внимание: chapter-11-baseline-shift-and-distress: 10487 симв вне цели 5500-8000
+    внимание: chapter-12-digital-nonverbals: 9335 симв вне цели 5500-8000
+    внимание: chapter-13-debunking-body-language-myths: 10118 симв вне цели 5500-8000
+    внимание: chapter-14-neurodiversity-and-signals: 9044 симв вне цели 5500-8000
+    внимание: chapter-15-the-observer-effect: 10477 симв вне цели 5500-8000
+    внимание: chapter-16-holding-space: 10068 симв вне цели 5500-8000
+couple-code                 14    4    6    10755   2480  11542        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'h3': 1}
+    внимание: pop-psychology-myths: 11070 симв вне цели 5500-8000
+    внимание: the-scientific-approach: 10798 симв вне цели 5500-8000
+    внимание: spatial-dynamics: 10010 симв вне цели 5500-8000
+    внимание: interactional-synchrony: 10748 симв вне цели 5500-8000
+    внимание: the-science-of-gaze: 10087 симв вне цели 5500-8000
+    внимание: the-science-of-gaze: разделов 7 (норма 4-6)
+    внимание: visual-dominance-ratio: 11542 симв вне цели 5500-8000
+    внимание: microexpressions-in-couples: 10962 симв вне цели 5500-8000
+    внимание: the-four-horsemen-nonverbals: 9796 симв вне цели 5500-8000
+    внимание: the-power-of-touch: 11158 симв вне цели 5500-8000
+    внимание: the-power-of-touch: разделов 7 (норма 4-6)
+    внимание: public-displays-of-affection: 10842 симв вне цели 5500-8000
+    внимание: paralanguage-and-tone: 9696 симв вне цели 5500-8000
+    внимание: paralanguage-and-tone: разделов 8 (норма 4-6)
+    внимание: holistic-analysis: 10763 симв вне цели 5500-8000
+    внимание: holistic-analysis: разделов 1 (норма 4-6)
+crowd-reading               14    3    6    10285   2096  11104        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 2}
+    внимание: ot-lebona-do-identichnosti: 10506 симв вне цели 5500-8000
+    внимание: emocionalnoe-zarazhenie: 11104 симв вне цели 5500-8000
+    внимание: emocionalnoe-zarazhenie: разделов 7 (норма 4-6)
+    внимание: arhitektura-tolpy: 10697 симв вне цели 5500-8000
+    внимание: ritm-i-dvizhenie: 10727 симв вне цели 5500-8000
+    внимание: anatomia-ozhidania: 10869 симв вне цели 5500-8000
+    внимание: bunt-v-ocheredi: 10333 симв вне цели 5500-8000
+    внимание: sinhronizacia-zriteley: 9950 симв вне цели 5500-8000
+    внимание: anatomia-aplodismentov: 10237 симв вне цели 5500-8000
+    внимание: peshehodnie-potoki: 10171 симв вне цели 5500-8000
+    внимание: prazdnichnaya-tolpa: 10389 симв вне цели 5500-8000
+    внимание: mif-o-panike: 9737 симв вне цели 5500-8000
+    внимание: energia-protesta: 9074 симв вне цели 5500-8000
+cultural-gestures           14    4    6    10551   2898  11639        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 1}
+    внимание: nature-vs-nurture-debate: 10388 симв вне цели 5500-8000
+    внимание: nature-vs-nurture-debate: разделов 7 (норма 4-6)
+    внимание: evolution-of-emblems: 10967 симв вне цели 5500-8000
+    внимание: the-invisible-bubble: 10280 симв вне цели 5500-8000
+    внимание: touching-rules-and-taboos: 11557 симв вне цели 5500-8000
+    внимание: danger-of-direct-gaze: 10851 симв вне цели 5500-8000
+    внимание: the-smiling-paradox: 9871 симв вне цели 5500-8000
+    внимание: innocent-insults-ok-v: 8533 симв вне цели 5500-8000
+    внимание: left-hand-taboos: 11639 симв вне цели 5500-8000
+    внимание: insult-of-the-shoe-sole: 10740 симв вне цели 5500-8000
+    внимание: bowing-and-physical-hierarchy: 10445 симв вне цели 5500-8000
+    внимание: digital-nonverbals: 10657 симв вне цели 5500-8000
+    внимание: limits-of-profiling: 11264 симв вне цели 5500-8000
+emotional-iq                18    4    8    10493   2379  11238        0       1
+    ОШИБКА: запрещённая разметка: {'h3': 1}
+    внимание: ot-darvina-do-ekmana: 11139 симв вне цели 5500-8000
+    внимание: ot-darvina-do-ekmana: разделов 7 (норма 4-6)
+    внимание: mify-pop-kultury-obmani-menya: 10684 симв вне цели 5500-8000
+    внимание: revoluciya-lizy-feldman-barrett: 11205 симв вне цели 5500-8000
+    внимание: interocepciya-i-telo: 11191 симв вне цели 5500-8000
+    внимание: ulibka-dyushena-i-slezi: 9663 симв вне цели 5500-8000
+    внимание: mify-yazyka-tela: 10476 симв вне цели 5500-8000
+    внимание: mify-yazyka-tela: разделов 1 (норма 4-6)
+    внимание: effekt-kuleshova-i-vospriyatie: 8475 симв вне цели 5500-8000
+    внимание: socialniy-kontekst-i-auditoriya: 10235 симв вне цели 5500-8000
+    внимание: zerkalnie-neirony-mif-i-pravda: 11185 симв вне цели 5500-8000
+    внимание: zerkalnie-neirony-mif-i-pravda: разделов 7 (норма 4-6)
+    внимание: empaticheskoe-vigoranie: 10144 симв вне цели 5500-8000
+    внимание: empaticheskoe-vigoranie: разделов 7 (норма 4-6)
+    внимание: trudnosti-perevoda-nevidimie-emocii: 10511 симв вне цели 5500-8000
+    внимание: pravila-proyavleniya-chuvstv: 11078 симв вне цели 5500-8000
+    внимание: pravila-proyavleniya-chuvstv: разделов 7 (норма 4-6)
+    внимание: slovar-chuvstv-zachem-nuzhna-granulyarnost: 10118 симв вне цели 5500-8000
+    внимание: pereosmislenie-emociy: 11154 симв вне цели 5500-8000
+    внимание: pereosmislenie-emociy: разделов 7 (норма 4-6)
+    внимание: oshibka-dekarta-damasio: 11238 симв вне цели 5500-8000
+    внимание: racionalnoe-protiv-emocionalnogo: 9612 симв вне цели 5500-8000
+eyes-talk                   18    5    8    10381   2679  11626        0       0
+    внимание: cooperative-eye-hypothesis: 9908 симв вне цели 5500-8000
+    внимание: neurobiology-of-eye-contact: 10741 симв вне цели 5500-8000
+    внимание: neurobiology-of-eye-contact: разделов 7 (норма 4-6)
+    внимание: saccades-and-fixations: 9871 симв вне цели 5500-8000
+    внимание: saccades-and-fixations: разделов 7 (норма 4-6)
+    внимание: pupilometry-and-cognitive-load: 11214 симв вне цели 5500-8000
+    внимание: pupilometry-and-cognitive-load: разделов 7 (норма 4-6)
+    внимание: prolonged-stare-arousal: 10943 симв вне цели 5500-8000
+    внимание: prolonged-stare-arousal: разделов 7 (норма 4-6)
+    внимание: eye-contact-turn-taking: 10373 симв вне цели 5500-8000
+    внимание: eye-contact-turn-taking: разделов 8 (норма 4-6)
+    внимание: cognitive-disengagement: 10389 симв вне цели 5500-8000
+    внимание: social-anxiety-and-gaze: 9711 симв вне цели 5500-8000
+    внимание: debunking-nlp-eye-cues: 10823 симв вне цели 5500-8000
+    внимание: deception-and-gaze-behavior: 9733 симв вне цели 5500-8000
+    внимание: deception-and-gaze-behavior: разделов 7 (норма 4-6)
+    внимание: cultural-differences-gaze: 10128 симв вне цели 5500-8000
+    внимание: cultural-differences-gaze: разделов 7 (норма 4-6)
+    внимание: gender-and-power-dynamics: 11211 симв вне цели 5500-8000
+    внимание: gender-and-power-dynamics: разделов 7 (норма 4-6)
+    внимание: eye-tracking-reality: 11626 симв вне цели 5500-8000
+    внимание: eye-tracking-reality: разделов 7 (норма 4-6)
+    внимание: ai-and-emotion-recognition: 10336 симв вне цели 5500-8000
+    внимание: authentic-connection: 11397 симв вне цели 5500-8000
+    внимание: authentic-connection: разделов 7 (норма 4-6)
+    внимание: ecological-validity: 11237 симв вне цели 5500-8000
+    внимание: ecological-validity: разделов 7 (норма 4-6)
+fake-confidence             17    4    8     5729   5514   6154        2       0
+    внимание: intro: 5729 симв вне нормы intro/final 2000-4500
+    внимание: final: 5806 симв вне нормы intro/final 2000-4500
+feet-truth                  14    4    6    10093   2089  12165        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 1}
+    внимание: ot-savanny-do-ofisa-evolutsiya-reaktsiy: 11144 симв вне цели 5500-8000
+    внимание: mozg-i-kontrol-pochemu-zabyvaem-pro-nogi: 11351 симв вне цели 5500-8000
+    внимание: bazovye-reaktsii-zamiranie-begstvo-borba: 9815 симв вне цели 5500-8000
+    внимание: gravitatsiya-i-radost-antigravitatsionnye-dvizheniya: 9976 симв вне цели 5500-8000
+    внимание: kuda-ukazyvayut-stopy-vektor-vnimaniya: 9928 симв вне цели 5500-8000
+    внимание: territorialnye-markery-stoyka-i-shirina-shaga: 10211 симв вне цели 5500-8000
+    внимание: zamok-iz-nog-zakrytye-pozy-ili-udobstvo: 12165 симв > 12000
+    внимание: suetlivye-nogi-stress-skuka-ili-zdorove: 10231 симв вне цели 5500-8000
+    внимание: suetlivye-nogi-stress-skuka-ili-zdorove: разделов 7 (норма 4-6)
+    внимание: lovushka-odnogo-zhesta-pochemu-nelzya-chitat-kak-knigu: 10916 симв вне цели 5500-8000
+    внимание: kulturnye-razlichiya-v-povedenii-nog: 9656 симв вне цели 5500-8000
+    внимание: problema-vosproizvodimosti-i-kritika: 9379 симв вне цели 5500-8000
+    внимание: problema-vosproizvodimosti-i-kritika: разделов 7 (норма 4-6)
+    внимание: etichnoe-nablyudenie-kak-ispolzovat-znaniya: 10889 симв вне цели 5500-8000
+first-7-seconds             18    4    8    10371   3108  11977        0       0
+    внимание: myth-of-seven-seconds: 11977 симв вне цели 5500-8000
+    внимание: evolutionary-radar: 9916 симв вне цели 5500-8000
+    внимание: evolutionary-radar: разделов 7 (норма 4-6)
+    внимание: thin-slicing: 11179 симв вне цели 5500-8000
+    внимание: halo-effect: 10466 симв вне цели 5500-8000
+    внимание: reading-faces: 10218 симв вне цели 5500-8000
+    внимание: body-language-myths: 10237 симв вне цели 5500-8000
+    внимание: voice-and-timbre: 10313 симв вне цели 5500-8000
+    внимание: digital-and-olfactory: 10787 симв вне цели 5500-8000
+    внимание: implicit-bias: 11224 симв вне цели 5500-8000
+    внимание: cultural-context: 10429 симв вне цели 5500-8000
+    внимание: cultural-context: разделов 7 (норма 4-6)
+    внимание: priming-effect: 11093 симв вне цели 5500-8000
+    внимание: self-fulfilling-prophecy: 11657 симв вне цели 5500-8000
+    внимание: primacy-vs-recency: 9725 симв вне цели 5500-8000
+    внимание: neuroplasticity-of-relationships: 9599 симв вне цели 5500-8000
+    внимание: apologies-and-vulnerability: 9663 симв вне цели 5500-8000
+    внимание: long-term-overwrites: 10700 симв вне цели 5500-8000
+hands-tell                  14    4    6    10258   2415  11460        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 3}
+    внимание: ruki-i-mozg-evolyucionnaya-svyaz: 10078 симв вне цели 5500-8000
+    внимание: ruki-i-mozg-evolyucionnaya-svyaz: разделов 7 (норма 4-6)
+    внимание: anatomiya-otkrytosti-ladoni: 10706 симв вне цели 5500-8000
+    внимание: zhesty-illustratory-kak-ruki-pomogayut-dumat: 10645 симв вне цели 5500-8000
+    внимание: zhesty-illustratory-kak-ruki-pomogayut-dumat: разделов 7 (норма 4-6)
+    внимание: shpil-i-dominirovanie: 11460 симв вне цели 5500-8000
+    внимание: mif-skreshennyh-ruk: 10145 симв вне цели 5500-8000
+    внимание: modificirovannye-bariery: 9634 симв вне цели 5500-8000
+    внимание: ventralnaya-zashchita: 10236 симв вне цели 5500-8000
+    внимание: zastyvshie-ruki-effekt-zamiraniya: 10281 симв вне цели 5500-8000
+    внимание: zhesty-manipulyatory-peregruzka: 10510 симв вне цели 5500-8000
+    внимание: mikrozhesty-diskomforta: 10195 симв вне цели 5500-8000
+    внимание: lozh-i-ruki-spory: 10391 симв вне цели 5500-8000
+    внимание: kontekst-i-bazovaya-liniya: 11086 симв вне цели 5500-8000
+hidden-motives              18    4    8    10531   2455  11915        0       1
+    ОШИБКА: запрещённая разметка: {'h3': 1, 'список -': 2}
+    внимание: evoluciya-i-socialniy-mozg: 11213 симв вне цели 5500-8000
+    внимание: evoluciya-i-socialniy-mozg: разделов 7 (норма 4-6)
+    внимание: illyuziya-prozrachnosti: 11915 симв вне цели 5500-8000
+    внимание: illyuziya-prozrachnosti: разделов 1 (норма 4-6)
+    внимание: ierarhiya-i-spory-o-melochah: 9511 симв вне цели 5500-8000
+    внимание: ierarhiya-i-spory-o-melochah: разделов 7 (норма 4-6)
+    внимание: zapros-na-bezopasnost-i-kontrol: 10896 симв вне цели 5500-8000
+    внимание: teoriya-privyazannosti-v-razgovorah: 10124 симв вне цели 5500-8000
+    внимание: teoriya-privyazannosti-v-razgovorah: разделов 7 (норма 4-6)
+    внимание: zhaloba-kak-poisk-blizosti: 11438 симв вне цели 5500-8000
+    внимание: zashita-avtonomii-i-karpman: 10357 симв вне цели 5500-8000
+    внимание: teoriya-vezhlivosti-i-lica: 11419 симв вне цели 5500-8000
+    внимание: teoriya-vezhlivosti-i-lica: разделов 7 (норма 4-6)
+    внимание: zayavlennie-i-viyavlennie-predpochteniya: 10318 симв вне цели 5500-8000
+    внимание: zayavlennie-i-viyavlennie-predpochteniya: разделов 7 (норма 4-6)
+    внимание: socialnoe-dokazatelstvo-i-konformizm: 10813 симв вне цели 5500-8000
+    внимание: metasoobsheniya: 10862 симв вне цели 5500-8000
+    внимание: manipulyacii-bez-magii: 9522 симв вне цели 5500-8000
+    внимание: fundamentalnaya-oshibka-atribucii: 10598 симв вне цели 5500-8000
+    внимание: krizis-vosproizvodimosti: 11441 симв вне цели 5500-8000
+    внимание: kontekst-imeet-znachenie: 10464 симв вне цели 5500-8000
+    внимание: britva-henlona: 10339 симв вне цели 5500-8000
+interview-reading           18    4    8    10961   2490  11825        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 2}
+    внимание: thin-slicing-and-snap-judgments: 11794 симв вне цели 5500-8000
+    внимание: the-halo-and-horn-effects: 10400 симв вне цели 5500-8000
+    внимание: the-halo-and-horn-effects: разделов 7 (норма 4-6)
+    внимание: confirmation-bias-in-interviews: 9835 симв вне цели 5500-8000
+    внимание: confirmation-bias-in-interviews: разделов 7 (норма 4-6)
+    внимание: similarity-attraction-paradigm: 11825 симв вне цели 5500-8000
+    внимание: similarity-attraction-paradigm: разделов 8 (норма 4-6)
+    внимание: the-myth-of-the-lie-detector: 11544 симв вне цели 5500-8000
+    внимание: the-myth-of-the-lie-detector: разделов 7 (норма 4-6)
+    внимание: pop-psychology-vs-kinesics: 10990 симв вне цели 5500-8000
+    внимание: pop-psychology-vs-kinesics: разделов 8 (норма 4-6)
+    внимание: voice-pitch-and-competence: 11146 симв вне цели 5500-8000
+    внимание: voice-pitch-and-competence: разделов 7 (норма 4-6)
+    внимание: the-psychology-of-interview-anxiety: 10920 симв вне цели 5500-8000
+    внимание: the-psychology-of-interview-anxiety: разделов 7 (норма 4-6)
+    внимание: ingratiation-and-self-promotion: 10932 симв вне цели 5500-8000
+    внимание: ingratiation-and-self-promotion: разделов 7 (норма 4-6)
+    внимание: the-pratfall-effect: 9601 симв вне цели 5500-8000
+    внимание: the-pratfall-effect: разделов 7 (норма 4-6)
+    внимание: priming-and-environmental-factors: 11027 симв вне цели 5500-8000
+    внимание: priming-and-environmental-factors: разделов 7 (норма 4-6)
+    внимание: the-zoom-effect-virtual-interviews: 10106 симв вне цели 5500-8000
+    внимание: the-zoom-effect-virtual-interviews: разделов 7 (норма 4-6)
+    внимание: kahneman-unstructured-interviews: 11372 симв вне цели 5500-8000
+    внимание: kahneman-unstructured-interviews: разделов 7 (норма 4-6)
+    внимание: structured-interviews-and-validity: 11237 симв вне цели 5500-8000
+    внимание: structured-interviews-and-validity: разделов 7 (норма 4-6)
+    внимание: personality-traits-and-predictive-validity: 11438 симв вне цели 5500-8000
+    внимание: personality-traits-and-predictive-validity: разделов 7 (норма 4-6)
+    внимание: embracing-uncertainty: 10357 симв вне цели 5500-8000
+    внимание: embracing-uncertainty: разделов 7 (норма 4-6)
+lie-detector                18    4    8    10059   2987  11048        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 1, 'h3': 1}
+    внимание: evolution-of-deception: 9405 симв вне цели 5500-8000
+    внимание: the-pinocchio-syndrome: 10718 симв вне цели 5500-8000
+    внимание: the-pinocchio-syndrome: разделов 7 (норма 4-6)
+    внимание: coin-toss-accuracy: 10475 симв вне цели 5500-8000
+    внимание: nlp-and-eye-movement: 9982 симв вне цели 5500-8000
+    внимание: fight-flight-or-lie: 9310 симв вне цели 5500-8000
+    внимание: the-othello-error: 9511 симв вне цели 5500-8000
+    внимание: microexpressions-hype: 8674 симв вне цели 5500-8000
+    внимание: cultural-context: 10933 симв вне цели 5500-8000
+    внимание: the-heavy-brain: 10137 симв вне цели 5500-8000
+    внимание: reverse-storytelling: 9694 симв вне цели 5500-8000
+    внимание: reverse-storytelling: разделов 1 (норма 4-6)
+    внимание: words-of-deceit: 9884 симв вне цели 5500-8000
+    внимание: truth-bias: 10710 симв вне цели 5500-8000
+    внимание: the-polygraph-problem: 11048 симв вне цели 5500-8000
+    внимание: fmri-and-brain-scans: 10223 симв вне цели 5500-8000
+    внимание: neurodivergence-and-bias: 10457 симв вне цели 5500-8000
+    внимание: embracing-uncertainty: 10426 симв вне цели 5500-8000
+manipulation-radar          18    4    8    10498   2201  11543        1       1
+    ОШИБКА: запрещённая разметка: {'список -': 5, 'h3': 1}
+    внимание: from-persuasion-to-coercion: 10818 симв вне цели 5500-8000
+    внимание: from-persuasion-to-coercion: разделов 7 (норма 4-6)
+    внимание: cognitive-biases-as-targets: 11455 симв вне цели 5500-8000
+    внимание: power-of-authority-and-replications: 10985 симв вне цели 5500-8000
+    внимание: emotional-blackmail: 11081 симв вне цели 5500-8000
+    внимание: emotional-blackmail: разделов 8 (норма 4-6)
+    внимание: origins-and-epistemic-injustice: 9051 симв вне цели 5500-8000
+    внимание: stages-of-gaslighting: 9393 симв вне цели 5500-8000
+    внимание: workplace-and-systemic-gaslighting: 10277 симв вне цели 5500-8000
+    внимание: workplace-and-systemic-gaslighting: разделов 7 (норма 4-6)
+    внимание: myths-and-term-abuse: 10152 симв вне цели 5500-8000
+    внимание: illusion-of-scarcity: 10201 симв вне цели 5500-8000
+    внимание: neurobiology-of-stress: 11543 симв вне цели 5500-8000
+    внимание: neurobiology-of-stress: разделов 7 (норма 4-6)
+    внимание: dark-patterns-and-digital-urgency: 10824 симв вне цели 5500-8000
+    внимание: information-asymmetry: 10407 симв вне цели 5500-8000
+    внимание: microexpression-fallacy: 10590 симв вне цели 5500-8000
+    внимание: illusion-of-transparency: 11183 симв вне цели 5500-8000
+    внимание: epistemic-vigilance: 9903 симв вне цели 5500-8000
+    внимание: the-right-to-pause: 10654 симв вне цели 5500-8000
+    внимание: the-right-to-pause: разделов 1 (норма 4-6)
+micro-expressions           18    5    8     9943   2278  11393        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 3}
+    внимание: evolution-of-the-face: 9486 симв вне цели 5500-8000
+    внимание: universal-emotions-ekman: 10690 симв вне цели 5500-8000
+    внимание: fraction-of-a-second-mechanics: 9100 симв вне цели 5500-8000
+    внимание: seven-basic-emotions: 11393 симв вне цели 5500-8000
+    внимание: anatomy-of-anger-and-disgust: 9839 симв вне цели 5500-8000
+    внимание: fear-and-surprise: 9682 симв вне цели 5500-8000
+    внимание: duchenne-smile: 9699 симв вне цели 5500-8000
+    внимание: sadness-and-contempt: 9434 симв вне цели 5500-8000
+    внимание: sadness-and-contempt: разделов 7 (норма 4-6)
+    внимание: constructed-emotion-barrett: 11306 симв вне цели 5500-8000
+    внимание: context-is-everything: 10048 симв вне цели 5500-8000
+    внимание: myth-of-lie-detection: 10114 симв вне цели 5500-8000
+    внимание: othello-and-brokaw-errors: 10210 симв вне цели 5500-8000
+    внимание: face-blindness-and-superrecognizers: 11214 симв вне цели 5500-8000
+    внимание: intuition-vs-observation: 10743 симв вне цели 5500-8000
+    внимание: digital-era-and-masks: 10317 симв вне цели 5500-8000
+    внимание: ethical-empathy: 9373 симв вне цели 5500-8000
+mirror-effect               18    4    8    10066   2559  11981        0       0
+    внимание: ot-gipnoza-k-povsednevnosti: 9836 симв вне цели 5500-8000
+    внимание: eksperiment-chartrand-i-barga: 10490 симв вне цели 5500-8000
+    внимание: pozy-zhesty-i-mimika: 10095 симв вне цели 5500-8000
+    внимание: lingvisticheskoe-otzerkalivanie: 11981 симв вне цели 5500-8000
+    внимание: lingvisticheskoe-otzerkalivanie: разделов 7 (норма 4-6)
+    внимание: zerkalnye-nejrony-mif-ili-realnost: 11709 симв вне цели 5500-8000
+    внимание: empatiya-na-urovne-mozga: 10700 симв вне цели 5500-8000
+    внимание: socialnyj-klej: 9148 симв вне цели 5500-8000
+    внимание: effekt-svoego: 10872 симв вне цели 5500-8000
+    внимание: paradoks-simpatii: 8934 симв вне цели 5500-8000
+    внимание: finansovaya-vygoda: 9272 симв вне цели 5500-8000
+    внимание: tanec-svidaniya: 9535 симв вне цели 5500-8000
+    внимание: opasnost-gipersinhronizacii: 11138 симв вне цели 5500-8000
+    внимание: razoblachenie-yazyka-tela: 10130 симв вне цели 5500-8000
+    внимание: sboi-v-otzerkalivanii: 10332 симв вне цели 5500-8000
+    внимание: iskusstvennoe-otzerkalivanie: 10037 симв вне цели 5500-8000
+    внимание: granicy-iskrennosti: 9776 симв вне цели 5500-8000
+negotiation-faces           18    4    8    10157   2495  11597        1       1
+    ОШИБКА: запрещённая разметка: {'список -': 4, 'h3': 1}
+    внимание: myth-of-body-language: 11597 симв вне цели 5500-8000
+    внимание: baseline-and-context: 10785 симв вне цели 5500-8000
+    внимание: cognitive-load-in-negotiations: 9976 симв вне цели 5500-8000
+    внимание: leakage-of-doubt: 11050 симв вне цели 5500-8000
+    внимание: microexpressions-and-limits: 11093 симв вне цели 5500-8000
+    внимание: eyes-and-gaze-shifts: 10447 симв вне цели 5500-8000
+    внимание: freeze-flight-fight-table: 10125 симв вне цели 5500-8000
+    внимание: shift-to-relaxation: 10616 симв вне цели 5500-8000
+    внимание: linguistic-hedging: 9927 симв вне цели 5500-8000
+    внимание: vocal-shifts-and-pauses: 9697 симв вне цели 5500-8000
+    внимание: pronoun-shift-i-to-we: 9508 симв вне цели 5500-8000
+    внимание: questions-and-reframing: 8777 симв вне цели 5500-8000
+    внимание: anger-to-acceptance: 10189 симв вне цели 5500-8000
+    внимание: ego-depletion-and-timing: 10652 симв вне цели 5500-8000
+    внимание: cross-cultural-differences: 9854 симв вне цели 5500-8000
+    внимание: cross-cultural-differences: разделов 1 (норма 4-6)
+    внимание: confirmation-bias-and-synthesis: 10487 симв вне цели 5500-8000
+online-reading              20    4    8     6017   4765   9012        0       0
+    внимание: intro: 4925 симв вне нормы intro/final 2000-4500
+    внимание: what-the-camera-cuts-off: 9012 симв вне цели 5500-8000
+    внимание: bandwidth-of-human-perception: 8810 симв вне цели 5500-8000
+    внимание: social-cue-reduction: 8817 симв вне цели 5500-8000
+    внимание: hyperpersonal-communication: 8664 симв вне цели 5500-8000
+    внимание: compression-and-microexpressions: 8001 симв вне цели 5500-8000
+    внимание: resolution-and-emotion: разделов 8 (норма 4-6)
+    внимание: silence-in-voice-messages: 5415 симв вне цели 5500-8000
+    внимание: voice-message-theater: разделов 7 (норма 4-6)
+    внимание: context-of-the-channel: 5110 симв вне цели 5500-8000
+    внимание: digital-reading-checklist: 5456 симв вне цели 5500-8000
+    внимание: digital-reading-checklist: разделов 8 (норма 4-6)
+    внимание: async-expectation: 4765 симв вне цели 5500-8000
+    внимание: async-expectation: разделов 7 (норма 4-6)
+    внимание: final: 4785 симв вне нормы intro/final 2000-4500
+pause-power                 18    4    8    10305   3019  11656        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 2}
+    внимание: nevozmozhno-ne-obshchatsya: 9546 симв вне цели 5500-8000
+    внимание: mozg-na-pauze: 10305 симв вне цели 5500-8000
+    внимание: kulturnaya-hronemika: 10673 симв вне цели 5500-8000
+    внимание: mif-ob-universalnyh-markerah: 10459 симв вне цели 5500-8000
+    внимание: kognitivniy-podhod-k-lzhi: 9850 симв вне цели 5500-8000
+    внимание: na-konchike-yazyka: 10542 симв вне цели 5500-8000
+    внимание: kamennaya-stena: 10707 симв вне цели 5500-8000
+    внимание: takticheskaya-pauza: 9945 симв вне цели 5500-8000
+    внимание: kriminalistika-i-oshibka-otello: 10305 симв вне цели 5500-8000
+    внимание: travma-i-nevurazimoje: 10140 симв вне цели 5500-8000
+    внимание: iluziya-yasnovideniya: 11656 симв вне цели 5500-8000
+    внимание: iskusstvo-vyderzhivat-pauzu: 10217 симв вне цели 5500-8000
+    внимание: pravo-na-molchanie: 10807 симв вне цели 5500-8000
+    внимание: zerkalo-proekciy: 10493 симв вне цели 5500-8000
+    внимание: ekologiya-obsheniya: 10655 симв вне цели 5500-8000
+    внимание: za-predelami-slov: 9953 симв вне цели 5500-8000
+poker-face                  18    4    8     6195   4569   8145        2       0
+    внимание: intro: 4658 симв вне нормы intro/final 2000-4500
+    внимание: control-zones: 8145 симв вне цели 5500-8000
+    внимание: cost-of-the-mask: 4889 симв вне цели 5500-8000
+    внимание: voice-while-masked: разделов 7 (норма 4-6)
+    внимание: breathing-first: разделов 7 (норма 4-6)
+    внимание: body-before-face: разделов 7 (норма 4-6)
+    внимание: posture-status: разделов 7 (норма 4-6)
+    внимание: preparation-scripts: разделов 8 (норма 4-6)
+    внимание: emotional-labor: разделов 7 (норма 4-6)
+    внимание: mask-as-habit: разделов 7 (норма 4-6)
+    внимание: recognizing-mask: разделов 7 (норма 4-6)
+    внимание: final: 4569 симв вне нормы intro/final 2000-4500
+power-poses                 18    4    8    10695   2883  12039        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 1}
+    внимание: evolution-of-upright-posture: 11646 симв вне цели 5500-8000
+    внимание: body-language-in-animal-kingdom: 10155 симв вне цели 5500-8000
+    внимание: body-language-in-animal-kingdom: разделов 7 (норма 4-6)
+    внимание: how-body-guides-mind: 10327 симв вне цели 5500-8000
+    внимание: physiology-of-confidence: 11061 симв вне цели 5500-8000
+    внимание: physiology-of-confidence: разделов 7 (норма 4-6)
+    внимание: the-experiment-that-changed-the-world: 9916 симв вне цели 5500-8000
+    внимание: replication-crisis: 10685 симв вне цели 5500-8000
+    внимание: hormone-illusion-vs-reality: 9846 симв вне цели 5500-8000
+    внимание: postural-feedback-effect: 11737 симв вне цели 5500-8000
+    внимание: anatomy-of-high-status: 11319 симв вне цели 5500-8000
+    внимание: the-submission-trap: 10919 симв вне цели 5500-8000
+    внимание: posture-across-cultures: 12039 симв > 12000
+    внимание: myth-of-reading-people: 9770 симв вне цели 5500-8000
+    внимание: myth-of-reading-people: разделов 7 (норма 4-6)
+    внимание: the-iposture-epidemic: 11432 симв вне цели 5500-8000
+    внимание: the-iposture-epidemic: разделов 7 (норма 4-6)
+    внимание: posture-and-digital-confidence: 10766 симв вне цели 5500-8000
+    внимание: enclothed-cognition-and-environment: 9618 симв вне цели 5500-8000
+    внимание: limits-of-postures-influence: 10706 симв вне цели 5500-8000
+read-people                 18    4    8     9864   3037  11659        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 1}
+    внимание: limbicheskaya-sistema-i-instinkti: 8951 симв вне цели 5500-8000
+    внимание: chestnie-nogi-i-zashitnie-reakcii: 8477 симв вне цели 5500-8000
+    внимание: mifi-o-skreshennih-rukah: 10002 симв вне цели 5500-8000
+    внимание: proksemika-i-kontekst: 10649 симв вне цели 5500-8000
+    внимание: pol-ekman-i-plemya-fore: 9274 симв вне цели 5500-8000
+    внимание: mikrovirazheniya-lica: 9152 симв вне цели 5500-8000
+    внимание: revoluciya-lizi-feldman-barrett: 10488 симв вне цели 5500-8000
+    внимание: kultura-i-kontekst-emocij: 10131 симв вне цели 5500-8000
+    внимание: mif-o-poligrafe: 9693 симв вне цели 5500-8000
+    внимание: kognitivnaya-nagruzka: 11659 симв вне цели 5500-8000
+    внимание: paralingvistika: 8539 симв вне цели 5500-8000
+    внимание: lingvisticheskie-markeri: 10755 симв вне цели 5500-8000
+    внимание: kognitivnie-iskazheniya-v-obchenii: 10524 симв вне цели 5500-8000
+    внимание: illyuziya-prozrachnosti: 9726 симв вне цели 5500-8000
+    внимание: emocionalnij-intellekt: 10312 симв вне цели 5500-8000
+    внимание: sintez-dannyh: 10611 симв вне цели 5500-8000
+sadness-hidden              18    4    8     5658   5500   6148        1       0
+    внимание: intro: 5556 симв вне нормы intro/final 2000-4500
+    внимание: final: 5909 симв вне нормы intro/final 2000-4500
+sales-psychology            18    4    8     5873   5523   6269        1       0
+    внимание: intro: 5542 симв вне нормы intro/final 2000-4500
+    внимание: final: 6229 симв вне нормы intro/final 2000-4500
+smile-types                 18    4    8    10445   2253  12157        0       1
+    ОШИБКА: запрещённая разметка: {'список -': 1, 'h3': 1}
+    внимание: evolution-of-smile: 10629 симв вне цели 5500-8000
+    внимание: facial-anatomy: 10427 симв вне цели 5500-8000
+    внимание: duchenne-experiments: 10928 симв вне цели 5500-8000
+    внимание: duchenne-smile: 11617 симв вне цели 5500-8000
+    внимание: polite-social-smile: 10464 симв вне цели 5500-8000
+    внимание: submission-fear-smile: 9726 симв вне цели 5500-8000
+    внимание: submission-fear-smile: разделов 7 (норма 4-6)
+    внимание: aggression-contempt-smile: 9272 симв вне цели 5500-8000
+    внимание: aggression-contempt-smile: разделов 7 (норма 4-6)
+    внимание: miserable-pain-smile: 9336 симв вне цели 5500-8000
+    внимание: ekman-fore-tribe: 9667 симв вне цели 5500-8000
+    внимание: microexpressions-leakage: 12157 симв > 12000
+    внимание: barrett-constructed-emotion: 10687 симв вне цели 5500-8000
+    внимание: barrett-constructed-emotion: разделов 1 (норма 4-6)
+    внимание: fridlund-behavioral-ecology: 10296 симв вне цели 5500-8000
+    внимание: cultural-differences-smile: 11000 симв вне цели 5500-8000
+    внимание: emotional-labor-service: 11099 симв вне цели 5500-8000
+    внимание: emotional-labor-service: разделов 7 (норма 4-6)
+    внимание: botox-ai-facial-reading: 9083 симв вне цели 5500-8000
+    внимание: illusion-of-control-lie-detection: 10752 симв вне цели 5500-8000
+stress-signals              14    3    6     9983   2288  12720        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 1}
+    внимание: evolution-of-stress: 9370 симв вне цели 5500-8000
+    внимание: autonomic-storm: 12391 симв > 12000
+    внимание: microexpressions-debate: 12720 симв > 12000
+    внимание: eyes-and-jaws: 10062 симв вне цели 5500-8000
+    внимание: freeze-and-fidget: 9902 симв вне цели 5500-8000
+    внимание: barriers-and-adaptors: 10752 симв вне цели 5500-8000
+    внимание: vocal-markers: 9904 симв вне цели 5500-8000
+    внимание: linguistics-of-stress: 9691 симв вне цели 5500-8000
+    внимание: othello-error: 10819 симв вне цели 5500-8000
+    внимание: cultural-differences: 10211 симв вне цели 5500-8000
+    внимание: burnout-signals: 9859 симв вне цели 5500-8000
+    внимание: empathy-without-burnout: 10151 симв вне цели 5500-8000
+text-tells                  14    3    6    10029   2492  12069        0       2
+    ОШИБКА: глав 14, нужно 15-21
+    ОШИБКА: запрещённая разметка: {'список -': 3, 'h3': 1}
+    внимание: tochka-agressii-i-mnogotochie: 10209 симв вне цели 5500-8000
+    внимание: opechatki-i-arhitektura-abzacev: 9202 симв вне цели 5500-8000
+    внимание: tajming-i-skorost-otveta: 10668 симв вне цели 5500-8000
+    внимание: pauzy-kak-detektor-lzhi: 9967 симв вне цели 5500-8000
+    внимание: evolyuciya-cifrovyh-emocij: 12069 симв > 12000
+    внимание: skrytye-smysly-v-emodzi: 9620 симв вне цели 5500-8000
+    внимание: bolshaya-pyaterka-v-perepiske: 10091 симв вне цели 5500-8000
+    внимание: bolshaya-pyaterka-v-perepiske: разделов 1 (норма 4-6)
+    внимание: vozrast-status-i-cifrovye-dialekty: 10877 симв вне цели 5500-8000
+    внимание: gosting-i-orbiting: 9914 симв вне цели 5500-8000
+    внимание: temnaya-triada-v-perepiske: 10632 симв вне цели 5500-8000
+    внимание: lovushki-cifrovogo-profajlinga: 9669 симв вне цели 5500-8000
+    внимание: ekologichnaya-cifrovaya-kommunikaciya: 10137 симв вне цели 5500-8000
+voice-tone                  18    4    8     9950   2581  11085        0       0
+    внимание: anatomy-of-sound-generation: 11002 симв вне цели 5500-8000
+    внимание: evolutionary-purpose-of-prosody: 10069 симв вне цели 5500-8000
+    внимание: timbre-and-anatomical-identity: 10063 симв вне цели 5500-8000
+    внимание: timbre-and-anatomical-identity: разделов 7 (норма 4-6)
+    внимание: hormones-and-vocal-pitch: 9716 симв вне цели 5500-8000
+    внимание: hormones-and-vocal-pitch: разделов 7 (норма 4-6)
+    внимание: acoustic-profiles-of-basic-emotions: 10887 симв вне цели 5500-8000
+    внимание: stress-and-microtremors: 10517 симв вне цели 5500-8000
+    внимание: sound-of-power-and-dominance: 9255 симв вне цели 5500-8000
+    внимание: fatigue-depression-and-voice: 10349 симв вне цели 5500-8000
+    внимание: limits-of-vocal-control: 9973 симв вне цели 5500-8000
+    внимание: cognitive-load-and-speech-patterns: 10694 симв вне цели 5500-8000
+    внимание: cognitive-load-and-speech-patterns: разделов 7 (норма 4-6)
+    внимание: voice-stress-analysis-myths: 11085 симв вне цели 5500-8000
+    внимание: deception-and-acoustic-cues: 9006 симв вне цели 5500-8000
+    внимание: ai-voice-emotion-recognition: 9784 симв вне цели 5500-8000
+    внимание: cultural-differences-in-prosody: 9687 симв вне цели 5500-8000
+    внимание: the-danger-of-confirmation-bias: 9928 симв вне цели 5500-8000
+    внимание: the-danger-of-confirmation-bias: разделов 7 (норма 4-6)
+    внимание: ethics-of-acoustic-profiling: 9796 симв вне цели 5500-8000
+--------------------------------------------------------------------------------------
+Всего ошибок: 28

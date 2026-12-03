@@ -1,0 +1,38 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "bun scripts/preview-server.ts",
+      "startServerReadyPattern": "Preview on",
+      "startServerReadyTimeout": 30000,
+      "url": [
+        "http://127.0.0.1:3000/",
+        "http://127.0.0.1:3000/catalog",
+        "http://127.0.0.1:3000/courses/read-people",
+        "http://127.0.0.1:3000/courses/read-people/mif-o-poligrafe",
+        "http://127.0.0.1:3000/directions/psychology",
+        "http://127.0.0.1:3000/about",
+        "http://127.0.0.1:3000/my",
+        "http://127.0.0.1:3000/login"
+      ],
+      "numberOfRuns": 1,
+      "settings": {
+        "onlyCategories": ["accessibility"],
+        "chromeFlags": "--headless=new --no-sandbox --disable-gpu"
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:accessibility": [
+          "error",
+          {
+            "minScore": 1
+          }
+        ]
+      }
+    },
+    "upload": {
+      "target": "filesystem",
+      "outputDir": ".lighthouseci"
+    }
+  }
+}

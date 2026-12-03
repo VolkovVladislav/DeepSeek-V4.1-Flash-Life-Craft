@@ -1,0 +1,265 @@
+{
+  "slug": "interview-reading",
+  "description": "Собеседование — это не просто диалог, а сложный психологический театр, где обе стороны действуют в условиях стресса и когнитивных искажений. Этот курс разбирает механику оценки людей через призму науки, отделяя популярные мифы о языке тела от реальных исследований поведенческой психологии. Вы узнаете, как формируется первое впечатление, почему интервьюеры ошибаются и какие скрытые факторы определяют финальное решение.",
+  "audience": [
+    "Специалисты и руководители, желающие понять скрытые механизмы найма",
+    "HR-менеджеры и рекрутеры, стремящиеся снизить влияние собственных предубеждений",
+    "Люди, увлеченные поведенческой психологией и критическим мышлением",
+    "Кандидаты, которые хотят снизить тревожность перед интервью через понимание процесса"
+  ],
+  "outcomes": [
+    "Распознавать когнитивные искажения (эффект ореола, предвзятость подтверждения) в процессе оценки людей",
+    "Отделять научно доказанные факты о невербальном поведении от поп-психологических мифов",
+    "Понимать ограничения человеческой интуиции при прогнозировании успешности кандидата",
+    "Знать, как контекст, среда и стресс искажают восприятие личностных качеств",
+    "Оценивать сильные и слабые стороны неструктурированных и структурированных интервью"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Иллюзия объективности и ловушки разума",
+      "summary": "На этой неделе мы разберем, как формируется первое впечатление, почему мы доверяем своей интуиции больше, чем фактам, и какие когнитивные искажения управляют процессом найма.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Анатомия первого впечатления",
+          "text": "Разбираем концепцию быстрых суждений. Как мозг сканирует незнакомца за доли секунды и к чему это приводит.",
+          "chapters": [
+            {
+              "slug": "thin-slicing-and-snap-judgments",
+              "title": "Тонкие срезы: почему 10 секунд решают всё",
+              "minutes": 9
+            },
+            {
+              "slug": "the-halo-and-horn-effects",
+              "title": "Эффекты ореола и рогов в оценке людей",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "По разные стороны баррикад: системные ошибки",
+          "text": "Исследуем, почему интервьюеры склонны нанимать 'своих копий' и как ожидания формируют реальность.",
+          "chapters": [
+            {
+              "slug": "confirmation-bias-in-interviews",
+              "title": "Предвзятость подтверждения: как мы ищем то, во что уже верим",
+              "minutes": 7
+            },
+            {
+              "slug": "similarity-attraction-paradigm",
+              "title": "Почему мы нанимаем клонов: парадигма сходства",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Мифы и реальность невербальной коммуникации",
+      "summary": "Деконструируем поп-психологические мифы о языке тела. Изучим, что современная наука на самом деле знает о лжи, стрессе и скрытых сигналах.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Разоблачение 'чтения по позам'",
+          "text": "Отделяем науку от беллетристики: почему скрещенные руки не всегда означают закрытость, а микровыражения не делают вас детектором лжи.",
+          "chapters": [
+            {
+              "slug": "the-myth-of-the-lie-detector",
+              "title": "Миф о человеке-детекторе лжи",
+              "minutes": 9
+            },
+            {
+              "slug": "pop-psychology-vs-kinesics",
+              "title": "Язык тела: наука против глянцевых журналов",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Стресс, голос и подлинные сигналы",
+          "text": "Как физиология стресса искажает поведение на интервью и что на самом деле транслируют параметры голоса.",
+          "chapters": [
+            {
+              "slug": "voice-pitch-and-competence",
+              "title": "Голос разума: акустика и восприятие компетентности",
+              "minutes": 8
+            },
+            {
+              "slug": "the-psychology-of-interview-anxiety",
+              "title": "Маска тревоги: как стресс искажает характер",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Управление впечатлением и сила контекста",
+      "summary": "Изучим социальный театр собеседования. Как кандидаты манипулируют восприятием, и как температура чашки кофе может повлиять на решение о найме.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Театр социальной желательности",
+          "text": "Техники самопрезентации: почему чрезмерная безупречность отталкивает, а умеренная лесть работает.",
+          "chapters": [
+            {
+              "slug": "ingratiation-and-self-promotion",
+              "title": "Тактики влияния: заискивание и самовосхваление",
+              "minutes": 8
+            },
+            {
+              "slug": "the-pratfall-effect",
+              "title": "Эффект оплошности: парадокс идеального кандидата",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Невидимая рука среды",
+          "text": "Удивительные исследования того, как физический мир, время суток и технологии незаметно диктуют нам решения.",
+          "chapters": [
+            {
+              "slug": "priming-and-environmental-factors",
+              "title": "Прайминг и контекст: как среда делает выбор за нас",
+              "minutes": 8
+            },
+            {
+              "slug": "the-zoom-effect-virtual-interviews",
+              "title": "Экранный барьер: психология виртуальных собеседований",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Научный подход к оценке и пределы познания",
+      "summary": "Разбираем, почему алгоритмы лучше интуиции, что действительно может предсказать успех человека на работе и почему мы никогда не сможем прочитать человека на 100%.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Интуиция против алгоритмов",
+          "text": "Эпичная битва между структурой и экспертным чутьем. Спойлер: интуиция почти всегда проигрывает.",
+          "chapters": [
+            {
+              "slug": "kahneman-unstructured-interviews",
+              "title": "Смерть неструктурированного интервью",
+              "minutes": 8
+            },
+            {
+              "slug": "structured-interviews-and-validity",
+              "title": "Структура спасает: поведенческие якоря",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Пределы предсказуемости",
+          "text": "Черты личности, тесты и экзистенциальная неопределенность. Можно ли вообще измерить потенциал человека?",
+          "chapters": [
+            {
+              "slug": "personality-traits-and-predictive-validity",
+              "title": "Личность в цифрах: 'Большая пятерка' и рабочие результаты",
+              "minutes": 8
+            },
+            {
+              "slug": "embracing-uncertainty",
+              "title": "Примирение с хаосом: почему нельзя прочитать человека на 100%",
+              "minutes": 8
+            },
+            {
+              "slug": "panel-stress-interviews",
+              "title": "Панельное и стресс-интервью: что видно за давлением",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Даниэль Канеман. Думай медленно... решай быстро (2011)",
+    "Малкольм Гладуэлл. Озарение. Сила мгновенных решений (2005)",
+    "Олдерт Фрай. Детекция лжи и обмана (2008)",
+    "Леонард Млодинов. (Не)совершенная случайность (2008)"
+  ],
+  "sources": [
+    "Kahneman, D. Thinking, Fast and Slow. Farrar, Straus and Giroux, 2011.",
+    "Ambady, N., & Rosenthal, R. Half a minute: Predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness. Journal of Personality and Social Psychology, 1993.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "Highhouse, S. Stubborn Reliance on Intuition and Subjectivity in Employee Selection. Industrial and Organizational Psychology, 2008.",
+    "Latham, G. P., & Saari, L. M. Application of social-learning theory to training supervisors through behavioral modeling. Journal of Applied Psychology, 1979.",
+    "Schmidt, F. L., & Hunter, J. E. The validity and utility of selection methods in personnel psychology. Psychological Bulletin, 1998.",
+    "Ambady, N., & Rosenthal, R. (1993). Half a minute: Predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness. Journal of Personality and Social Psychology.",
+    "Fiske, S. T., Cuddy, A. J., & Glick, P. (2007). Universal dimensions of social cognition: Warmth and competence. Trends in Cognitive Sciences.",
+    "Bernieri, F. J., Gillis, J. S., Davis, J. M., & Grahe, J. E. (1996). Dyad rapport and the accuracy of its judgment across situations: A lens model analysis. Journal of Personality and Social Psychology.",
+    "Gladwell, M. (2005). Blink: The power of thinking without thinking. Little, Brown and Company.",
+    "Thorndike, E. L. \"A constant error in psychological ratings.\" Journal of Applied Psychology, 1920.",
+    "Hamermesh, D. S. \"Beauty Pays: Why Attractive People Are More Successful.\" Princeton University Press, 2011.",
+    "Rosenzweig, P. \"The Halo Effect... and the Eight Other Business Delusions That Deceive Managers.\" Free Press, 2007.",
+    "Rosenthal R., Jacobson L. Pygmalion in the classroom. The Urban Review, 1968.",
+    "Snyder M., Swann W. B. Hypothesis-testing processes in social interaction. Journal of Personality and Social Psychology, 1978.",
+    "Word C. O., Zanna M. P., Cooper J. The nonverbal mediation of self-fulfilling prophecies in interracial interaction. Journal of Experimental Social Psychology, 1974.",
+    "Hogarth R. M. Educating Intuition. University of Chicago Press, 2001.",
+    "Byrne, D. (1971). The Attraction Paradigm. Academic Press.",
+    "Rivera, L. A. (2015). Pedigree: How Elite Students Get Elite Jobs. Princeton University Press.",
+    "Phillips, K. W. (2014). How Diversity Makes Us Smarter. Scientific American.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Wiseman, R., et al. (2012). The Eyes Don't Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Navarro, J. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins.",
+    "Birdwhistell, R. L. (1970). Kinesics and Context: Essays on Body Motion Communication. University of Pennsylvania Press.",
+    "Simmons, J. P., & Simonsohn, U. (2017). Power Posing: P-Curving the Evidence. Psychological Science.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. (2013). Nonverbal Communication in Human Interaction. Cengage Learning.",
+    "Klofstad, C. A., Anderson, R. C., & Peters, S. (2012). Sounds like a winner: voice pitch influences perception of leadership capacity in both men and women. Proceedings of the Royal Society B: Biological Sciences.",
+    "Mayew, W. J., & Venkatachalam, M. (2012). The power of voice: Managerial affective states and future firm performance. The Journal of Finance.",
+    "Lev-Ari, S., & Keysar, B. (2010). Why don't we believe non-native speakers? The influence of accent on credibility. Journal of Experimental Social Psychology.",
+    "Млодинов Л. (Не)осознанное. Как бессознательный ум управляет нашим поведением. — Livebook, 2012.",
+    "Sapolsky, R. M. (2004). Why Zebras Don't Get Ulcers: The Acclaimed Guide to Stress, Stress-Related Diseases, and Coping.",
+    "Dickerson, S. S., & Kemeny, M. E. (2004). Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research. Psychological Bulletin.",
+    "Levashina, J., Hartwell, C. J., Morgeson, F. P., & Campion, M. A. (2014). The structured employment interview: Narrative and quantitative review of the research literature. Personnel Psychology.",
+    "Highhouse, S. (2008). Stubborn reliance on intuition and subjectivity in employee selection. Industrial and Organizational Psychology.",
+    "Goffman, E. (1959). The Presentation of Self in Everyday Life. Anchor Books.",
+    "Higgins, C. A., & Judge, T. A. (2004). The effect of applicant influence tactics on recruiter perceptions of fit and hiring recommendations: a field study. Journal of Applied Psychology, 89(4), 622-632.",
+    "Sezer, O., Gino, F., & Norton, M. I. (2018). Humblebragging: A distinct—and ineffective—self-presentation strategy. Journal of Personality and Social Psychology, 114(1), 52-74.",
+    "Jones, E. E., & Pittman, T. S. (1982). Toward a general theory of strategic self-presentation. Psychological perspectives on the self, 1(1), 231-262.",
+    "Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science, 4(6), 227-228.",
+    "Аронсон Э. Общественное животное. Введение в социальную психологию. — М.: Аспект Пресс, 2006.",
+    "Грант А. Подумайте еще раз. Сила знания о незнании. — М.: Манн, Иванов и Фербер, 2022.",
+    "Festinger, L. (1954). A Theory of Social Comparison Processes. Human Relations, 7(2), 117-140.",
+    "Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322(5901), 606-607.",
+    "Ackerman, J. M., Nocera, C. C., & Bargh, J. A. (2010). Incidental haptic sensations influence social judgments and decisions. Science, 328(5986), 1712-1715.",
+    "Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. Proceedings of the National Academy of Sciences, 108(17), 6889-6892.",
+    "Канеман, Д. (2014). Думай медленно... решай быстро. АСТ.",
+    "Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. Technology, Mind, and Behavior.",
+    "Newman, E. J., & Schwarz, N. (2018). Good sound, good research: How audio quality influences perceptions of the research and researcher. Science Communication.",
+    "Sears, G. J., Zhang, H., Wiesner, W. H., Hackett, R. D., & Yuan, Y. (2013). A comparative assessment of videoconference and face-to-face employment interviews. Management Decision.",
+    "Duval, S., & Wicklund, R. A. (1972). A theory of objective self awareness. Academic Press.",
+    "Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. Psychological Bulletin, 124(2), 262–274.",
+    "Meehl, P. E. (1954). Clinical versus statistical prediction: A theoretical analysis and a review of the evidence. University of Minnesota Press.",
+    "Latham, G. P., Saari, L. M., Pursell, E. D., & Campion, M. A. (1980). The situational interview. Journal of Applied Psychology.",
+    "Wernimont, P. F., & Campbell, J. P. (1968). Signs, samples, and criteria. Journal of Applied Psychology.",
+    "Macan, T. (2009). The employment interview: A review of current studies and directions for future research. Human Resource Management Review.",
+    "Barrick, M. R., & Mount, M. K. (1991). The Big Five personality dimensions and job performance: a meta-analysis. Personnel Psychology.",
+    "Grant, A. M., Gino, F., & Hofmann, D. A. (2011). Reversing the Extraverted Leadership Advantage: The Role of Employee Proactivity. Academy of Management Journal.",
+    "Paul, A. M. (2004). The Cult of Personality Testing: How Personality Tests Are Leading Us to Miseducate Our Children, Mismanage Our Companies, and Misunderstand Ourselves. Free Press.",
+    "Costa, P. T., & McCrae, R. R. (1992). Revised NEO Personality Inventory (NEO-PI-R) and NEO Five-Factor Inventory (NEO-FFI) manual. Psychological Assessment Resources.",
+    "Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In Advances in experimental social psychology.",
+    "Mischel, W. (1968). Personality and assessment. Wiley.",
+    "Kruglanski, A. W., & Webster, D. M. (1996). Motivated closing of the mind: \"Seizing\" and \"freezing\". Psychological Review.",
+    "Langer, E. J. (1975). The illusion of control. Journal of Personality and Social Psychology.",
+    "Tetlock, P. E. (2005). Expert Political Judgment: How Good Is It? How Can We Know? Princeton University Press."
+  ]
+}

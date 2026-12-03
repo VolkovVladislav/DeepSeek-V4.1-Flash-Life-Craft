@@ -1,0 +1,258 @@
+{
+  "slug": "child-signals",
+  "description": "Курс исследует скрытый язык тела, мимики и жестов от младенчества до подросткового возраста через призму нейробиологии, эволюционной и возрастной психологии. Мы отойдём от антинаучных мифов поп-психологии и разберёмся, как физиология, социальный контекст и развитие мозга на самом деле формируют невербальное поведение детей.",
+  "audience": [
+    "Родители, стремящиеся лучше понимать эмоциональное состояние своих детей",
+    "Педагоги, воспитатели и учителя, работающие с детскими и подростковыми коллективами",
+    "Начинающие психологи и специалисты помогающих профессий",
+    "Все, кто интересуется научным подходом к невербальной коммуникации и поведенческой психологии"
+  ],
+  "outcomes": [
+    "Способность отличать научно обоснованные факты о языке тела от популярных, но ложных стереотипов",
+    "Понимание эволюционных и нейробиологических причин изменения поведения в разные периоды взросления",
+    "Умение распознавать микросигналы стресса, тревоги и эмоциональной перегрузки у детей и подростков",
+    "Навык контекстуального анализа: оценка поведения с учётом базовой линии, среды и нейроотличий",
+    "Осознание собственных невербальных сигналов и их влияния на реакцию ребёнка"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. От инстинктов к смыслу: фундамент невербальной коммуникации (0-6 лет)",
+      "summary": "Вы узнаете об эволюционных корнях мимики, поймёте, как формируется эмоциональная связь без слов, и рассмотрите научные дебаты о врождённости эмоций.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. До появления слов: эволюция и выживание",
+          "text": "Разбираем биологические механизмы, заставляющие младенцев взаимодействовать с миром с первых дней жизни.",
+          "chapters": [
+            {
+              "slug": "chapter-1-evolution-of-signals",
+              "title": "Глава 1. Биологический чертёж: зачем младенцу мимика?",
+              "minutes": 8
+            },
+            {
+              "slug": "chapter-2-still-face-and-attachment",
+              "title": "Глава 2. Микроинтеракции и архитектура привязанности",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Рождение намерений: жесты и саморегуляция",
+          "text": "Изучаем переход от инстинктов к осознанной невербальной коммуникации у дошкольников.",
+          "chapters": [
+            {
+              "slug": "chapter-3-pointing-and-shared-attention",
+              "title": "Глава 3. Указательный жест: революция в сознании",
+              "minutes": 7
+            },
+            {
+              "slug": "chapter-4-stress-and-body-preschoolers",
+              "title": "Глава 4. Тело в стрессе: соматические сигналы дошкольников",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Школьные годы: социальная маскировка и динамика групп",
+      "summary": "Исследуем, как дети учатся скрывать свои настоящие чувства, лгать и использовать пространство для выстраивания социальной иерархии.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Искусство утаивания: правда, ложь и утечка эмоций",
+          "text": "Как развивающийся мозг школьника осваивает сложнейший навык — способность не показывать то, что чувствуешь.",
+          "chapters": [
+            {
+              "slug": "chapter-5-children-and-deception",
+              "title": "Глава 5. Когда и почему дети учатся лгать?",
+              "minutes": 8
+            },
+            {
+              "slug": "chapter-6-emotional-leakage-and-masking",
+              "title": "Глава 6. Микровыражения и маскировка чувств",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Законы детской площадки: статус и дистанция",
+          "text": "Рассматриваем невербальные проявления социальной иерархии, доминирования и принадлежности в группе сверстников.",
+          "chapters": [
+            {
+              "slug": "chapter-7-proxemics-and-dominance",
+              "title": "Глава 7. Проксемика: как дети делят пространство",
+              "minutes": 8
+            },
+            {
+              "slug": "chapter-8-mimicry-and-belonging",
+              "title": "Глава 8. Эффект хамелеона: мимикрия и социальный клей",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Подростковый возраст: буря, перестройка и цифровое тело",
+      "summary": "Разбираем нейробиологию пубертата, чтобы понять причины закрытости подростков, изменения их походки и перенос языка тела в цифровую среду.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Перестройка системы: тело и мозг в пубертате",
+          "text": "Как масштабные нейробиологические изменения делают подростков неуклюжими, резкими и эмоционально нестабильными.",
+          "chapters": [
+            {
+              "slug": "chapter-9-the-remodeling-brain",
+              "title": "Глава 9. Ремонтный режим: амигдала против префронтальной коры",
+              "minutes": 7
+            },
+            {
+              "slug": "chapter-10-posture-and-transformation",
+              "title": "Глава 10. Физика неловкости: сутулость, границы и соматика",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Чтение между строк: как понять скрытного подростка",
+          "text": "Учимся замечать тонкие изменения в поведении, не переходя границы личного пространства.",
+          "chapters": [
+            {
+              "slug": "chapter-11-baseline-shift-and-distress",
+              "title": "Глава 11. Смещение базовой линии: сепарация или дистресс?",
+              "minutes": 8
+            },
+            {
+              "slug": "chapter-12-digital-nonverbals",
+              "title": "Глава 12. Цифровая невербалика: эмодзи, тайминг и гостинг",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Ограничения, мифы и построение доверия",
+      "summary": "Развенчиваем популярные мифы о языке тела, рассматриваем особенности нейроотличных детей и учимся использовать знания для укрепления связи.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Пределы чтения мыслей: критика и контекст",
+          "text": "Почему универсальных словарей языка тела не существует и как нейроразнообразие меняет все правила.",
+          "chapters": [
+            {
+              "slug": "chapter-13-debunking-body-language-myths",
+              "title": "Глава 13. Крах поп-психологии: скрещенные руки и бегающий взгляд",
+              "minutes": 8
+            },
+            {
+              "slug": "chapter-14-neurodiversity-and-signals",
+              "title": "Глава 14. Нейроотличия: когда стандартные правила не работают",
+              "minutes": 6
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. От наблюдения к контакту",
+          "text": "Завершаем курс, переходя от роли аналитика к роли поддерживающего взрослого.",
+          "chapters": [
+            {
+              "slug": "chapter-15-the-observer-effect",
+              "title": "Глава 15. Эффект наблюдателя: как наша тревога меняет ребёнка",
+              "minutes": 7
+            },
+            {
+              "slug": "chapter-16-holding-space",
+              "title": "Глава 16. Искусство быть рядом: контейнирование без допроса",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Сара-Джейн Блейкмор. «Изобретение себя: Тайная жизнь подросткового мозга», 2018",
+    "Майкл Томаселло. «Истоки человеческого общения», 2011",
+    "Пол Экман. «Психология лжи. Обмани меня, если сможешь» (Главы о детях и подростках), 2010",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции: Революция в понимании мозга и управлении эмоциями», 2018"
+  ],
+  "sources": [
+    "Bowlby, J. Attachment and Loss. Basic Books, 1969.",
+    "Trevarthen, C. Communication and cooperation in early infancy: a description of primary intersubjectivity. Cambridge University Press, 1979.",
+    "Ekman, P. Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books, 2003.",
+    "Lee, K. The development of deception in children. Child Development Perspectives, 2013.",
+    "Blakemore, S.-J. Inventing Ourselves: The Secret Life of the Teenage Brain. PublicAffairs, 2018.",
+    "Hall, E. T. The Hidden Dimension. Anchor Books, 1966.",
+    "Tronick, E. The neurobehavioral and social-emotional development of infants and children. W. W. Norton & Company, 2007.",
+    "Darwin, C. The Expression of the Emotions in Man and Animals.",
+    "Bowlby, J. Attachment and Loss, Vol. 1: Attachment.",
+    "Barrett, L. F. How Emotions Are Made: The Secret Life of the Brain.",
+    "Edward Tronick, \"The Neurobehavioral and Social-Emotional Development of Infants and Children\"",
+    "Mary Ainsworth, \"Patterns of Attachment: A Psychological Study of the Strange Situation\"",
+    "Ruth Feldman, \"Parent-infant synchrony and the construction of shared timing; physiological precursors, developmental outcomes, and risk modeling\"",
+    "John Bowlby, \"Attachment and Loss: Volume 1. Attachment\"",
+    "Томаселло М. Истоки человеческого общения. — М.: Языки славянских культур, 2011.",
+    "Goldin-Meadow, S. (2003). Hearing Gesture: How Our Hands Help Us Think. Harvard University Press.",
+    "Tomasello, M. (2014). A Natural History of Human Thinking. Harvard University Press.",
+    "Butterworth, G. (2003). Pointing is the royal road to language for babies. In S. Kita (Ed.), Pointing: Where language, culture, and cognition meet (pp. 9–33). Lawrence Erlbaum Associates Publishers.",
+    "Стюарт Шанкер. Саморегуляция. Как помочь ребенку справляться с эмоциями и стрессом.",
+    "Бессел ван дер Колк. Тело помнит всё. Какую роль психологическая травма играет в жизни человека и какие техники помогают ее преодолеть.",
+    "Стивен Порджес. Поливагальная теория: нейрофизиологические основы эмоций, привязанности, коммуникации и саморегуляции.",
+    "Джо Наварро. Я вижу о чём вы думаете. Как читать человека по жестам.",
+    "Lee, K. (2013). Little Liars: Development of Verbal Deception in Children. Child Development Perspectives.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Wiseman, R., et al. (2012). The Eyes Don't Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Astington, J. W., & Edward, M. J. (2010). The Development of Theory of Mind in Early Childhood. Encyclopedia on Early Childhood Development.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Saarni, C. (1984). An Observational Study of Children's Attempts to Regulate Their Expressive Behavior. Child Development.",
+    "Feldman Barrett, L. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Hall, E. T. (1966). The Hidden Dimension. Anchor Books.",
+    "Pellegrini, A. D. (2002). The Role of Play in Human Development. Oxford University Press.",
+    "Olweus, D. (1993). Bullying at School: What We Know and What We Can Do. Wiley-Blackwell.",
+    "Knapp, M. L., Hall, J. A., & Horgan, T. G. (2013). Nonverbal Communication in Human Interaction. Cengage Learning.",
+    "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology, 76(6), 893–910.",
+    "Hickok, G. (2014). The Myth of Mirror Neurons: The Real Neuroscience of Communication and Cognition. W. W. Norton & Company.",
+    "Matsumoto, D., Frank, M. G., & Hwang, H. S. (2013). Nonverbal Communication: Science and Applications. SAGE Publications.",
+    "Блейкмор, С.-Дж. Изобретение себя. Тайная жизнь подросткового мозга. — М.: Манн, Иванов и Фербер, 2022.",
+    "Дженсен, Ф. Э., Натт Э. Мозг подростка. Спасительные рекомендации для родителей. — М.: Синдбад, 2017.",
+    "Yurgelun-Todd, D. (2007). Emotional and cognitive changes during adolescence. Current Opinion in Neurobiology, 17(2), 251-257.",
+    "Сигел Д. Взрывной ребенок: Как понять подростковый мозг и выстроить отношения. — М.: Манн, Иванов и Фербер, 2015.",
+    "Гивенс Д. Язык жестов. Как читать мысли без слов. — М.: Эксмо, 2007.",
+    "Руттер М. Помощь трудным детям. — М.: Прогресс, 1987.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. Harper Collins.",
+    "Nock, M. K. (2010). Self-Injury. Annual Review of Clinical Psychology, 6, 339-363.",
+    "Neufeld, G., & Maté, G. (2004). Hold On to Your Kids: Why Parents Need to Matter More Than Peers. Knopf Canada.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "McCulloch, G. (2019). Because Internet: Understanding the New Rules of Language. Riverhead Books.",
+    "Suler, J. (2004). The Online Disinhibition Effect. CyberPsychology & Behavior, 7(3), 321-326.",
+    "Turkle, S. (2015). Reclaiming Conversation: The Power of Talk in a Digital Age. Penguin Press.",
+    "Boyd, D. (2014). It's Complicated: The Social Lives of Networked Teens. Yale University Press.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Wiseman, R., Watt, C., Ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Rapport, M. D., et al. (2009). Hyperactivity in Boys with Attention-Deficit/Hyperactivity Disorder (ADHD): A Ubiquitous Core Symptom or Manifestation of Working Memory Deficits? Journal of Abnormal Child Psychology.",
+    "Klin, A., et al. (2002). Visual fixation patterns during viewing of naturalistic social situations as predictors of social competence in individuals with autism. Archives of General Psychiatry.",
+    "Singer, J. (1999). \"Why can't you be normal for once in your life?\" From a 'problem with no name' to the emergence of a new category of difference. Disability Discourse.",
+    "Baron-Cohen, S. (2008). Autism and Asperger Syndrome: The Facts. Oxford University Press.",
+    "Bird, G., & Cook, R. (2013). Mixed emotions: the contribution of alexithymia to the emotional symptoms of autism. Translational Psychiatry.",
+    "Siegel, D. J. (2012). The Developing Mind: How Relationships and the Brain Interact to Shape Who We Are (2nd ed.). Guilford Press.",
+    "Porges, S. W. (2011). The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-regulation. W. W. Norton & Company.",
+    "Schore, A. N. (2015). Affect Regulation and the Origin of the Self: The Neurobiology of Emotional Development. Routledge.",
+    "Winnicott, D. W. (1986). Home Is Where We Start From: Essays by a Psychoanalyst. W. W. Norton & Company.",
+    "Bion, W. R. (1962). Learning from Experience. Jason Aronson.",
+    "Thompson, M., & Kindlon, D. (2000). Raising Cain: Protecting the Emotional Life of Boys. Ballantine Books.",
+    "Siegel, D. J. (2013). Brainstorm: The Power and Purpose of the Teenage Brain. TarcherPerigee."
+  ]
+}

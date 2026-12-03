@@ -1,0 +1,249 @@
+{
+  "slug": "lie-detector",
+  "description": "Курс развенчивает популярные мифы о том, что лжеца можно вычислить по отведенному взгляду, микровыражениям или скрещенным рукам. Опираясь на современные научные данные, мы разберем, почему большинство «верных признаков» неправды — это лишь проявления стресса или когнитивной нагрузки, и научимся критически оценивать поведение людей в сложных ситуациях.",
+  "audience": [
+    "Люди, интересующиеся психологией, нейробиологией и поведением человека",
+    "Специалисты по коммуникации, HR-менеджеры, юристы и переговорщики",
+    "Те, кто хочет перестать верить популярным мифам о «языке тела» из сериалов",
+    "Все, кто стремится лучше понимать окружающих и не делать поспешных выводов"
+  ],
+  "outcomes": [
+    "Понимать, почему наука отвергает существование универсального «эффекта Буратино»",
+    "Отличать реальные научные данные о распознавании лжи от телевизионных штампов и псевдопсихологии",
+    "Знать, что такое «ошибка Отелло», когнитивная нагрузка и презумпция правды",
+    "Осознавать ограничения полиграфа и нейросканирования в детекции лжи",
+    "Критически оценивать невербальные сигналы, учитывая контекст и нейроотличия собеседника"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Анатомия обмана и великие мифы",
+      "summary": "На первой неделе мы разберемся в эволюционной природе лжи, узнаем, почему поиск универсальных признаков обмана исторически обречен на провал, и разрушим главные мифы популярной психологии.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Природа лжи и синдром Буратино",
+          "text": "Исследуем, зачем люди лгут с точки зрения эволюции, и почему мы веками пытаемся найти телесные маркеры неправды.",
+          "chapters": [
+            {
+              "slug": "evolution-of-deception",
+              "title": "Эволюция обмана: почему ложь — это социальный клей",
+              "minutes": 7
+            },
+            {
+              "slug": "the-pinocchio-syndrome",
+              "title": "Миф об «эффекте Буратино»",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Иллюзия прозрачности",
+          "text": "Разбираем, насколько мы на самом деле точны в определении лжи и почему популярные советы из интернета не работают.",
+          "chapters": [
+            {
+              "slug": "coin-toss-accuracy",
+              "title": "Правило 54%: почему мы угадываем на уровне подбрасывания монетки",
+              "minutes": 8
+            },
+            {
+              "slug": "nlp-and-eye-movement",
+              "title": "Глаза не зеркало души: разоблачение мифа НЛП",
+              "minutes": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Невербалика и микровыражения: где наука, а где Голливуд",
+      "summary": "Анализируем, как наше тело реагирует на стресс, почему микровыражения лица переоценены, и как легко спутать страх разоблачения с обычным волнением.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Тело под стрессом",
+          "text": "Изучаем физиологию стресса и главную ошибку наблюдателей — «ошибку Отелло».",
+          "chapters": [
+            {
+              "slug": "fight-flight-or-lie",
+              "title": "Бей, беги или лги: физиология волнения",
+              "minutes": 7
+            },
+            {
+              "slug": "the-othello-error",
+              "title": "«Ошибка Отелло»: как наказывают невиновных",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Лицо как открытая книга?",
+          "text": "Разбираем теорию микровыражений Пола Экмана, её научную критику и влияние культурного контекста.",
+          "chapters": [
+            {
+              "slug": "microexpressions-hype",
+              "title": "Микровыражения: между научным прорывом и сериалом",
+              "minutes": 6
+            },
+            {
+              "slug": "cultural-context",
+              "title": "Трудности перевода: культура и язык тела",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Слова и мысли: когнитивный подход к обману",
+      "summary": "Переходим от тела к мозгу. Изучим, почему ложь — это прежде всего тяжелая умственная работа, и как лингвистика помогает распознавать обман.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Когнитивная нагрузка",
+          "text": "Знакомимся с подходом Олдерта Фрая: почему лгать трудно и как этим пользуются современные следователи.",
+          "chapters": [
+            {
+              "slug": "the-heavy-brain",
+              "title": "Тяжелый мозг: почему ложь — это сложная математика",
+              "minutes": 7
+            },
+            {
+              "slug": "reverse-storytelling",
+              "title": "Расскажи это наоборот: методы когнитивного интервью",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Вербальные маркеры",
+          "text": "Изучаем, как меняется структура речи при обмане и почему наша базовая доверчивость — это преимущество.",
+          "chapters": [
+            {
+              "slug": "words-of-deceit",
+              "title": "Слова обмана: лингвистический анализ текста",
+              "minutes": 7
+            },
+            {
+              "slug": "truth-bias",
+              "title": "Презумпция правды: почему мы созданы верить",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Современные технологии и границы возможного",
+      "summary": "Разберем, способны ли машины безошибочно читать наши мысли, и подведем итоги того, как грамотно применять знания об обмане в жизни.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Машины против людей",
+          "text": "Смотрим внутрь технологий детекции лжи: от классического полиграфа до МРТ-сканирования мозга.",
+          "chapters": [
+            {
+              "slug": "the-polygraph-problem",
+              "title": "Проблема полиграфа: детектор лжи или измеритель страха?",
+              "minutes": 8
+            },
+            {
+              "slug": "fmri-and-brain-scans",
+              "title": "Заглянуть в мозг: МРТ и нейроэтика",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Искусство ошибаться",
+          "text": "Делаем финальные выводы об опасности поведенческого профилирования для нейроотличных людей и учимся жить в мире без идеальных детекторов лжи.",
+          "chapters": [
+            {
+              "slug": "neurodivergence-and-bias",
+              "title": "Невербалика и нейроотличия: опасность профилирования",
+              "minutes": 7
+            },
+            {
+              "slug": "embracing-uncertainty",
+              "title": "Жизнь без детектора: от обвинения к пониманию",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Олдерт Фрай. Детекция лжи и обмана (2008)",
+    "Пол Экман. Психология лжи. Обмани меня, если сможешь (2010)",
+    "Ричард Уайзман. Как распознать лжеца (статьи и исследования, 2012)",
+    "Малкольм Гладуэлл. Разговор с незнакомцем (2019)",
+    "Тим Левин. Duped: Truth-Default Theory and the Social Science of Lying and Deception (2014)"
+  ],
+  "sources": [
+    "DePaulo, B. M., et al. Cues to Deception. Psychological Bulletin, 2003.",
+    "Bond, C. F., & DePaulo, B. M. Accuracy of Deception Judgments. Personality and Social Psychology Review, 2006.",
+    "Vrij, A. Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons, 2008.",
+    "National Research Council. The Polygraph and Lie Detection. National Academies Press, 2003.",
+    "Levine, T. R. Truth-Default Theory (TDT): A Theory of Human Deception and Deception Detection. Journal of Language and Social Psychology, 2014.",
+    "Ekman, P. Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company, 2001.",
+    "Byrne, R. W., & Whiten, A. (1988). Machiavellian Intelligence: Social Expertise and the Evolution of Intellect in Monkeys, Apes, and Humans. Oxford University Press.",
+    "DePaulo, B. M., Kashy, D. A., Kirkendol, S. E., Wyer, M. M., & Epstein, J. A. (1996). Lying in everyday life. Journal of Personality and Social Psychology.",
+    "Levine, T. R. (2014). Truth-Default Theory (TDT): A Theory of Human Deception and Deception Detection. Journal of Language and Social Psychology.",
+    "Dunbar, R. I. M. (1998). The social brain hypothesis. Evolutionary Anthropology.",
+    "DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., & Cooper, H. (2003). Cues to deception. Psychological Bulletin.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Экман П. (2010). Психология лжи. Оправдай меня, если сможешь. Издательство Питер.",
+    "Фрейд З. (1905). Фрагмент анализа одного случая истерии (Случай Доры).",
+    "Bond, C. F., Jr., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review.",
+    "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The Illusion of Transparency: Biased Assessments of Others' Ability to Read One's Emotional States. Journal of Personality and Social Psychology.",
+    "Kassin, S. M. (2005). On the Psychology of Confessions: Does Innocence Put Innocents at Risk? American Psychologist.",
+    "Wiseman, R., Watt, C., ten Brinke, L., Porter, S., Couper, S.-L., & Rankin, C. (2012). The Eyes Don’t Have It: Lie Detection and Neuro-Linguistic Programming. PLoS ONE.",
+    "Bandler, R., & Grinder, J. (1979). Frogs into Princes: Neuro Linguistic Programming. Real People Press.",
+    "Lilienfeld, S. O., Lynn, S. J., Ruscio, J., & Beyerstein, B. L. (2009). 50 Great Myths of Popular Psychology: Shattering Widespread Misconceptions about Human Behavior. Wiley-Blackwell.",
+    "Ekman, P. (2001). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "Hare, R. D. (1999). Without Conscience: The Disturbing World of the Psychopaths Among Us. Guilford Press.",
+    "Ekman, P. (1985). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage.",
+    "Kassin, S. M., et al. (2003). Behavioral Confirmation in the Interrogation Room: On the Dangers of Presuming Guilt. Law and Human Behavior.",
+    "Ekman, P. (2009). Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage. W. W. Norton & Company.",
+    "Weinberger, S. (2010). Airport security: Intent to deceive? Nature, 465(7297), 412-415.",
+    "Government Accountability Office (GAO). (2013). Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities.",
+    "Haggard, E. A., & Isaacs, K. S. (1966). Micromomentary facial expressions as indicators of ego mechanisms in psychotherapy. Methods of research in psychotherapy, 154-165.",
+    "Feldman Barrett, L. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Matsumoto, D., & Willingham, B. (2009). Spontaneous facial expressions of emotion of congenitally and noncongenitally blind individuals. Journal of Personality and Social Psychology, 96(1), 1-10.",
+    "Vrij, A., Fisher, R. P., Mann, S., & Leal, S. (2006). Increasing cognitive load to facilitate lie detection: The benefit of interviewing mentees in reverse order. Law and Human Behavior, 30(3), 253–265.",
+    "Vrij, A., Fisher, R. P., & Blank, H. (2017). A cognitive approach to lie detection: A meta-analysis. Psychological Bulletin, 143(12), 1209-1232.",
+    "Fisher, R. P., & Geiselman, R. E. (1992). Memory-enhancing techniques for investigative interviewing: The cognitive interview. Charles C Thomas Publisher.",
+    "Vrij, A., Leal, S., Mann, S., Warmelink, L., Granhag, P. A., & Fisher, R. P. (2010). Drawings as an innovative and successful lie detection tool. Applied Cognitive Psychology, 24(4), 587-594.",
+    "Walczyk, J. J., Harris, L. L., Duck, T. K., & Mulay, F. (2014). A social-cognitive framework for understanding serious lies: Activation-decision-construction-action theory. New Ideas in Psychology, 34, 22-36.",
+    "Pennebaker, J. W. (2011). The Secret Life of Pronouns: What Our Words Say About Us. Bloomsbury Press.",
+    "Newman, M. L., Pennebaker, J. W., Berry, D. S., & Richards, J. M. (2003). Lying words: Predicting deception from linguistic styles. Personality and Social Psychology Bulletin.",
+    "Ott, M., Cardie, C., & Hancock, J. T. (2011). Finding Deceptive Opinion Spam by Any Stretch of the Imagination. Proceedings of the 49th Annual Meeting of the Association for Computational Linguistics.",
+    "Levine, T. R. (2019). Duped: Truth-Default Theory and the Social Science of Lying and Deception. University of Alabama Press.",
+    "Serota, K. B., Levine, T. R., & Boster, F. J. (2010). The Prevalence of Lying in America: Three Studies of Self-Reported Lies. Human Communication Research.",
+    "Gladwell, M. (2019). Talking to Strangers: What We Should Know About the People We Don't Know. Little, Brown and Company.",
+    "National Research Council. (2003). The Polygraph and Lie Detection. National Academies Press.",
+    "Lykken, D. T. (1998). A Tremor in the Blood: Uses and Abuses of the Lie Detector. Perseus Books.",
+    "Alder, K. (2007). The Lie Detectors: The History of an American Obsession. Free Press.",
+    "Langleben, D. D., et al. (2002). Brain activity during simulated deception: an event-related functional magnetic resonance study. NeuroImage.",
+    "Wolpe, P. R., Foster, K. R., & Langleben, D. D. (2010). Emerging neurotechnologies for lie-detection: promises and perils. The American Journal of Bioethics.",
+    "Schauer, F. (2010). Neuroscience, lie-detection, and the law. Trends in Cognitive Sciences.",
+    "Greely, H. T., & Illes, J. (2007). Neuroscience-based lie detection: the urgent need for regulation. American Journal of Law & Medicine.",
+    "United States Government Accountability Office (GAO). (2013). Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities. Report GAO-14-159.",
+    "Brewer, N., et al. (2017). The testimony of individuals with autism spectrum disorder. In Journal of Autism and Developmental Disorders.",
+    "Bull, R., Valentine, T., & Williamson, T. (2009). Handbook of Psychology of Investigative Interviewing: Current Developments and Future Directions. Wiley-Blackwell.",
+    "Kruglanski, A. W. (2004). The Psychology of Closed Mindedness. Psychology Press.",
+    "Bond, C. F., & DePaulo, B. M. (2006). Accuracy of Deception Judgments. Personality and Social Psychology Review, 10(3), 214-234."
+  ]
+}

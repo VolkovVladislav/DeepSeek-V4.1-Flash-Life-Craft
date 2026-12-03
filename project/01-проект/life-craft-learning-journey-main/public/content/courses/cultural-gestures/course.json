@@ -1,0 +1,239 @@
+{
+  "slug": "cultural-gestures",
+  "description": "Курс погружает в увлекательный мир культурной антропологии и психологии невербального общения. Вы узнаете, почему безобидные для нас жесты могут стать причиной конфликта за рубежом, как наука объясняет разницу в языке тела и почему популярные книги по «чтению людей» часто ошибаются.",
+  "audience": [
+    "Путешественники, желающие избежать неловких ситуаций за границей",
+    "Специалисты, работающие в кросс-культурных и международных командах",
+    "Люди, интересующиеся психологией, антропологией и поведенческими науками",
+    "Те, кто хочет критически взглянуть на популярные мифы о языке тела"
+  ],
+  "outcomes": [
+    "Понимание эволюционных и культурных причин различий в невербальном общении",
+    "Умение распознавать контекстуальные ловушки в мимике, жестах и проксемике",
+    "Знакомство с современными научными дискуссиями о природе эмоций (Экман против Барретт)",
+    "Развитие культурной эмпатии и избавление от стереотипов поп-психологии"
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Биология, культура и невидимые границы",
+      "summary": "На этой неделе мы разберёмся в фундаментальных основах языка тела, изучим исторический спор о происхождении жестов и поймём, как разные народы воспринимают личное пространство.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Природа или воспитание? Фундамент невербалики",
+          "text": "Разбираем главную научную дискуссию о том, заложены ли жесты и мимика в наших генах или являются продуктом культуры.",
+          "chapters": [
+            {
+              "slug": "nature-vs-nurture-debate",
+              "title": "Глава 1. Иллюзия универсального языка тела",
+              "minutes": 8
+            },
+            {
+              "slug": "evolution-of-emblems",
+              "title": "Глава 2. Анатомия жестов-эмблем",
+              "minutes": 8
+            },
+            {
+              "slug": "the-invisible-bubble",
+              "title": "Глава 3. Невидимый пузырь: как мы делим пространство",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Проксемика и гаптика: пространство и прикосновения",
+          "text": "Изучаем невидимые границы между людьми и правила физического контакта в разных частях света.",
+          "chapters": [
+            {
+              "slug": "touching-rules-and-taboos",
+              "title": "Глава 4. Трогать или не трогать: культурные табу гаптики",
+              "minutes": 8
+            },
+            {
+              "slug": "zhesty-bez-perevoda",
+              "title": "Жесты, которые не переводятся",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Лицо, глаза и руки, способные начать войну",
+      "summary": "Вы узнаете, как зрительный контакт определяет социальную иерархию, почему улыбка не всегда означает дружелюбие и какие невинные движения рук являются жесточайшими оскорблениями.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Взгляд и мимика: зеркало культурной души",
+          "text": "Разбираем парадоксы зрительного контакта и особенности проявления эмоций на лице.",
+          "chapters": [
+            {
+              "slug": "danger-of-direct-gaze",
+              "title": "Глава 5. Опасность прямого взгляда",
+              "minutes": 8
+            },
+            {
+              "slug": "the-smiling-paradox",
+              "title": "Глава 6. Парадокс улыбки",
+              "minutes": 7
+            },
+            {
+              "slug": "myagkie-narusheniya",
+              "title": "Мягкие нарушения: табу, о которых не говорят",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Руки, которые говорят (и иногда ругаются)",
+          "text": "Изучаем самые известные жесты руками, их скрытые значения и фатальные ошибки перевода.",
+          "chapters": [
+            {
+              "slug": "innocent-insults-ok-v",
+              "title": "Глава 7. Безобидные жесты с опасным двойным дном",
+              "minutes": 7
+            },
+            {
+              "slug": "left-hand-taboos",
+              "title": "Глава 8. Табу левой руки и указательного пальца",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Позы, контекст и провал системы профайлинга",
+      "summary": "На заключительной неделе мы спустимся к ногам, изучим важность осанки, а также разберём, почему государственные программы по «чтению» преступников по языку тела с треском провалились.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Осанка, ноги и цифровое тело",
+          "text": "Как культура встраивается в положение корпуса, в поклон и в цифровое общение.",
+          "chapters": [
+            {
+              "slug": "insult-of-the-shoe-sole",
+              "title": "Глава 9. Оскорбление подошвой и правила сидения",
+              "minutes": 8
+            },
+            {
+              "slug": "bowing-and-physical-hierarchy",
+              "title": "Глава 10. Поклоны и физическая иерархия",
+              "minutes": 7
+            },
+            {
+              "slug": "digital-nonverbals",
+              "title": "Глава 11. Цифровая невербалика: эмодзи и пунктуация",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Пределы «чтения» людей",
+          "text": "Почему профилирование проваливается и чем его заменяет наблюдение.",
+          "chapters": [
+            {
+              "slug": "limits-of-profiling",
+              "title": "Глава 12. Провал профайлинга: почему нельзя читать людей как книгу",
+              "minutes": 8
+            },
+            {
+              "slug": "proval-profilirovaniya",
+              "title": "Почему профилирование проваливается",
+              "minutes": 4
+            }
+          ]
+        },
+        {
+          "title": "Модуль 7. Наблюдатель и его собственные границы",
+          "text": "Что знание о культурных различиях делает с самим наблюдателем.",
+          "chapters": [
+            {
+              "slug": "podstroyka-kak-instrument",
+              "title": "Когда невербалика становится инструментом",
+              "minutes": 3
+            },
+            {
+              "slug": "nablyudenie-menyaet-nablyudatelya",
+              "title": "Наблюдение, которое меняет наблюдателя",
+              "minutes": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Итоговое заключение",
+      "summary": "Синтез полученных знаний и формирование нового, критического взгляда на невербальное поведение в мультикультурном мире.",
+      "hours": "1 час",
+      "modules": []
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Эдвард Т. Холл. «Немой язык» (The Silent Language, 1959). Классический труд, положивший начало изучению кросс-культурной коммуникации и проксемики.",
+    "Лиза Фельдман Барретт. «Как рождаются эмоции» (How Emotions Are Made, 2017). Революционная книга нейробиолога, опровергающая миф о врождённых универсальных эмоциях.",
+    "Десмонд Моррис. «Наблюдая за человеком» (Manwatching: A Field Guide to Human Behavior, 1977). Увлекательное исследование зоолога, рассматривающего человеческие жесты и позы через призму эволюции.",
+    "Ричард Льюис. «Столкновение культур» (When Cultures Collide, 1996). Практическое руководство по пониманию различий в стилях общения и поведения в деловой среде разных стран."
+  ],
+  "sources": [
+    "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Ekman, P. (1999). Basic Emotions. In T. Dalgleish & M. Power (Eds.), Handbook of Cognition and Emotion. John Wiley & Sons.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Matsumoto, D. (2006). Culture and Nonverbal Behavior. In Handbook of Nonverbal Communication. Sage Publications.",
+    "Morris, D., Collett, P., Marsh, P., & O'Shaughnessy, M. (1979). Gestures: Their Origins and Distribution. Stein and Day.",
+    "Government Accountability Office (GAO). (2013). Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities. GAO-14-159.",
+    "Чарльз Дарвин. О выражении эмоций у человека и животных (1872)",
+    "Пол Экман. Психология эмоций. Я знаю, что ты чувствуешь (2003)",
+    "Лиза Фельдман Барретт. Как рождаются эмоции (2017)",
+    "Carlos Crivelli, James A. Russell, Maria E. Fernandez-Dols. Are smiles a sign of happiness? Spontaneous expressions of judo winners (2015)",
+    "Carlos Crivelli et al. The fear gasping face as a threat display in a Melanesian society (Proceedings of the National Academy of Sciences, 2016)",
+    "Ekman, P., & Friesen, W. V. (1969). The repertoire of nonverbal behavior: Categories, origins, usage, and coding. Semiotica, 1(1), 49-98.",
+    "Corbeill, A. (2004). Nature Embodied: Gesture in Ancient Rome. Princeton University Press.",
+    "Darwin, C. (1872). The Expression of the Emotions in Man and Animals. John Murray.",
+    "Hall, E. T. (1966). The Hidden Dimension. Anchor Books.",
+    "Graziano, M. S. A. (2018). The Spaces Between Us: A Story of Neuroscience, Evolution, and Human Nature. Oxford University Press.",
+    "Sommer, R. (1969). Personal Space: The Behavioral Basis of Design. Prentice-Hall.",
+    "Moore, A. (2011). The Proxemic Dance: Cultural Differences in Space and Distance. Journal of Intercultural Communication.",
+    "Jourard, S. M. (1966). An Exploratory Study of Body-Accessibility. British Journal of Social and Clinical Psychology.",
+    "Lewis, R. D. (2006). When Cultures Collide: Leading Across Cultures. Nicholas Brealey International.",
+    "Morris, D. (1977). Manwatching: A Field Guide to Human Behavior. Harry N. Abrams.",
+    "Pease, A., & Pease, B. (2004). The Definitive Book of Body Language. Bantam Books.",
+    "Tomasello, M. (2014). A Natural History of Human Thinking. Harvard University Press.",
+    "Goffman, E. (1963). Behavior in Public Places: Notes on the Social Organization of Gatherings. The Free Press.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Hall, E. T. (1976). Beyond Culture. Anchor Books.",
+    "Matsumoto, D., & Hwang, H. C. (2019). Culture and Emotion: The Integration of Biological and Cultural Contributions. Journal of Cross-Cultural Psychology.",
+    "Krys, K. et al. (2016). Be Careful Where You Smile: Culture Shapes Judgments of Intelligence and Honesty of Smiling Individuals. Journal of Nonverbal Behavior.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life.",
+    "Стернин, И. А. (2001). Русское коммуникативное поведение. Воронеж: Истоки.",
+    "Desmond Morris. Gestures: Their Origins and Distribution",
+    "Roger E. Axtell. Gestures: The Do's and Taboos of Body Language Around the World",
+    "Paul Ekman. Nonverbal Messages: Cracking the Code",
+    "David Matsumoto. Culture and Psychology",
+    "Desmond Morris \"Manwatching: A Field Guide to Human Behavior\"",
+    "Robert Hertz \"The Pre-eminence of the Right Hand: A Study in Religious Polarity\"",
+    "Richard D. Lewis \"When Cultures Collide: Leading Across Cultures\"",
+    "Joe Navarro \"The Dictionary of Body Language: A Field Guide to Human Behavior\"",
+    "Hall, E. T. (1959). The Silent Language.",
+    "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: the perception-behavior link and social interaction. Journal of Personality and Social Psychology.",
+    "Hewes, G. W. (1955). World Distribution of Postural Habits. American Anthropologist.",
+    "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business. PublicAffairs.",
+    "Nishiyama, K. (2000). Doing Business with Japan: Successful Strategies for Intercultural Communication. University of Hawaii Press.",
+    "McCulloch G. Because Internet: Understanding the New Rules of Language. Riverhead Books, 2019.",
+    "Hall E. T. The Dance of Life: The Other Dimension of Time. Anchor Books, 1984.",
+    "Daft R. L., Lengel R. H. Organizational Information Requirements, Media Richness and Structural Design. Management Science, 1986.",
+    "Byron K. Carrying too Heavy a Load? The Communication and Miscommunication of Emotion by Email. Academy of Management Review, 2008.",
+    "United States Government Accountability Office (GAO). (2013). Aviation Security: TSA Should Limit Future Funding for Behavior Detection Activities.",
+    "Hartwig, M., & Bond, C. F. (2011). Why do lie-catchers fail? A lens model meta-analysis of human lie judgments. Psychological Bulletin, 137(4), 643–659."
+  ]
+}

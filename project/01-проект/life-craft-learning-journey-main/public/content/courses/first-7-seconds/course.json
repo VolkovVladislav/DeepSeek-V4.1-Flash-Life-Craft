@@ -1,0 +1,262 @@
+{
+  "slug": "first-7-seconds",
+  "description": "Говорят, что у нас никогда не будет второго шанса произвести первое впечатление. Этот курс исследует нейробиологические и психологические механизмы, которые заставляют нас оценивать незнакомцев за считанные секунды, объясняет, почему мы так часто ошибаемся, и показывает, как наука позволяет изменить однажды сложившееся мнение.",
+  "audience": [
+    "Тем, кто хочет понять, как работает человеческое восприятие и социальная интуиция.",
+    "Специалистам, чья работа связана с коммуникацией, переговорами и частыми знакомствами.",
+    "Любознательным людям, желающим разобраться в когнитивных искажениях и стереотипах."
+  ],
+  "outcomes": [
+    "Поймёте, почему мозг формирует мнение о человеке за доли секунды и как работает механизм «тонких срезов».",
+    "Узнаете, какие факторы (от симметрии лица до тембра голоса) влияют на неосознанные симпатии и антипатии.",
+    "Разберётесь в научных спорах о языке тела и границах его интерпретации.",
+    "Выясните, как эффекты первичности и новизны помогают скорректировать неудачное первое впечатление."
+  ],
+  "weeks": [
+    {
+      "title": "Неделя 1. Эволюция и скорость: почему мы судим быстро",
+      "summary": "Вы узнаете, как эволюция заставила наш мозг принимать мгновенные решения о незнакомцах, что такое «тонкие срезы» поведения и почему когнитивные искажения заставляют нас верить первому взгляду.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 1. Нейробиология первого взгляда",
+          "text": "Разбираем, откуда взялся миф о семи секундах и как мозг на самом деле сканирует лица за миллисекунды.",
+          "chapters": [
+            {
+              "slug": "myth-of-seven-seconds",
+              "title": "Миф и реальность семи секунд",
+              "minutes": 9
+            },
+            {
+              "slug": "evolutionary-radar",
+              "title": "Эволюционный радар: свой или чужой",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 2. Когнитивные ловушки восприятия",
+          "text": "Изучаем феномен «тонких срезов» и гало-эффект, чтобы понять, когда интуиция работает, а когда обманывает.",
+          "chapters": [
+            {
+              "slug": "thin-slicing",
+              "title": "Искусство «тонких срезов»",
+              "minutes": 8
+            },
+            {
+              "slug": "halo-effect",
+              "title": "Гало-эффект: почему красота ослепляет",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 2. Анатомия впечатления: на что мы смотрим",
+      "summary": "Вы разберётесь, какие именно физические и акустические сигналы мозг считывает в первую очередь, и узнаете правду о чтении языка тела.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 3. Лицо и тело как холст",
+          "text": "Критический взгляд на физиогномику, теорию микровыражений и популярные мифы о языке тела.",
+          "chapters": [
+            {
+              "slug": "reading-faces",
+              "title": "Чтение по лицам: от физиогномики до нейросетей",
+              "minutes": 7
+            },
+            {
+              "slug": "body-language-myths",
+              "title": "Мифы и правда о языке тела",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 4. Звук, запах и цифровой след",
+          "text": "Как тембр голоса, неосознанные запахи и наш профиль в интернете формируют отношение до и во время знакомства.",
+          "chapters": [
+            {
+              "slug": "voice-and-timbre",
+              "title": "Власть голоса: тембр, скорость, высота",
+              "minutes": 7
+            },
+            {
+              "slug": "digital-and-olfactory",
+              "title": "Невидимые сигналы: запахи и цифровой образ",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 3. Социальные фильтры: стереотипы и ожидания",
+      "summary": "Вы поймёте, как культурный бэкграунд, скрытые расовые или гендерные стереотипы и контекст ситуации искажают наше восприятие.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 5. Культурный код и предрассудки",
+          "text": "Исследуем неявные предубеждения и то, как культура определяет правила зрительного контакта и дистанции.",
+          "chapters": [
+            {
+              "slug": "implicit-bias",
+              "title": "Неявные предубеждения",
+              "minutes": 8
+            },
+            {
+              "slug": "cultural-context",
+              "title": "Культурная разница в чтении сигналов",
+              "minutes": 8
+            }
+          ]
+        },
+        {
+          "title": "Модуль 6. Эффект ожидания и контекста",
+          "text": "Как информация, полученная до встречи, и окружающая обстановка предопределяют наше мнение о человеке.",
+          "chapters": [
+            {
+              "slug": "priming-effect",
+              "title": "Прайминг: как подготовка меняет восприятие",
+              "minutes": 8
+            },
+            {
+              "slug": "self-fulfilling-prophecy",
+              "title": "Самоисполняющееся пророчество",
+              "minutes": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Неделя 4. Второй шанс: как переписать впечатление",
+      "summary": "Вы узнаете, можно ли исправить плохое первое впечатление, как работает эффект новизны и почему нейропластичность позволяет мозгу менять социальные оценки.",
+      "hours": "3–4 часа",
+      "modules": [
+        {
+          "title": "Модуль 7. Столкновение впечатлений",
+          "text": "Анализируем борьбу между эффектом первичности (первым взглядом) и эффектом новизны (новой информацией).",
+          "chapters": [
+            {
+              "slug": "primacy-vs-recency",
+              "title": "Эффекты первичности и новизны",
+              "minutes": 7
+            },
+            {
+              "slug": "neuroplasticity-of-relationships",
+              "title": "Нейропластичность и социальные карты",
+              "minutes": 7
+            }
+          ]
+        },
+        {
+          "title": "Модуль 8. Стратегии исправления и выводы",
+          "text": "Разбираем научно обоснованные факторы, помогающие скорректировать негативное впечатление о себе.",
+          "chapters": [
+            {
+              "slug": "apologies-and-vulnerability",
+              "title": "Анатомия извинений и уязвимости",
+              "minutes": 7
+            },
+            {
+              "slug": "long-term-overwrites",
+              "title": "Долгосрочная стратегия переписывания",
+              "minutes": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "slug": "intro",
+    "title": "Введение",
+    "minutes": 3
+  },
+  "conclusion": {
+    "slug": "final",
+    "title": "Итоговое заключение",
+    "minutes": 3
+  },
+  "further": [
+    "Малкольм Гладуэлл. Озарение. Сила мгновенных решений (Blink), 2005",
+    "Даниэль Канеман. Думай медленно... решай быстро, 2011",
+    "Александр Тодоров. Лицо как иллюзия. Как мы судим о людях по внешности, 2017",
+    "Леонард Млодинов. Неосознанное. Как бессознательный ум управляет нашим поведением, 2012",
+    "Лиза Фельдман Барретт. Как рождаются эмоции, 2017"
+  ],
+  "sources": [
+    "Ambady, N., & Rosenthal, R. Half a minute: Predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness. Journal of Personality and Social Psychology, 1993.",
+    "Willis, J., & Todorov, A. First impressions: Making up your mind after a 100-ms exposure to a face. Psychological Science, 2006.",
+    "Asch, S. E. Forming impressions of personality. The Journal of Abnormal and Social Psychology, 1946.",
+    "Barrett, L. F. How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt, 2017.",
+    "Aronson, E., Willerman, B., & Floyd, J. The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science, 1966.",
+    "Todorov, A. Face Value: The Irresistible Influence of First Impressions. Princeton University Press, 2017.",
+    "Oosterhof, N. N., & Todorov, A. The functional basis of face evaluation. Proceedings of the National Academy of Sciences, 2008.",
+    "LeDoux, J. E. The Emotional Brain: The Mysterious Underpinnings of Emotional Life. Simon & Schuster, 1996.",
+    "Whalen, P. J., et al. Masked Presentations of Emotional Facial Expressions Modulate Amygdala Activity without Explicit Knowledge. The Journal of Neuroscience, 1998.",
+    "Sapolsky, R. M. (2017). Behave: The Biology of Humans at Our Best and Worst. Penguin Press.",
+    "Haselton, M. G., & Buss, D. M. (2000). Error management theory: A new perspective on biases in cross-sex mind reading. Journal of Personality and Social Psychology.",
+    "Tajfel, H. (1970). Experiments in Intergroup Discrimination. Scientific American.",
+    "Nesse, R. M. (2001). The smoke detector principle. Natural selection and the regulation of defensive responses. Annals of the New York Academy of Sciences.",
+    "Ambady, N., & Rosenthal, R. (1992). Thin slices of expressive behavior as predictors of interpersonal consequences: A meta-analysis. Psychological Bulletin.",
+    "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "Klein, G. (1998). Sources of Power: How People Make Decisions. MIT Press.",
+    "Levinson, W., Roter, D. L., Mullooly, J. P., Dull, V. T., & Frankel, R. M. (1997). Physician-patient communication: The relationship with malpractice claims among primary care physicians and surgeons. JAMA.",
+    "Wilson, T. D. (2002). Strangers to Ourselves: Discovering the Adaptive Unconscious. Harvard University Press.",
+    "Thorndike, E. L. (1920). A constant error in psychological ratings. Journal of Applied Psychology.",
+    "Judge, T. A., & Cable, D. M. (2004). The effect of physical height on workplace success and income. Journal of Applied Psychology.",
+    "Sigall, H., & Ostrove, N. (1975). Beautiful but dangerous: Effects of offender attractiveness and nature of the crime on juridic judgment. Journal of Personality and Social Psychology.",
+    "Goldin, C., & Rouse, C. (2000). Orchestrating Impartiality: The Impact of \"Blind\" Auditions on Female Musicians. The American Economic Review.",
+    "Todorov, A. (2017). Face Value: The Irresistible Influence of First Impressions. Princeton University Press.",
+    "Carré, J. M., & McCormick, C. M. (2008). In your face: facial metrics predict aggressive behaviour in the laboratory and in varsity and professional ice hockey players. Proceedings of the Royal Society B: Biological Sciences.",
+    "Thornhill, R., & Gangestad, S. W. (1999). Facial attractiveness. Trends in Cognitive Sciences.",
+    "Gould, S. J. (1996). The Mismeasure of Man. W. W. Norton & Company.",
+    "Kosinski, M. (2021). Facial recognition technology can expose political orientation from naturalistic facial images. Scientific Reports.",
+    "Ekman, P. (2003). Emotions Revealed: Recognizing Faces and Feelings to Improve Communication and Emotional Life. Times Books.",
+    "Feldman Barrett, L. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+    "Vrij, A. (2008). Detecting Lies and Deceit: Pitfalls and Opportunities. John Wiley & Sons.",
+    "Navarro, J., & Karlins, M. (2008). What Every BODY is Saying: An Ex-FBI Agent's Guide to Speed-Reading People. HarperCollins.",
+    "McAleer, P., Todorov, A., & Belin, P. (2014). How Do You Say 'Hello'? Personality Impressions from Brief Novel Voices. PLoS ONE.",
+    "Klofstad, C. A., Anderson, R. C., & Peters, S. (2012). Sounds like a winner: voice pitch influences perception of leadership capacity in both men and women. Proceedings of the Royal Society B: Biological Sciences.",
+    "Puts, D. A., Gaulin, S. J., & Verdolini, K. (2006). Dominance and the evolution of sexual dimorphism in human voice pitch. Evolution and Human Behavior.",
+    "Giles, H., Coupland, J., & Coupland, N. (1991). Contexts of accommodation: Developments in applied sociolinguistics. Cambridge University Press.",
+    "Gregory, S. W., & Webster, S. (1996). A nonverbal signal in voices of interview partners effectively predicts communication accommodation and social status perceptions. Journal of Personality and Social Psychology.",
+    "Wedekind, C., et al. (1995). MHC-dependent mate preferences in humans. Proceedings of the Royal Society of London.",
+    "Mujica-Parodi, L. R., et al. (2009). Chemosensory cues to conspecific emotional stress activate amygdala in humans. PLoS ONE.",
+    "Wyatt, T. D. (2015). The myth of human pheromones. Proceedings of the Royal Society B.",
+    "Walther, J. B., & Parks, M. R. (2002). Cues filtered out, cues filtered in: Computer-mediated communication and relationships. Handbook of interpersonal communication.",
+    "Klin, C. M., et al. (2016). Texting insincerely: The role of the period in text messaging. Computers in Human Behavior.",
+    "Banaji, M. R., & Greenwald, A. G. (2013). Blindspot: Hidden Biases of Good People. Delacorte Press.",
+    "Devine, P. G., Forscher, P. S., Austin, A. J., & Cox, W. T. (2012). Long-term reduction in implicit race bias: A prejudice habit-breaking intervention. Journal of Experimental Social Psychology, 48(6), 1267-1278.",
+    "Forscher, P. S., Lai, C. K., Axt, J. R., Ebersole, C. R., Herman, M., Devine, P. G., & Nosek, B. A. (2019). A meta-analysis of procedures to change implicit measures. Journal of Personality and Social Psychology, 117(3), 522-559.",
+    "Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences.",
+    "Hall, E. T. (1966). The Hidden Dimension. Doubleday.",
+    "Krys, K., et al. (2016). Be careful where you smile: Culture shapes judgments of intelligence and honesty of smiling individuals. Journal of Nonverbal Behavior.",
+    "Экман, П. (2010). Психология эмоций. Я знаю, что ты чувствуешь. Питер.",
+    "Канеман Д. Думай медленно... решай быстро. — АСТ, 2014.",
+    "Asch, S. E. (1946). Forming impressions of personality. Journal of Abnormal and Social Psychology, 41(3), 258–290.",
+    "Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322(5901), 606-607.",
+    "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349(6251).",
+    "Robert K. Merton. Social Theory and Social Structure.",
+    "Robert Rosenthal, Lenore Jacobson. Pygmalion in the Classroom: Teacher Expectation and Pupils' Intellectual Development.",
+    "Mark Snyder, Elizabeth D. Tanke, Ellen Berscheid. Social perception and interpersonal behavior: On the self-fulfilling nature of social stereotypes. Journal of Personality and Social Psychology.",
+    "Claude M. Steele. Whistling Vivaldi: How Stereotypes Affect Us and What We Can Do.",
+    "Festinger, L. (1957). A Theory of Cognitive Dissonance. Stanford University Press.",
+    "Fiske, S. T., & Taylor, S. E. (2013). Social Cognition: From Brains to Culture. SAGE Publications.",
+    "Tavares, R. M., Mendelsohn, A., Grossman, Y., Williams, C. H., Shapiro, M., Trope, Y., & Schiller, D. (2015). A Map for Social Navigation in the Human Brain. Neuron.",
+    "Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience.",
+    "Kruglanski, A. W. (2004). The Psychology of Closed Mindedness. Psychology Press.",
+    "Lieberman, M. D. (2013). Social: Why Our Brains Are Wired to Connect. Crown.",
+    "Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science.",
+    "Аронсон Э. Общественное животное. Введение в социальную психологию. — М.: Прайм-Еврознак, 2006.",
+    "Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An Exploration of the Structure of Effective Apologies. Negotiation and Conflict Management Research.",
+    "Браун Б. Великие дерзания. — М.: Альпина Паблишер, 2014.",
+    "Burgoon, J. K. (1993). Interpersonal expectations, expectancy violations, and emotional communication. Journal of Language and Social Psychology.",
+    "Sherif, M., et al. (1961). Intergroup Conflict and Cooperation: The Robbers Cave Experiment. University of Oklahoma Book Exchange.",
+    "Jones, E. E. (1964). Ingratiation: A social psychological analysis. Appleton-Century-Crofts.",
+    "Fiske, S. T., Cuddy, A. J. C., & Glick, P. (2007). Universal dimensions of social cognition: Warmth and competence. Trends in Cognitive Sciences."
+  ]
+}
